@@ -1,0 +1,37 @@
+---
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+interface Props {
+  faqs: FaqItem[];
+  heading?: string;
+}
+const { faqs, heading = "Frequently Asked Questions" } = Astro.props;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
+};
+---
+<section class="bg-white">
+  <div class="mx-auto max-w-3xl px-4 py-14">
+    {heading && <h2 class="mb-8 text-center font-jakarta text-3xl font-bold text-primary">{heading}</h2>}
+    <div class="space-y-3">
+      {faqs.map((f) => (
+        <details class="group rounded-lg border border-steel/50 bg-surface-alt p-4 [&_summary::-webkit-details-marker]:hidden">
+          <summary class="flex cursor-pointer items-center justify-between gap-3 font-jakarta font-semibold text-charcoal">
+            {f.question}
+            <span class="text-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-3 text-charcoal/80 leading-relaxed">{f.answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

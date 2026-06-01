@@ -1,0 +1,58 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import MobileCTABar from "../components/MobileCTABar.astro";
+import SEO from "../components/SEO.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  ogImage?: string;
+  ogType?: string;
+  schema?: object[];
+  preloadHero?: boolean;
+}
+const { title, description, canonical, ogImage, ogType, schema, preloadHero } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <SEO {title} {description} {canonical} {ogImage} {ogType} {schema} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <!-- Preload fonts -->
+  <link rel="preload" href="/fonts/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  {preloadHero && <link rel="preload" href="/images/hero-bg.jpg" as="image" />}
+  <link rel="stylesheet" href="/styles/fonts.css" />
+
+  <!-- TODO: Search engine verification — paste the verification tags before launch.
+       Google Search Console: https://search.google.com/search-console (add HTML tag method)
+       <meta name="google-site-verification" content="YOUR_GSC_CODE" />
+       Bing Webmaster Tools: https://www.bing.com/webmasters (verify the GSC import or add tag)
+       <meta name="msvalidate.01" content="YOUR_BING_CODE" /> -->
+
+  <!-- TODO: Add GA4 / Google Tag Manager snippet below (replace G-XXXXXXXXXX with your real Measurement ID from analytics.google.com) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+    // Track click-to-call as a conversion event:
+    // document.querySelectorAll('a[href^="tel:"]').forEach(el =>
+    //   el.addEventListener('click', () => gtag('event', 'click_to_call', {event_category: 'engagement'})));
+  </script>
+  -->
+</head>
+<body class="font-inter text-charcoal bg-white">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[100] focus:rounded focus:bg-primary focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+  <Header />
+  <main id="main-content">
+    <slot />
+  </main>
+  <Footer />
+  <MobileCTABar />
+</body>
+</html>

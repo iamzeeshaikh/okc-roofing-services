@@ -1,0 +1,73 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import TestimonialCard from "../../components/TestimonialCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import { SITE } from "../../data/site";
+
+const title = "Customer Reviews | OKC Roofing Services";
+const description = "Read reviews from Oklahoma City homeowners who trusted OKC Roofing Services for hail damage repair, roof replacement, and insurance claim help.";
+
+const faqs = [
+  { question: "How can I leave a review for OKC Roofing Services?", answer: "We'd be grateful for your feedback. You can leave a review through our Google Business Profile or Facebook page using the review buttons on this page—it only takes a minute and helps other OKC homeowners find a roofer they can trust." },
+  // TODO: Once you have genuine, verifiable reviews published, update this answer accordingly.
+  { question: "Are these reviews from real customers?", answer: "We are committed to publishing only genuine, verifiable reviews from real Oklahoma City customers. Any placeholder content shown during site setup will be replaced with authentic customer reviews sourced from Google, Facebook, and the BBB before launch." },
+  { question: "What is your average customer rating?", answer: `Our goal is to earn a top rating on every job. Once verified, our current average rating and review count are displayed at the top of this page so you can see how OKC homeowners rate our work.` },
+  { question: "How do you handle complaints or warranty claims?", answer: "We take every concern seriously. If something isn't right, we want to know so we can make it right. Our written workmanship warranty means we'll return to address any issue related to our work promptly and professionally." },
+  // TODO: Confirm BBB accreditation status and update this answer.
+  { question: "Are you accredited by the BBB?", answer: "We hold ourselves to the standards of accountability and customer service that organizations like the BBB represent. Please verify our current accreditation status on the BBB website before launch." },
+  { question: "Do you have before-and-after photos of past work?", answer: "Yes. We're happy to share before-and-after photos from completed projects so you can see the quality of our craftsmanship on roofs similar to yours." },
+  { question: "Can I speak with a past customer as a reference?", answer: "Absolutely. We can provide references from past customers on request so you can hear directly about their experience working with us." },
+  { question: "What warranty do you provide?", answer: "Every project includes a written workmanship warranty, on top of the manufacturer's material warranty on your roofing system. We'll review the specifics of both with you before work begins." },
+  { question: "How do you ensure quality on every job?", answer: "We use experienced local crews, quality materials installed to manufacturer specifications, and thorough cleanup including magnetic nail sweeps. We stand behind every roof with a written workmanship warranty." },
+  { question: "What happens if I'm not satisfied with the work?", answer: "Your satisfaction matters to us. If you have any concern about the work, contact us and we'll address it under our workmanship warranty. As a local, accountable company, our reputation depends on making every customer happy." },
+];
+
+// TODO: Replace all placeholder reviews below with REAL, verifiable customer reviews.
+// Do not publish fabricated reviews. Source genuine reviews from Google, Facebook, or BBB.
+const reviews = [
+  { name: "Sample Customer", location: "Oklahoma City, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+  { name: "Sample Customer", location: "Edmond, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+  { name: "Sample Customer", location: "Norman, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+  { name: "Sample Customer", location: "Moore, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+  { name: "Sample Customer", location: "Yukon, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+  { name: "Sample Customer", location: "Midwest City, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+];
+---
+<BaseLayout {title} {description}>
+  <Breadcrumbs items={[{ label: "Reviews" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14 text-center">
+      <h1 class="font-jakarta text-4xl font-extrabold">Customer Reviews</h1>
+      <!-- TODO: Only display the rating/review count below once you have real, verifiable reviews. -->
+      <p class="mt-4 text-lg text-steel">Rated {SITE.rating}★ by {SITE.reviewCount}+ Oklahoma City homeowners <span class="text-sm">(placeholder — verify before launch)</span></p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <p class="mx-auto mb-8 max-w-2xl rounded-lg bg-accent/10 p-3 text-center text-sm text-accent-dark">
+        The reviews below are placeholders. Replace them with genuine, verifiable customer reviews before launch.
+      </p>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {reviews.map((r) => <TestimonialCard {...r} />)}
+      </div>
+
+      <div class="mt-12 rounded-xl bg-surface-alt p-8 text-center">
+        <h2 class="font-jakarta text-2xl font-bold text-primary">Worked With Us? Leave a Review!</h2>
+        <p class="mt-3 text-charcoal/70">Your feedback helps other Oklahoma City homeowners find a roofer they can trust.</p>
+        <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+          <!-- TODO: Replace href="#" with your real Google Business Profile review link. -->
+          <a href="#" class="rounded-md bg-accent px-6 py-3 font-bold text-white hover:bg-accent-hover">Review us on Google</a>
+          <!-- TODO: Replace href="#" with your real BBB / Facebook review link. -->
+          <a href="#" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">Review us on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} heading="Reviews & Quality FAQs" />
+
+  <CTASection bgDark={true} />
+</BaseLayout>

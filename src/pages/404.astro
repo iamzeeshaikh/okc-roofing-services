@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../data/site";
+
+const title = "Page Not Found | OKC Roofing Services";
+const description = "Sorry, we couldn't find that page. Explore OKC Roofing Services' roofing services, service areas, and contact options.";
+---
+<BaseLayout {title} {description}>
+  <section class="bg-white">
+    <div class="mx-auto max-w-2xl px-4 py-24 text-center">
+      <div class="font-jakarta text-7xl font-extrabold text-accent">404</div>
+      <h1 class="mt-4 font-jakarta text-3xl font-bold text-primary">Page Not Found</h1>
+      <p class="mt-4 text-charcoal/70">The page you're looking for may have moved or no longer exists. Let's get you back on track.</p>
+      <div class="mt-8 flex flex-col flex-wrap justify-center gap-3 sm:flex-row">
+        <a href="/" class="rounded-md bg-accent px-6 py-3 font-bold text-white hover:bg-accent-hover">Back to Home</a>
+        <a href="/services/" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">View Services</a>
+        <a href="/contact/" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">Contact Us</a>
+      </div>
+      <p class="mt-8 text-sm text-charcoal/60">Need a roofer now? Call <a href={SITE.phoneHref} class="font-bold text-accent hover:underline">{SITE.phone}</a></p>
+    </div>
+  </section>
+</BaseLayout>

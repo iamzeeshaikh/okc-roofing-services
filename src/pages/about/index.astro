@@ -1,0 +1,115 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import HowItWorks from "../../components/HowItWorks.astro";
+import { SITE } from "../../data/site";
+
+const title = "About OKC Roofing Services | Local Oklahoma City Roofers";
+const description = "Learn about OKC Roofing Services—a local, licensed Oklahoma City roofing contractor specializing in hail damage, storm repair, replacement, and insurance claims.";
+
+const faqs = [
+  // TODO: Update with your real founding year and verified company details.
+  { question: "How long has OKC Roofing Services been in business?", answer: `We've proudly served the Oklahoma City metro for more than ${SITE.yearsInBusiness} years, repairing storm damage, replacing worn-out roofs, and guiding homeowners through insurance claims across the region.` },
+  { question: "What areas do you serve around Oklahoma City?", answer: "We serve the entire OKC metro, including Edmond, Norman, Moore, Midwest City, Yukon, Mustang, Bethany, Del City, Piedmont, Choctaw, Nichols Hills, The Village, Newcastle, Warr Acres, and the Deer Creek area." },
+  { question: "Are you licensed and insured in Oklahoma?", answer: "Yes. We're a licensed Oklahoma roofing contractor carrying general liability insurance and workers' compensation. We're happy to provide proof of insurance before any work begins." },
+  { question: "How large is your roofing crew?", answer: "We run experienced, local crews sized to handle everything from single-day repairs to full replacements on large, complex roofs. We staff each project appropriately to complete the work safely and on schedule." },
+  { question: "Do you use subcontractors?", answer: "We rely on our trusted, experienced crews and hold every job to the same high standard. When specialized trades are involved, we use only vetted professionals and remain fully accountable for the quality of the finished work." },
+  { question: "What warranties do you offer on your work?", answer: "Every project includes a written workmanship warranty, on top of the manufacturer's material warranty on your roofing system. We'll review the specifics of both with you before work begins." },
+  { question: "How do I get a free estimate?", answer: "Simply call us or fill out our online form to request a free, no-obligation inspection and written estimate. We'll schedule a convenient time, assess your roof, and explain your options clearly." },
+  { question: "Do you offer financing?", answer: "We work with homeowners to make roofing affordable and can discuss financing and payment options during your estimate. For covered storm claims, your out-of-pocket cost is often just your deductible." },
+  { question: "What sets you apart from other OKC roofers?", answer: "We're local and accountable—not out-of-state storm chasers. We give honest recommendations, advocate for you through the insurance process, use quality materials, and stand behind our work with a written warranty long after the job is done." },
+  { question: "How do I know I can trust your team?", answer: "We're a licensed, insured, locally based company with a verifiable OKC address. We provide proof of insurance, written estimates and warranties, honest assessments, and references on request—so you can feel confident before any work begins." },
+];
+
+const values = [
+  { icon: "🤝", title: "Honesty First", text: "We tell you what your roof actually needs—repair when repair is right, replacement only when it's warranted." },
+  { icon: "🏠", title: "Local & Accountable", text: "We're based right here in the OKC metro. Our reputation lives in this community, and we stand behind our work." },
+  { icon: "📋", title: "Insurance Advocacy", text: "We document damage thoroughly and guide you through the claims process so you get a fair outcome." },
+  { icon: "⭐", title: "Quality Workmanship", text: "Quality materials, skilled crews, and a workmanship warranty on every job." },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    name: SITE.name,
+    url: `${SITE.url}/about/`,
+    telephone: SITE.phone,
+    email: SITE.email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: SITE.address.street,
+      addressLocality: SITE.address.city,
+      addressRegion: SITE.address.state,
+      postalCode: SITE.address.zip,
+      addressCountry: "US",
+    },
+  },
+];
+---
+<BaseLayout {title} {description} {schema}>
+  <Breadcrumbs items={[{ label: "About" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">About OKC Roofing Services</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">Your trusted, local roofing contractor for Oklahoma City and the surrounding metro.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Our Story</h2>
+      <div class="mt-4 space-y-4 leading-relaxed text-charcoal/80">
+        <!-- TODO: Replace this company story with your real history, founders, and milestones. -->
+        <p>OKC Roofing Services was built on a simple idea: Oklahoma City homeowners deserve a roofer they can actually trust. After watching out-of-state storm chasers roll through the metro after every hailstorm—overpromising, underdelivering, and disappearing—we set out to be the opposite. A local company that shows up, does honest work, and is still here when you need us years later.</p>
+        <p>For more than {SITE.yearsInBusiness} years, we've helped families across Oklahoma City, Edmond, Norman, Moore, and the wider metro repair storm damage, replace worn-out roofs, and navigate insurance claims that can feel overwhelming. <!-- TODO: verify years in business -->We've completed thousands of roofs in some of the toughest weather conditions in the country, and we've learned exactly what it takes to build a roof that survives Oklahoma's hail, heat, and wind.</p>
+        <p>We're not the biggest company in town, and we don't want to be. We want to be the roofer your neighbor recommends—the one who answered the phone, gave a straight answer, and got the job done right.</p>
+      </div>
+
+      <h2 class="mt-12 font-jakarta text-2xl font-bold text-primary">Our Mission</h2>
+      <p class="mt-4 leading-relaxed text-charcoal/80">To protect Oklahoma City homes with quality roofing, honest advice, and genuine advocacy through the insurance process—delivered by local people who care about doing right by their neighbors.</p>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="bg-surface-alt">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h2 class="text-center font-jakarta text-2xl font-bold text-primary">Our Values</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        {values.map((v) => (
+          <div class="rounded-xl bg-white p-6 shadow-sm">
+            <div class="text-3xl" aria-hidden="true">{v.icon}</div>
+            <h3 class="mt-3 font-jakarta font-bold text-charcoal">{v.title}</h3>
+            <p class="mt-2 text-sm text-charcoal/70">{v.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Team placeholder -->
+  <section class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14 text-center">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Meet the Team</h2>
+      <!-- TODO: Add real team member photos, names, and roles here. Place photos in public/images/. -->
+      <p class="mt-4 text-charcoal/70">Our experienced, local crews take pride in every roof they install. Team photos and bios coming soon.</p>
+    </div>
+  </section>
+
+  <!-- Service area -->
+  <section class="bg-surface-alt">
+    <div class="mx-auto max-w-3xl px-4 py-14">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Where We Work</h2>
+      <p class="mt-4 leading-relaxed text-charcoal/80">We serve the entire Oklahoma City metro, from Bricktown and downtown OKC out to Edmond, Norman, Moore, Midwest City, Yukon, Mustang, Bethany, Del City, Piedmont, Choctaw, Nichols Hills, The Village, Newcastle, Warr Acres, and the Deer Creek area. If you're in the greater OKC region, we can help.</p>
+      <a href="/locations/" class="mt-4 inline-block font-semibold text-accent hover:underline">See all service areas →</a>
+    </div>
+  </section>
+
+  <HowItWorks />
+
+  <FAQ faqs={faqs} heading="About OKC Roofing Services FAQs" />
+
+  <CTASection bgDark={true} />
+</BaseLayout>

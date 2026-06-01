@@ -1,0 +1,94 @@
+---
+import { SITE } from "../data/site";
+import { SERVICES } from "../data/services";
+import { ROOFING_TYPES } from "../data/roofing-types";
+import { LOCATIONS } from "../data/locations";
+---
+<header class="sticky top-0 z-50 bg-primary text-white shadow-md">
+  <div class="mx-auto max-w-content px-4">
+    <div class="flex h-16 items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-2 font-jakarta text-lg font-bold leading-tight">
+        <svg class="h-8 w-8 flex-shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 11l9-7 9 7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M5 10v10h14V10" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M10 20v-5h4v5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>OKC Roofing<br class="hidden sm:block" /> Services</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+        <div class="group relative">
+          <a href="/services/" class="flex items-center gap-1 rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">Services <span aria-hidden="true" class="text-xs">▾</span></a>
+          <div class="invisible absolute left-0 top-full z-50 w-64 rounded-b-lg bg-white py-2 text-charcoal opacity-0 shadow-xl transition-all group-hover:visible group-hover:opacity-100">
+            {SERVICES.map((s) => (
+              <a href={`/services/${s.slug}/`} class="block px-4 py-2 text-sm hover:bg-surface-alt hover:text-primary">{s.shortName}</a>
+            ))}
+          </div>
+        </div>
+        <div class="group relative">
+          <a href="/roofing-types/" class="flex items-center gap-1 rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">Roofing Types <span aria-hidden="true" class="text-xs">▾</span></a>
+          <div class="invisible absolute left-0 top-full z-50 w-56 rounded-b-lg bg-white py-2 text-charcoal opacity-0 shadow-xl transition-all group-hover:visible group-hover:opacity-100">
+            {ROOFING_TYPES.map((t) => (
+              <a href={`/roofing-types/${t.slug}/`} class="block px-4 py-2 text-sm hover:bg-surface-alt hover:text-primary">{t.name}</a>
+            ))}
+          </div>
+        </div>
+        <div class="group relative">
+          <a href="/locations/" class="flex items-center gap-1 rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">Locations <span aria-hidden="true" class="text-xs">▾</span></a>
+          <div class="invisible absolute left-0 top-full z-50 grid w-80 grid-cols-2 gap-x-2 rounded-b-lg bg-white py-2 text-charcoal opacity-0 shadow-xl transition-all group-hover:visible group-hover:opacity-100">
+            {LOCATIONS.map((l) => (
+              <a href={`/locations/${l.slug}/`} class="block px-4 py-2 text-sm hover:bg-surface-alt hover:text-primary">{l.name}</a>
+            ))}
+          </div>
+        </div>
+        <a href="/blog/" class="rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">Blog</a>
+        <a href="/about/" class="rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">About</a>
+        <a href="/contact/" class="rounded px-3 py-2 text-sm font-medium hover:bg-primary-light">Contact</a>
+      </nav>
+
+      <!-- Right side actions -->
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href={SITE.phoneHref} class="flex items-center gap-1 text-sm font-semibold hover:text-accent-light">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.55.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.55 1 1 0 01-.24 1.02l-2.2 2.22z"/></svg>
+          {SITE.phone}
+        </a>
+        <a href="/get-a-quote/" class="rounded-md bg-accent px-4 py-2 text-sm font-bold text-white shadow hover:bg-accent-hover">Get Free Quote</a>
+      </div>
+
+      <!-- Mobile menu toggle (pure CSS checkbox hack) -->
+      <input type="checkbox" id="mobile-nav-toggle" class="peer hidden" aria-hidden="true" />
+      <label for="mobile-nav-toggle" class="cursor-pointer rounded p-2 hover:bg-primary-light lg:hidden" aria-label="Toggle navigation menu">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </label>
+
+      <!-- Mobile nav panel -->
+      <nav class="absolute left-0 right-0 top-full hidden max-h-[80vh] overflow-y-auto bg-primary-dark px-4 pb-6 pt-2 peer-checked:block lg:!hidden" aria-label="Mobile navigation">
+        <a href={SITE.phoneHref} class="mb-3 mt-2 block rounded-md bg-primary-light px-4 py-3 text-center font-semibold">📞 Call {SITE.phone}</a>
+        <a href="/get-a-quote/" class="mb-4 block rounded-md bg-accent px-4 py-3 text-center font-bold">Get Free Quote</a>
+        <details class="border-t border-primary-light py-2">
+          <summary class="cursor-pointer py-2 font-semibold">Services</summary>
+          <div class="pl-3">
+            {SERVICES.map((s) => (<a href={`/services/${s.slug}/`} class="block py-1.5 text-sm text-steel hover:text-white">{s.shortName}</a>))}
+          </div>
+        </details>
+        <details class="border-t border-primary-light py-2">
+          <summary class="cursor-pointer py-2 font-semibold">Roofing Types</summary>
+          <div class="pl-3">
+            {ROOFING_TYPES.map((t) => (<a href={`/roofing-types/${t.slug}/`} class="block py-1.5 text-sm text-steel hover:text-white">{t.name}</a>))}
+          </div>
+        </details>
+        <details class="border-t border-primary-light py-2">
+          <summary class="cursor-pointer py-2 font-semibold">Locations</summary>
+          <div class="grid grid-cols-2 pl-3">
+            {LOCATIONS.map((l) => (<a href={`/locations/${l.slug}/`} class="block py-1.5 text-sm text-steel hover:text-white">{l.name}</a>))}
+          </div>
+        </details>
+        <a href="/blog/" class="block border-t border-primary-light py-3 font-semibold">Blog</a>
+        <a href="/about/" class="block border-t border-primary-light py-3 font-semibold">About</a>
+        <a href="/contact/" class="block border-t border-primary-light py-3 font-semibold">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,27 @@
+---
+// Dismissible storm alert banner. Sits below the header.
+---
+<div id="storm-banner" class="bg-accent text-white">
+  <div class="mx-auto flex max-w-content items-center justify-between gap-3 px-4 py-2.5 text-sm">
+    <p class="flex items-center gap-2">
+      <span aria-hidden="true">⚠️</span>
+      <span>
+        <strong>Recent hail or storm damage?</strong>
+        Get a <a href="/services/hail-damage-roof-repair/" class="underline underline-offset-2 hover:text-primary-dark">FREE roof inspection</a>
+        &amp; <a href="/services/roof-insurance-claim-assistance/" class="underline underline-offset-2 hover:text-primary-dark">insurance claim help</a>.
+      </span>
+    </p>
+    <button id="storm-banner-close" type="button" aria-label="Dismiss banner" class="flex-shrink-0 rounded p-1 text-lg leading-none hover:bg-white/20">×</button>
+  </div>
+</div>
+<script>
+  const banner = document.getElementById("storm-banner");
+  const closeBtn = document.getElementById("storm-banner-close");
+  if (banner && sessionStorage.getItem("stormBannerDismissed") === "1") {
+    banner.style.display = "none";
+  }
+  closeBtn?.addEventListener("click", () => {
+    if (banner) banner.style.display = "none";
+    sessionStorage.setItem("stormBannerDismissed", "1");
+  });
+</script>

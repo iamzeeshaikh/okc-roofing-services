@@ -1,0 +1,80 @@
+---
+import { SITE } from "../data/site";
+import { SERVICES } from "../data/services";
+import { ROOFING_TYPES } from "../data/roofing-types";
+import { LOCATIONS } from "../data/locations";
+const year = new Date().getFullYear();
+---
+<footer class="bg-primary text-steel">
+  <div class="mx-auto max-w-content px-4 py-12">
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Company / NAP -->
+      <div>
+        <div class="mb-3 flex items-center gap-2 font-jakarta text-lg font-bold text-white">
+          <svg class="h-7 w-7 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 11l9-7 9 7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M5 10v10h14V10" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          OKC Roofing Services
+        </div>
+        <p class="mb-4 text-sm">Oklahoma City's trusted local roofing contractor for storm damage, hail repair, and full replacements.</p>
+        <address class="space-y-1 text-sm not-italic">
+          <p>{SITE.address.full}</p>
+          <p><a href={SITE.phoneHref} class="hover:text-white">{SITE.phone}</a></p>
+          <p><a href={`mailto:${SITE.email}`} class="hover:text-white">{SITE.email}</a></p>
+          <p class="pt-2">{SITE.hours}</p>
+          <p class="pt-2 text-xs text-steel/70">License: {SITE.licenseNumber} <!-- TODO: real OK contractor license --></p>
+        </address>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h3 class="mb-3 font-jakarta font-semibold text-white">Services</h3>
+        <ul class="space-y-2 text-sm">
+          {SERVICES.map((s) => (
+            <li><a href={`/services/${s.slug}/`} class="hover:text-white">{s.shortName}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div>
+        <h3 class="mb-3 font-jakarta font-semibold text-white">Company</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/about/" class="hover:text-white">About Us</a></li>
+          <li><a href="/reviews/" class="hover:text-white">Reviews</a></li>
+          <li><a href="/blog/" class="hover:text-white">Blog</a></li>
+          <li><a href="/get-a-quote/" class="hover:text-white">Get a Free Quote</a></li>
+          <li><a href="/contact/" class="hover:text-white">Contact</a></li>
+          <li><a href="/roofing-types/" class="hover:text-white">Roofing Types</a></li>
+        </ul>
+        <h3 class="mb-3 mt-5 font-jakarta font-semibold text-white">Materials</h3>
+        <ul class="space-y-2 text-sm">
+          {ROOFING_TYPES.map((t) => (
+            <li><a href={`/roofing-types/${t.slug}/`} class="hover:text-white">{t.name}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Service Areas -->
+      <div>
+        <h3 class="mb-3 font-jakarta font-semibold text-white">Service Areas</h3>
+        <ul class="grid grid-cols-2 gap-x-2 gap-y-2 text-sm">
+          {LOCATIONS.map((l) => (
+            <li><a href={`/locations/${l.slug}/`} class="hover:text-white">{l.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-primary-light">
+    <div class="mx-auto max-w-content px-4 py-6 text-xs text-steel/80">
+      <p>&copy; {year} OKC Roofing Services. All rights reserved.</p>
+      <p class="mt-2">
+        <!-- TODO: Before launch, replace all placeholder business details (phone, email, address, license number, years in business, and review data) with verified information. Do not publish ratings or reviews that are not from real, verifiable customers. -->
+        This website contains placeholder business information that must be updated before launch. Roofing material costs, lifespans, and insurance guidance are general estimates; consult a professional for advice specific to your home.
+      </p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,121 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import FAQ from "../../components/FAQ.astro";
+import CTASection from "../../components/CTASection.astro";
+import { LOCATIONS, getLocation } from "../../data/locations";
+import { SERVICES } from "../../data/services";
+import { SITE } from "../../data/site";
+
+export function getStaticPaths() {
+  return LOCATIONS.map((location) => ({
+    params: { slug: location.slug },
+    props: { location },
+  }));
+}
+
+const { location } = Astro.props;
+const nearby = location.nearbyAreas
+  .map((slug) => getLocation(slug))
+  .filter((l): l is NonNullable<typeof l> => Boolean(l));
+const canonical = `${SITE.url}/locations/${location.slug}/`;
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    name: `${SITE.name} – ${location.name}`,
+    url: canonical,
+    telephone: SITE.phone,
+    email: SITE.email,
+    image: `${SITE.url}/og-default.jpg`,
+    priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: SITE.address.street,
+      addressLocality: SITE.address.city,
+      addressRegion: SITE.address.state,
+      postalCode: SITE.address.zip,
+      addressCountry: "US",
+    },
+    areaServed: { "@type": "City", name: location.fullName },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: location.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  },
+];
+---
+<BaseLayout title={location.metaTitle} description={location.metaDescription} canonical={canonical} schema={schema}>
+  <Breadcrumbs items={[{ label: "Locations", href: "/locations/" }, { label: location.name }]} />
+
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">{location.headline}</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">{location.intro}</p>
+      <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+        <a href="/get-a-quote/" class="rounded-md bg-accent px-6 py-3 text-center font-bold text-white hover:bg-accent-hover">Free Inspection in {location.name}</a>
+        <a href={SITE.phoneHref} class="rounded-md border-2 border-white px-6 py-3 text-center font-bold hover:bg-white hover:text-primary">📞 {SITE.phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14">
+      <div class="content-body text-charcoal/80" set:html={location.content} />
+    </div>
+  </section>
+
+  <!-- Services in this area -->
+  <section class="bg-surface-alt">
+    <div class="mx-auto max-w-content px-4 py-12">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Roofing Services in {location.name}</h2>
+      <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {SERVICES.map((s) => (
+          <a href={`/services/${s.slug}/`} class="flex items-center gap-2 rounded-lg border border-steel/40 bg-white px-4 py-3 text-sm font-medium text-primary shadow-sm hover:border-accent hover:text-accent">
+            <span aria-hidden="true">{s.icon}</span> {s.shortName}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {nearby.length > 0 && (
+    <section class="bg-white">
+      <div class="mx-auto max-w-content px-4 py-12">
+        <h2 class="font-jakarta text-2xl font-bold text-primary">Nearby Areas We Serve</h2>
+        <div class="mt-5 flex flex-wrap gap-3">
+          {nearby.map((n) => (
+            <a href={`/locations/${n.slug}/`} class="rounded-full border border-steel bg-surface-alt px-4 py-2 text-sm font-medium text-primary hover:border-accent hover:text-accent">{n.name}</a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <FAQ faqs={location.faqs} heading={`Roofing in ${location.name}: FAQs`} />
+
+  <CTASection heading={`Need a Roofer in ${location.name}?`} bgDark={true} showForm={true} />
+</BaseLayout>
+
+<style is:global>
+  .content-body { line-height: 1.7; }
+  .content-body h2 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; margin: 2rem 0 0.75rem; color: #1B3A5B; }
+  .content-body h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: #1A1F24; }
+  .content-body p { margin: 0.75rem 0; line-height: 1.7; }
+  .content-body ul { list-style: disc; padding-left: 1.5rem; margin: 1rem 0; }
+  .content-body ol { list-style: decimal; padding-left: 1.5rem; margin: 1rem 0; }
+  .content-body li { margin: 0.4rem 0; }
+  .content-body strong { color: #1A1F24; }
+  .content-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.92rem; }
+  .content-body table th { background: #1B3A5B; color: #fff; padding: 0.75rem 1rem; text-align: left; }
+  .content-body table td { padding: 0.65rem 1rem; border-bottom: 1px solid #CBD5E1; }
+  .content-body table tr:nth-child(even) td { background: #F7F9FB; }
+  .content-body a { color: #F47B20; text-decoration: underline; }
+  .content-body a:hover { color: #d66a18; }
+</style>

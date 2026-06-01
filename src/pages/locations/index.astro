@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import LocationCard from "../../components/LocationCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import { LOCATIONS } from "../../data/locations";
+
+const title = "Roofing Service Areas | Oklahoma City Metro | OKC Roofing Services";
+const description = "OKC Roofing Services serves Oklahoma City and the surrounding metro—Edmond, Norman, Moore, Yukon, Mustang, and more. Find your local roofing service area.";
+
+const faqs = [
+  { question: "What areas around Oklahoma City do you serve?", answer: "We serve the entire OKC metro, including Oklahoma City, Edmond, Norman, Moore, Midwest City, Yukon, Mustang, Bethany, Del City, Piedmont, Choctaw, Nichols Hills, The Village, Newcastle, Warr Acres, and the Deer Creek area." },
+  { question: "Do you charge extra for suburbs outside OKC proper?", answer: "No. We serve the suburbs throughout the metro at the same fair pricing as Oklahoma City proper. Your estimate is based on the roof and the work, not your distance from downtown." },
+  { question: "How quickly can you reach my location for an emergency?", answer: "We prioritize emergency calls across the metro and respond as quickly as we safely can, often the same day after a storm. The faster we secure your roof, the less interior damage you'll face." },
+  { question: "Do you know local permit requirements in each city?", answer: "Yes. As a licensed local contractor, we're familiar with permit requirements in Oklahoma City and the surrounding suburbs and counties. We pull the necessary permits and ensure the work meets each jurisdiction's codes." },
+  { question: "Do you serve both north and south OKC suburbs?", answer: "Yes. We work throughout the metro—from northern communities like Edmond, Deer Creek, and Piedmont to southern areas like Moore, Norman, and Newcastle, and the eastern and western suburbs in between." },
+  { question: "Can you serve Edmond, Norman, and Moore on the same day?", answer: "Our crews work across the metro daily, so we can often schedule inspections or work in multiple suburbs on the same day. We'll coordinate timing with you when you book your free inspection." },
+  { question: "Do you work in rural areas outside the OKC metro?", answer: "We focus on the greater Oklahoma City metro and its surrounding communities, including semi-rural areas like Piedmont, Newcastle, and parts of Choctaw. If you're near the metro, contact us and we'll let you know if you're in our service zone." },
+  { question: "Is your free inspection available in all service areas?", answer: "Yes. Our free, no-obligation roof inspections are available throughout every community we serve across the OKC metro, complete with a written report and photos." },
+  { question: "Do local building codes vary across OKC suburbs?", answer: "They can. Permit requirements and building codes differ slightly between Oklahoma City, the suburbs, and the surrounding counties. As a licensed local contractor, we handle the permitting and ensure your project complies with local code." },
+  { question: "How do I know if my area is in your service zone?", answer: "If you're in the Oklahoma City metro or a nearby community, you're almost certainly within our service area. Browse the locations on this page or simply contact us, and we'll confirm and schedule your free inspection." },
+];
+---
+<BaseLayout {title} {description}>
+  <Breadcrumbs items={[{ label: "Locations" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">Roofing Services in the Oklahoma City Metro Area</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">We're proud to be local. From downtown OKC and Bricktown out to the suburbs, our crews serve homeowners across the entire metro with roof repair, replacement, storm damage work, and insurance claim help.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <p class="mx-auto mb-10 max-w-3xl text-center text-charcoal/70">
+        Select your community below to learn about the roofing services and local considerations specific to your area.
+      </p>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {LOCATIONS.map((l) => <LocationCard location={l} />)}
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} heading="Service Area FAQs" />
+
+  <CTASection bgDark={true} />
+</BaseLayout>

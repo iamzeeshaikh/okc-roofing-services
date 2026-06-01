@@ -1,0 +1,112 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import { getCollection, type CollectionEntry } from "astro:content";
+import { SITE } from "../../data/site";
+
+const blogFaqs = [
+  { question: "How do I know if my roof needs repair or replacement?", answer: "It depends on the roof's age, the extent of damage, and how many times it has been repaired. Localized damage on a roof with life left usually calls for a repair, while widespread damage or an aging, repeatedly patched roof points to replacement. A free professional inspection gives you an honest recommendation either way." },
+  { question: "Does homeowners insurance cover roof damage in Oklahoma?", answer: "In most cases, yes—hail and wind are covered perils under standard Oklahoma homeowners policies. If a qualifying storm damaged your roof, your insurer may cover repair or full replacement, minus your deductible. We document the damage and help you navigate the claim." },
+  { question: "How much does a roof inspection cost in OKC?", answer: "Our roof inspections are completely free and no-obligation throughout the Oklahoma City metro. You get an honest assessment and a written report with photos, with no pressure to buy anything." },
+  { question: "How long does a roof last in Oklahoma?", answer: "It depends on the material. Standard asphalt shingles often last 15–25 years in our climate, impact-resistant shingles longer, metal 40–70 years, and tile 50+ years. Oklahoma's hail and intense heat tend to shorten lifespans compared to milder regions." },
+  { question: "What should I do immediately after a hailstorm in OKC?", answer: "Stay off the roof, check for interior leaks and contain any water, and document any visible damage with photos. Then schedule a free professional inspection—much hail damage is hidden from the ground and can affect your insurance claim window if missed." },
+  { question: "How do I find a trustworthy roofing contractor in Oklahoma City?", answer: "Choose a local, licensed, insured roofer with a verifiable OKC address, a written workmanship warranty, and references. Avoid out-of-state storm chasers, high-pressure tactics, and anyone offering to waive your deductible (which is illegal in Oklahoma)." },
+  { question: "Can I stay in my home during a roof replacement?", answer: "Yes. You can stay home during a replacement, though you should expect noise, vibration, and crews working overhead throughout the day. We recommend keeping pets indoors and moving vehicles out of the driveway." },
+  { question: "What is an impact-resistant (Class 4) shingle?", answer: "Class 4 shingles are the highest-rated for impact resistance, engineered to withstand hail far better than standard shingles. In hail-prone OKC they're a smart upgrade and may qualify you for a discount on your homeowners insurance premium." },
+  { question: "How long does it take to replace a roof?", answer: "Most residential shingle replacements in the OKC metro are completed in one to two days, depending on roof size, pitch, and complexity. Metal, tile, and larger or more complex roofs take longer. We provide a clear timeline before work begins." },
+  { question: "Do you offer financing for roof replacement?", answer: "We work with homeowners to make roofing affordable and can discuss financing and payment options during your estimate. For covered storm claims, your out-of-pocket cost is often just your deductible." },
+];
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<"blog">;
+}
+const { post } = Astro.props;
+const { Content } = await post.render();
+
+const allPosts = (await getCollection("blog")).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+const related = allPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+
+const words = post.body.trim().split(/\s+/).length;
+const readingTime = Math.max(1, Math.round(words / 200));
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+const canonical = `${SITE.url}/blog/${post.slug}/`;
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.data.title,
+    description: post.data.description,
+    datePublished: post.data.date.toISOString(),
+    author: { "@type": "Organization", name: post.data.author },
+    publisher: {
+      "@type": "Organization",
+      name: SITE.name,
+      logo: { "@type": "ImageObject", url: `${SITE.url}/favicon.svg` },
+    },
+    mainEntityOfPage: canonical,
+    ...(post.data.image ? { image: post.data.image } : {}),
+  },
+];
+---
+<BaseLayout title={`${post.data.title} | OKC Roofing Services`} description={post.data.description} canonical={canonical} schema={schema}>
+  <Breadcrumbs items={[{ label: "Blog", href: "/blog/" }, { label: post.data.title }]} />
+
+  <article class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14">
+      <header>
+        <h1 class="font-jakarta text-4xl font-extrabold text-primary">{post.data.title}</h1>
+        <div class="mt-3 text-sm text-charcoal/50">{fmt(post.data.date)} · {post.data.author} · {readingTime} min read</div>
+      </header>
+      <div class="prose-content mt-8 space-y-4 leading-relaxed text-charcoal/85">
+        <Content />
+      </div>
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="bg-surface-alt">
+      <div class="mx-auto max-w-content px-4 py-12">
+        <h2 class="font-jakarta text-2xl font-bold text-primary">More Roofing Tips</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          {related.map((r) => (
+            <a href={`/blog/${r.slug}/`} class="group rounded-xl border border-steel/40 bg-white p-5 shadow-sm transition hover:shadow-md">
+              <h3 class="font-jakarta font-bold text-primary group-hover:text-accent">{r.data.title}</h3>
+              <p class="mt-2 text-sm text-charcoal/70">{r.data.description}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <FAQ faqs={blogFaqs} heading="Common Roofing Questions from OKC Homeowners" />
+
+  <CTASection bgDark={true} showForm={true} />
+</BaseLayout>
+
+<style is:global>
+  .prose-content h2 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; color: #1B3A5B; margin-top: 2rem; margin-bottom: 0.5rem; }
+  .prose-content h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.2rem; font-weight: 700; color: #1A1F24; margin-top: 1.5rem; margin-bottom: 0.4rem; }
+  .prose-content p { margin-bottom: 1rem; }
+  .prose-content ul, .prose-content ol { margin: 1rem 0 1rem 1.25rem; list-style: disc; }
+  .prose-content ol { list-style: decimal; }
+  .prose-content li { margin-bottom: 0.4rem; }
+  .prose-content strong { color: #1A1F24; }
+  .prose-content a { color: #F47B20; text-decoration: underline; }
+  .prose-content table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem; }
+  .prose-content th, .prose-content td { border: 1px solid #CBD5E1; padding: 0.5rem 0.75rem; text-align: left; }
+  .prose-content th { background: #F7F9FB; font-weight: 700; }
+</style>

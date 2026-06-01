@@ -1,0 +1,106 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import FAQ from "../../components/FAQ.astro";
+import CTASection from "../../components/CTASection.astro";
+import { ROOFING_TYPES } from "../../data/roofing-types";
+import { SITE } from "../../data/site";
+
+export function getStaticPaths() {
+  return ROOFING_TYPES.map((type) => ({
+    params: { slug: type.slug },
+    props: { type },
+  }));
+}
+
+const { type } = Astro.props;
+const canonical = `${SITE.url}/roofing-types/${type.slug}/`;
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `${type.name} Roofing Installation`,
+    description: type.description,
+    serviceType: `${type.name} Roofing`,
+    url: canonical,
+    areaServed: { "@type": "City", name: "Oklahoma City" },
+    provider: { "@type": "RoofingContractor", name: SITE.name, telephone: SITE.phone, url: SITE.url },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: type.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  },
+];
+---
+<BaseLayout title={type.metaTitle} description={type.metaDescription} canonical={canonical} schema={schema}>
+  <Breadcrumbs items={[{ label: "Roofing Types", href: "/roofing-types/" }, { label: type.name }]} />
+
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">{type.headline}</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">{type.description}</p>
+      <div class="mt-7 flex flex-wrap gap-4">
+        <div class="rounded-lg bg-primary-dark px-5 py-3">
+          <div class="text-xs uppercase tracking-wide text-steel">Cost Range</div>
+          <div class="font-jakarta text-lg font-bold text-accent">{type.costRange}</div>
+        </div>
+        <div class="rounded-lg bg-primary-dark px-5 py-3">
+          <div class="text-xs uppercase tracking-wide text-steel">Lifespan</div>
+          <div class="font-jakarta text-lg font-bold text-accent">{type.lifespan}</div>
+        </div>
+        <div class="rounded-lg bg-primary-dark px-5 py-3">
+          <div class="text-xs uppercase tracking-wide text-steel">Best For</div>
+          <div class="font-jakarta text-lg font-bold text-accent">{type.bestFor}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14">
+      <div class="content-body text-charcoal/80" set:html={type.longDescription} />
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2">
+        <div class="rounded-xl border border-green-200 bg-green-50 p-6">
+          <h2 class="font-jakarta text-lg font-bold text-green-800">Pros</h2>
+          <ul class="mt-3 space-y-2 text-sm text-charcoal/80">
+            {type.pros.map((p) => (<li class="flex gap-2"><span class="text-green-600">✓</span> {p}</li>))}
+          </ul>
+        </div>
+        <div class="rounded-xl border border-red-200 bg-red-50 p-6">
+          <h2 class="font-jakarta text-lg font-bold text-red-800">Cons</h2>
+          <ul class="mt-3 space-y-2 text-sm text-charcoal/80">
+            {type.cons.map((c) => (<li class="flex gap-2"><span class="text-red-500">✕</span> {c}</li>))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={type.faqs} heading={`${type.name} Roofing FAQs`} />
+
+  <CTASection heading={`Considering ${type.name} for Your OKC Home?`} bgDark={true} showForm={true} />
+</BaseLayout>
+
+<style is:global>
+  .content-body { line-height: 1.7; }
+  .content-body h2 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; margin: 2rem 0 0.75rem; color: #1B3A5B; }
+  .content-body h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: #1A1F24; }
+  .content-body p { margin: 0.75rem 0; line-height: 1.7; }
+  .content-body ul { list-style: disc; padding-left: 1.5rem; margin: 1rem 0; }
+  .content-body ol { list-style: decimal; padding-left: 1.5rem; margin: 1rem 0; }
+  .content-body li { margin: 0.4rem 0; }
+  .content-body strong { color: #1A1F24; }
+  .content-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.92rem; }
+  .content-body table th { background: #1B3A5B; color: #fff; padding: 0.75rem 1rem; text-align: left; }
+  .content-body table td { padding: 0.65rem 1rem; border-bottom: 1px solid #CBD5E1; }
+  .content-body table tr:nth-child(even) td { background: #F7F9FB; }
+  .content-body a { color: #F47B20; text-decoration: underline; }
+  .content-body a:hover { color: #d66a18; }
+</style>

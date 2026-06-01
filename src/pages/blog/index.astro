@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import { getCollection } from "astro:content";
+
+const title = "Roofing Tips & Guides for Oklahoma City Homeowners | OKC Roofing Blog";
+const description = "Expert roofing advice for Oklahoma City homeowners—roof costs, hail damage, insurance claims, material comparisons, and how to choose a trustworthy local roofer.";
+
+const faqs = [
+  { question: "How often should I have my roof inspected?", answer: "We recommend a professional inspection at least once a year, plus after any major hail or windstorm—which in OKC often means more than once a year. Regular inspections catch small issues early and help you plan maintenance to extend your roof's life." },
+  { question: "Can I do roofing repairs myself?", answer: "We strongly advise against DIY roof repairs. Roofs are dangerous to walk, especially Oklahoma's steeper pitches, and improper repairs often miss the true source of a leak or void your shingle warranty. A professional repair done right the first time is safer and cheaper in the long run." },
+  { question: "What's the best time of year to replace a roof in Oklahoma?", answer: "Roofs can be replaced year-round in Oklahoma, but late spring through fall offers the most reliable weather. Many homeowners replace after spring hail season once claims are settled. We monitor the forecast and schedule around storms to protect your exposed roof deck." },
+  { question: "How do I prepare my home for a roof replacement?", answer: "Move vehicles out of the driveway, cover items in the attic, take down fragile wall hangings, keep pets indoors, and clear the area around the house so crews have room to work. We'll walk you through everything before the project starts." },
+  { question: "What should a roofing written estimate include?", answer: "A clear estimate should list the scope of work, materials and quantities, labor, the tear-off and disposal, permits, warranty terms, and total price. We provide transparent written estimates so you know exactly what you're paying for." },
+  { question: "How do I spot a roofing scam in OKC?", answer: "Watch for door-to-door crews with out-of-state plates, high-pressure tactics, large upfront deposits, or offers to waive your deductible (which is illegal in Oklahoma). Choose a local, licensed, insured roofer with a verifiable OKC address and a written warranty." },
+  { question: "What does a roofing warranty actually cover?", answer: "There are two types: the manufacturer's warranty covers material defects, while the contractor's workmanship warranty covers installation. Read both carefully—coverage, duration, and transferability vary. We provide a written workmanship warranty on every job." },
+  { question: "How does Oklahoma's climate affect roofing decisions?", answer: "Oklahoma's frequent hail, high winds, and intense heat wear roofs faster than milder climates. That's why we often recommend impact-resistant Class 4 shingles or metal, proper attic ventilation, and quality underlayment to get the most life out of your roof." },
+  { question: "What is the #1 cause of roof leaks in Oklahoma homes?", answer: "In OKC, cracked pipe boots that fail in the intense heat are among the most common causes, along with deteriorated flashing and storm or hail damage. Water often enters far from where it shows up inside, so tracing the true source is essential." },
+  { question: "How do I understand a roofing invoice?", answer: "A clear invoice itemizes materials, labor, tear-off and disposal, permits, and any supplements, along with warranty information. If anything is unclear, a reputable roofer will explain each line—we're always happy to walk you through ours." },
+];
+
+const posts = (await getCollection("blog")).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+const featured = posts.find((p) => p.data.featured) ?? posts[0];
+const rest = posts.filter((p) => p.slug !== featured.slug);
+
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+---
+<BaseLayout {title} {description}>
+  <Breadcrumbs items={[{ label: "Blog" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">Roofing Tips for Oklahoma City Homeowners</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">Practical, honest guides on roof costs, storm and hail damage, insurance claims, and choosing the right materials and contractor in OKC.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <!-- Featured post -->
+      <a href={`/blog/${featured.slug}/`} class="group mb-12 block overflow-hidden rounded-2xl border border-steel/40 bg-surface-alt shadow-sm transition hover:shadow-lg">
+        <div class="grid md:grid-cols-2">
+          <div class="flex min-h-[12rem] items-center justify-center bg-primary p-8 text-center text-white">
+            <span class="font-jakarta text-xl font-bold">Featured Article</span>
+          </div>
+          <div class="p-8">
+            <div class="text-sm text-charcoal/50">{fmt(featured.data.date)} · {featured.data.author}</div>
+            <h2 class="mt-2 font-jakarta text-2xl font-bold text-primary group-hover:text-accent">{featured.data.title}</h2>
+            <p class="mt-3 text-charcoal/70">{featured.data.description}</p>
+            <span class="mt-4 inline-flex items-center gap-1 font-semibold text-accent">Read article <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Remaining posts -->
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {rest.map((post) => (
+          <a href={`/blog/${post.slug}/`} class="group flex flex-col rounded-xl border border-steel/40 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <div class="text-xs text-charcoal/50">{fmt(post.data.date)}</div>
+            <h3 class="mt-2 font-jakarta text-lg font-bold text-primary group-hover:text-accent">{post.data.title}</h3>
+            <p class="mt-2 flex-grow text-sm text-charcoal/70">{post.data.description}</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">Read more <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} heading="Roofing Knowledge FAQs" />
+
+  <CTASection bgDark={true} />
+</BaseLayout>

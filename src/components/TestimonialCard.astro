@@ -1,0 +1,27 @@
+---
+interface Props {
+  name: string;
+  location: string;
+  rating: number;
+  text: string;
+  date: string;
+}
+const { name, location, rating, text, date } = Astro.props;
+const stars = Array.from({ length: 5 }, (_, i) => i < Math.round(rating));
+---
+<!-- TODO: Replace this placeholder testimonial with a REAL, verifiable customer review.
+     Do not publish fabricated reviews. Pull genuine reviews from Google Business Profile,
+     Facebook, or BBB once you have them. -->
+<figure class="flex h-full flex-col rounded-xl border border-steel/40 bg-white p-6 shadow-sm">
+  <div class="mb-3 flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
+    {stars.map((filled) => (
+      <svg class={`h-5 w-5 ${filled ? "text-accent" : "text-steel"}`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 17.3 5.8 20.6l1.6-6.7L2.2 9.4l6.9-.6L12 2z"/></svg>
+    ))}
+  </div>
+  <blockquote class="flex-grow text-charcoal/80 leading-relaxed">"{text}"</blockquote>
+  <figcaption class="mt-4 border-t border-steel/30 pt-3 text-sm">
+    <span class="font-semibold text-primary">{name}</span>
+    <span class="text-charcoal/60"> · {location}</span>
+    <div class="text-xs text-charcoal/50">{date}</div>
+  </figcaption>
+</figure>

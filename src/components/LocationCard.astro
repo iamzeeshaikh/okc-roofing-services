@@ -1,0 +1,14 @@
+---
+import type { Location } from "../data/locations";
+interface Props {
+  location: Location;
+}
+const { location } = Astro.props;
+---
+<a href={`/locations/${location.slug}/`} class="group flex items-center justify-between gap-2 rounded-lg border border-steel/40 bg-white px-4 py-3 shadow-sm transition-all hover:border-accent/50 hover:shadow-md">
+  <span class="flex items-center gap-2 font-medium text-primary group-hover:text-accent">
+    <svg class="h-4 w-4 flex-shrink-0 text-accent" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+    {location.name}
+  </span>
+  <span aria-hidden="true" class="text-steel transition-transform group-hover:translate-x-1 group-hover:text-accent">→</span>
+</a>

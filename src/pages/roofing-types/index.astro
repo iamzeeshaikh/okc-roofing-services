@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import RoofingTypeCard from "../../components/RoofingTypeCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import FAQ from "../../components/FAQ.astro";
+import { ROOFING_TYPES } from "../../data/roofing-types";
+
+const title = "Roofing Materials We Install in Oklahoma City | Types & Costs";
+const description = "Compare roofing materials for Oklahoma City homes—asphalt shingle, metal, tile, TPO flat, and wood shake—with costs, lifespan, pros and cons for OKC's climate.";
+
+const faqs = [
+  { question: "What is the most popular roofing material in Oklahoma City?", answer: "Asphalt shingles, especially impact-resistant Class 4 grades, are by far the most popular choice in OKC for their balance of affordability, appearance, and storm resistance. Metal roofing is a growing premium option for homeowners wanting maximum durability." },
+  { question: "Which roofing material holds up best to OKC hailstorms?", answer: "Impact-resistant Class 4 asphalt shingles and metal roofing both stand up to hail far better than standard shingles. In Hail Alley, these are the materials we most often recommend for long-term storm resilience." },
+  { question: "What's the most energy-efficient roofing option for Oklahoma summers?", answer: "Reflective metal roofing and white TPO (on flat roofs) bounce solar heat away and can meaningfully lower cooling costs during OKC's brutal summers. Lighter-colored shingles also help compared to dark ones." },
+  { question: "Can I mix roofing materials on my home?", answer: "Yes. Many homes combine materials—for example, asphalt shingles on the main roof with metal accents over porches or bays, or a flat membrane on a low-slope section. We'll help you choose combinations that look great and perform well together." },
+  { question: "How do roofing material costs compare?", answer: "Asphalt shingles are the most affordable, followed by wood shake and TPO/flat systems, with metal and tile at the premium end. Tile and metal cost more upfront but last far longer, which can make them cost-effective over time." },
+  { question: "Can my HOA restrict which roofing material I use?", answer: "Yes. Many OKC-area HOAs have rules on roofing material, color, and style. We're happy to provide material details and documentation to help you secure HOA approval before work begins." },
+  { question: "Does my choice of roofing material affect my insurance premium?", answer: "It can. Impact-resistant Class 4 roofing often qualifies for an insurance discount in Oklahoma, while fire-resistant materials may be viewed favorably. Effects vary by carrier, so check with your insurer." },
+  { question: "What color roofing material is best for Oklahoma heat?", answer: "Lighter colors reflect more solar heat and can help keep your home cooler in our intense summers, while darker colors offer curb appeal and hide staining. We'll help you balance energy efficiency, looks, and any HOA rules." },
+  { question: "How long does installation take for different materials?", answer: "Asphalt shingles typically install in one to two days, metal in three to seven days, and tile a week or more, given the weight and meticulous work involved. We provide a clear timeline before any project begins." },
+  { question: "Do different materials come with different manufacturer warranties?", answer: "Yes. Asphalt shingles often carry 30-year to lifetime limited warranties, metal systems carry long paint and material warranties, and tile can last the life of the home. We add our own written workmanship warranty on every installation regardless of material." },
+];
+---
+<BaseLayout {title} {description}>
+  <Breadcrumbs items={[{ label: "Roofing Types" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">Roofing Materials We Install</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">Choosing the right material matters in Oklahoma City, where roofs face frequent hail, high winds, triple-digit summer heat, and the occasional ice storm. Here's how the most popular roofing materials perform in our climate.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <p class="mx-auto mb-10 max-w-3xl text-center text-charcoal/70">
+        Each material has trade-offs in cost, lifespan, and hail resistance. Explore your options below, and we'll help you pick the best fit for your home and budget.
+      </p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {ROOFING_TYPES.map((t) => <RoofingTypeCard type={t} />)}
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} heading="Roofing Materials FAQs" />
+
+  <CTASection bgDark={true} />
+</BaseLayout>

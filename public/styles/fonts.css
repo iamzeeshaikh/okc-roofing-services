@@ -1,0 +1,23 @@
+/* TODO: Download font files and place in public/fonts/
+   Plus Jakarta Sans: https://fonts.google.com/specimen/Plus+Jakarta+Sans (download, convert to woff2)
+   Inter: https://rsms.me/inter/ (download Inter.var.woff2 or individual weights)
+   Save the variable woff2 files as:
+     public/fonts/PlusJakartaSans-Variable.woff2
+     public/fonts/Inter-Variable.woff2
+   Until then, the system-ui fallback is used automatically via the Tailwind config. */
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/PlusJakartaSans-Variable.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/Inter-Variable.woff2') format('woff2');
+}
