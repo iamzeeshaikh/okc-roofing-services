@@ -20,6 +20,19 @@ const nearby = location.nearbyAreas
   .filter((l): l is NonNullable<typeof l> => Boolean(l));
 const canonical = `${SITE.url}/locations/${location.slug}/`;
 
+// Rotate through the roofing photo sets so location pages don't all repeat
+const locationPhotos = [
+  "/images/services/roof-replacement-1.webp",
+  "/images/services/shingle-roofing-1.webp",
+  "/images/services/roof-insurance-claim-assistance-1.webp",
+  "/images/services/metal-roofing-1.webp",
+  "/images/services/roof-insurance-claim-assistance-2.webp",
+  "/images/services/gutter-installation-repair-1.webp",
+];
+const locationImage = locationPhotos[
+  Math.max(0, LOCATIONS.findIndex((l) => l.slug === location.slug)) % locationPhotos.length
+];
+
 const schema = [
   {
     "@context": "https://schema.org",
@@ -68,6 +81,24 @@ const schema = [
   <section class="bg-white">
     <div class="mx-auto max-w-3xl px-4 py-14">
       <div class="content-body text-charcoal/80" set:html={location.content} />
+      <img
+        src={locationImage}
+        alt={`Roofing services in ${location.fullName} — OKC Roofing Services`}
+        class="mt-10 w-full rounded-xl shadow-sm"
+        width="1080"
+        height="1080"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="mt-6 overflow-hidden rounded-xl">
+        <iframe
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(location.fullName)}&z=12&output=embed`}
+          title={`Map of ${location.fullName} — service area of OKC Roofing Services`}
+          class="block h-56 w-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
     </div>
   </section>
 

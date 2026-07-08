@@ -9,6 +9,7 @@ keywords:
   - "Oklahoma roofing license"
   - "avoid roofing scams Oklahoma City"
 featured: false
+image: "/images/services/roof-insurance-claim-assistance-2.webp"
 imageAlt: "Homeowner reviewing a written roofing estimate with a licensed OKC contractor"
 ---
 

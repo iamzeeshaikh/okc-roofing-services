@@ -9,6 +9,7 @@ keywords:
   - "roof life expectancy OKC"
   - "when does a roof need replacing"
 featured: false
+image: "/images/services/roof-replacement-2.webp"
 imageAlt: "Aging roof on an Oklahoma City home approaching the end of its service life"
 ---
 

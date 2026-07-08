@@ -9,6 +9,7 @@ keywords:
   - "when to replace roof Oklahoma City"
   - "do I need a new roof"
 featured: false
+image: "/images/services/roof-repair-2.webp"
 imageAlt: "Worn asphalt shingle roof showing signs of age and damage"
 ---
 

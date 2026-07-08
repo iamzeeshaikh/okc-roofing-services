@@ -9,6 +9,7 @@ keywords:
   - "hail damage claim steps"
   - "roof claim adjuster OKC"
 featured: false
+image: "/images/services/roof-insurance-claim-assistance-1.webp"
 imageAlt: "Homeowner documenting hail damage to a roof for an insurance claim"
 ---
 

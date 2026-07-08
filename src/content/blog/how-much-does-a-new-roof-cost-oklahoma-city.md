@@ -9,6 +9,7 @@ keywords:
   - "how much does a roof cost OKC"
   - "roofing prices Oklahoma City"
 featured: true
+image: "/images/services/shingle-roofing-1.webp"
 imageAlt: "New asphalt shingle roof installed on an Oklahoma City home"
 ---
 

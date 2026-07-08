@@ -5,3 +5,10 @@ dist/
 !.env.example
 .DS_Store
 .astro/
+
+# macOS AppleDouble files (exFAT drive)
+._*
+**/._*
+
+# source images (site uses public/images)
+Images OKC roofing services/

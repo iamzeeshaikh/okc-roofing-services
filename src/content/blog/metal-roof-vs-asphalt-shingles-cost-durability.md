@@ -9,6 +9,7 @@ keywords:
   - "asphalt vs metal roof OKC"
   - "best roof value Oklahoma"
 featured: false
+image: "/images/services/metal-roofing-1.webp"
 imageAlt: "Standing seam metal roof beside an architectural asphalt shingle roof in Oklahoma City"
 ---
 

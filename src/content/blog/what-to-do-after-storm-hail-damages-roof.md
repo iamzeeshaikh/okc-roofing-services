@@ -9,6 +9,7 @@ keywords:
   - "hail damage roof Oklahoma City"
   - "storm chaser roofing warning"
 featured: false
+image: "/images/services/emergency-roof-repair-1.webp"
 imageAlt: "Tarp covering storm-damaged roof on an Oklahoma City home after a hailstorm"
 ---
 

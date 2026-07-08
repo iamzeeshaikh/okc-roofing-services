@@ -9,6 +9,7 @@ keywords:
   - "impact resistant shingles OKC"
   - "roofing materials Oklahoma climate"
 featured: false
+image: "/images/services/metal-roofing-2.webp"
 imageAlt: "Comparison of asphalt shingle and standing seam metal roofing on Oklahoma City homes"
 ---
 

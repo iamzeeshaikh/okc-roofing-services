@@ -9,6 +9,7 @@ keywords:
   - "homeowners insurance roof hail Oklahoma"
   - "ACV vs RCV roof claim"
 featured: true
+image: "/images/services/storm-damage-roof-repair-1.webp"
 imageAlt: "Hail-damaged asphalt shingles on an Oklahoma roof"
 ---
 

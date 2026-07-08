@@ -77,10 +77,15 @@ const schema = [
           </div>
         </div>
 
-        <!-- Map placeholder -->
-        <div class="mt-8 flex h-56 items-center justify-center rounded-xl border border-dashed border-steel bg-surface-alt text-center text-sm text-charcoal/50">
-          <!-- TODO: Embed a real Google Maps iframe for your business location/service area here. -->
-          <span>Map coming soon — embed Google Maps iframe here (TODO)</span>
+        <!-- TODO: Update map query to the real business address before launch -->
+        <div class="mt-8 overflow-hidden rounded-xl">
+          <iframe
+            src="https://maps.google.com/maps?q=Oklahoma+City,+OK&z=10&output=embed"
+            title="Map of the OKC Roofing Services service area — Oklahoma City metro"
+            class="block h-56 w-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
         </div>
       </div>
 

@@ -9,6 +9,7 @@ keywords:
   - "roof replacement Oklahoma City"
   - "when to replace a roof"
 featured: false
+image: "/images/services/roof-repair-1.webp"
 imageAlt: "Roofer inspecting a damaged section of an asphalt shingle roof in Oklahoma City"
 ---
 

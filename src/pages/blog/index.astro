@@ -43,9 +43,21 @@ const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month:
       <!-- Featured post -->
       <a href={`/blog/${featured.slug}/`} class="group mb-12 block overflow-hidden rounded-2xl border border-steel/40 bg-surface-alt shadow-sm transition hover:shadow-lg">
         <div class="grid md:grid-cols-2">
-          <div class="flex min-h-[12rem] items-center justify-center bg-primary p-8 text-center text-white">
-            <span class="font-jakarta text-xl font-bold">Featured Article</span>
-          </div>
+          {featured.data.image ? (
+            <img
+              src={featured.data.image}
+              alt={featured.data.imageAlt ?? featured.data.title}
+              class="h-full min-h-[12rem] w-full object-cover"
+              width="1080"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          ) : (
+            <div class="flex min-h-[12rem] items-center justify-center bg-primary p-8 text-center text-white">
+              <span class="font-jakarta text-xl font-bold">Featured Article</span>
+            </div>
+          )}
           <div class="p-8">
             <div class="text-sm text-charcoal/50">{fmt(featured.data.date)} · {featured.data.author}</div>
             <h2 class="mt-2 font-jakarta text-2xl font-bold text-primary group-hover:text-accent">{featured.data.title}</h2>
@@ -58,11 +70,26 @@ const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month:
       <!-- Remaining posts -->
       <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {rest.map((post) => (
-          <a href={`/blog/${post.slug}/`} class="group flex flex-col rounded-xl border border-steel/40 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
-            <div class="text-xs text-charcoal/50">{fmt(post.data.date)}</div>
-            <h3 class="mt-2 font-jakarta text-lg font-bold text-primary group-hover:text-accent">{post.data.title}</h3>
-            <p class="mt-2 flex-grow text-sm text-charcoal/70">{post.data.description}</p>
-            <span class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">Read more <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
+          <a href={`/blog/${post.slug}/`} class="group flex flex-col overflow-hidden rounded-xl border border-steel/40 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            {post.data.image && (
+              <div class="aspect-[16/9] overflow-hidden">
+                <img
+                  src={post.data.image}
+                  alt={post.data.imageAlt ?? post.data.title}
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  width="1080"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            )}
+            <div class="flex flex-grow flex-col p-6">
+              <div class="text-xs text-charcoal/50">{fmt(post.data.date)}</div>
+              <h3 class="mt-2 font-jakarta text-lg font-bold text-primary group-hover:text-accent">{post.data.title}</h3>
+              <p class="mt-2 flex-grow text-sm text-charcoal/70">{post.data.description}</p>
+              <span class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">Read more <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
+            </div>
           </a>
         ))}
       </div>
