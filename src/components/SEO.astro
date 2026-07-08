@@ -32,8 +32,7 @@ const ogImageURL = new URL(ogImage, siteURL).href;
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImageURL} />
-<!-- TODO: Add Google Search Console verification meta tag here -->
-<!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
+<meta name="google-site-verification" content="PjwDT-BfMNhcFaZWAWrvA1SkqLgH2STp285T7YOyGVw" />
 {schema.map((s) => (
   <script type="application/ld+json" set:html={JSON.stringify(s)} />
 ))}
