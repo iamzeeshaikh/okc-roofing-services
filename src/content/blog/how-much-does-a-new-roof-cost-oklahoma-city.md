@@ -42,7 +42,7 @@ These are general ranges for planning purposes. The only way to know your actual
 
 Here's the most important thing for OKC homeowners to understand: a large share of roof replacements in Oklahoma City are paid for largely by insurance, not out of pocket. Oklahoma City sits in the heart of "Hail Alley," and severe hailstorms damage thousands of metro roofs every year. If your roof has sustained hail or wind damage from a qualifying storm, your homeowners insurance may cover repair or even full replacement, minus your deductible.
 
-This completely changes the cost equation. A homeowner who assumes they're facing a $14,000 out-of-pocket replacement may find that, after a covered storm, their actual cost is just their deductible. That's why we always recommend a free roof inspection after any significant hailstorm — you may have damage you can't see, and you may be entitled to a covered claim. (Learn more in our guide on [how to file a roof insurance claim after a hailstorm](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
+This completely changes the cost equation. A homeowner who assumes they're facing a $14,000 out-of-pocket replacement may find that, after a covered storm, their actual cost is just their deductible. That's why we always recommend a free roof inspection after any significant hailstorm — you may have damage you can't see, and you may be entitled to a covered claim. (Learn more in our guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
 
 ## Don't Choose on Price Alone
 
