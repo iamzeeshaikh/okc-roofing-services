@@ -58,6 +58,8 @@ const schema = [
     "@type": "RoofingContractor",
     name: SITE.name,
     url: SITE.url,
+    // `image` alone does not satisfy the Organization logo requirement.
+    logo: { "@type": "ImageObject", url: `${SITE.url}/apple-touch-icon.png`, width: 180, height: 180 },
     telephone: SITE.phone,
     email: SITE.email,
     image: `${SITE.url}/og-default.jpg`,

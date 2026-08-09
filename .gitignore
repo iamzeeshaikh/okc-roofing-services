@@ -12,3 +12,4 @@ dist/
 
 # source images (site uses public/images)
 Images OKC roofing services/
+.vercel
