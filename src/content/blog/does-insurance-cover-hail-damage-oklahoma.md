@@ -1,6 +1,6 @@
 ---
 title: "Does Homeowners Insurance Cover Hail Damage in Oklahoma?"
-description: "Oklahoma sits in Hail Alley, so hail damage claims are common. Learn how homeowners policies handle hail, the difference between ACV and RCV, and what adjusters look for."
+description: "Oklahoma sits in Hail Alley, so hail claims are common. How policies handle hail, the ACV vs RCV difference, and what adjusters look for."
 date: 2026-01-20
 author: "OKC Roofing Services"
 keywords:

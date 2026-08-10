@@ -1,6 +1,6 @@
 ---
 title: "7 Signs You Need a Roof Replacement (OKC Homeowner's Guide)"
-description: "How to tell when it's time for a new roof in Oklahoma City. Seven clear warning signs every OKC homeowner should watch for, from age and missing shingles to storm damage."
+description: "How to tell when it's time for a new roof in Oklahoma City — seven warning signs, from age and missing shingles to storm damage."
 date: 2026-02-15
 author: "OKC Roofing Services"
 keywords:

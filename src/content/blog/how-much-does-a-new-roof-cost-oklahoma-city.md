@@ -1,6 +1,6 @@
 ---
 title: "How Much Does a New Roof Cost in Oklahoma City?"
-description: "A detailed breakdown of new roof costs in Oklahoma City, including price ranges by material, the factors that affect pricing, and how hail damage and insurance can change the math."
+description: "A breakdown of new roof costs in Oklahoma City: price ranges by material, the factors that affect pricing, and how hail damage changes it."
 date: 2026-01-12
 author: "OKC Roofing Services"
 keywords:

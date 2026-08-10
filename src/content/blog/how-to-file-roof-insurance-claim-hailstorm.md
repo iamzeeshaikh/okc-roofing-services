@@ -1,6 +1,6 @@
 ---
 title: "How to File a Roof Insurance Claim After a Hailstorm in OKC"
-description: "A step-by-step guide for Oklahoma City homeowners on filing a roof insurance claim after hail damage: documenting damage, calling a contractor, the adjuster visit, and the supplement process."
+description: "A step-by-step guide for OKC homeowners filing a roof insurance claim after hail: documenting damage, the adjuster visit, and supplements."
 date: 2026-02-03
 author: "OKC Roofing Services"
 keywords:
