@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/sitemap-index.xml", "destination": "/sitemap.xml", "permanent": true },
-    { "source": "/sitemap-0.xml", "destination": "/sitemap.xml", "permanent": true },
-    { "source": "/sitemap_index.xml", "destination": "/sitemap.xml", "permanent": true },
-    { "source": "/wp-sitemap.xml", "destination": "/sitemap.xml", "permanent": true }
+    { "source": "/sitemap-index.xml", "destination": "/sitemap.xml", "statusCode": 301 },
+    { "source": "/sitemap-0.xml", "destination": "/sitemap.xml", "statusCode": 301 },
+    { "source": "/sitemap_index.xml", "destination": "/sitemap.xml", "statusCode": 301 },
+    { "source": "/wp-sitemap.xml", "destination": "/sitemap.xml", "statusCode": 301 }
   ]
 }
