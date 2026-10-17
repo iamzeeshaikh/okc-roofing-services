@@ -6,18 +6,14 @@ interface Props {
 }
 const { compact = false, formId = "quote-form" } = Astro.props;
 ---
-<!-- TODO: This form uses Netlify Forms (data-netlify="true"). To use a different handler
-     (e.g. Formspree, a serverless function, or an email service), update the form action/method
-     and remove the Netlify attributes. Also configure a real notification email/CRM destination. -->
 <form
   id={formId}
   name="quote"
   method="POST"
-  data-netlify="true"
-  netlify-honeypot="bot-field"
+  action="/api/lead"
+  data-lead-form
   class={`space-y-4 ${compact ? "" : "rounded-xl bg-white p-6 shadow-lg ring-1 ring-steel/40"}`}
 >
-  <input type="hidden" name="form-name" value="quote" />
   <p class="hidden">
     <label>Don't fill this out if you're human: <input name="bot-field" /></label>
   </p>
@@ -69,7 +65,43 @@ const { compact = false, formId = "quote-form" } = Astro.props;
     </label>
   </div>
 
+  <p data-lead-status class="hidden rounded-md px-4 py-3 text-sm" role="status" aria-live="polite"></p>
+
   <button type="submit" class="w-full rounded-md bg-accent px-6 py-3 font-bold text-white shadow hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent/50">
     Request My Free Inspection
   </button>
 </form>
+
+<script>
+  // Sent with fetch so the visitor sees the result in place. Without JS the
+  // browser posts the form and the endpoint redirects to /contact/?sent=1.
+  const SENT = "Thanks — your request is in. We'll call you shortly to set up your free inspection.";
+  for (const form of document.querySelectorAll<HTMLFormElement>("form[data-lead-form]")) {
+    const status = form.querySelector<HTMLElement>("[data-lead-status]");
+    const show = (msg: string, ok: boolean) => {
+      if (!status) return;
+      status.textContent = msg;
+      status.className = `rounded-md px-4 py-3 text-sm ${ok ? "bg-green-50 text-green-800" : "bg-red-50 text-red-700"}`;
+    };
+    if (new URLSearchParams(location.search).get("sent") === "1") show(SENT, true);
+    form.addEventListener("submit", (e) => {
+      if (!form.checkValidity()) return;
+      e.preventDefault();
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (button) button.disabled = true;
+      fetch(form.action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>),
+      })
+        .then(async (r) => {
+          const out = await r.json().catch(() => ({}));
+          if (!r.ok || !out.ok) throw new Error(out.error || "We could not send your request just now. Please call us.");
+          form.reset();
+          show(SENT, true);
+        })
+        .catch((err: Error) => show(err.message, false))
+        .finally(() => { if (button) button.disabled = false; });
+    });
+  }
+</script>
