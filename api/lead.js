@@ -22,11 +22,11 @@ function readBody(req) {
   try { return Object.fromEntries(new URLSearchParams(String(b))); } catch { return {}; }
 }
 
-function back(req, res, ok, message) {
-  if (wantsJson(req)) return res.status(ok ? 200 : 500).json(ok ? { ok: true } : { ok: false, error: message });
+function back(req, res, ok, message, status = 500) {
+  if (wantsJson(req)) return res.status(ok ? 200 : status).json(ok ? { ok: true } : { ok: false, error: message });
   if (ok) { res.setHeader('Location', SUCCESS_PATH); return res.status(303).end(); }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
-  return res.status(500).send(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(SITE)}</title><body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;line-height:1.5"><h1 style="font-size:1.4rem">Your request was not sent</h1><p>${esc(message)}</p><p><a href="javascript:history.back()">Go back and try again</a></p></body>`);
+  return res.status(status).send(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(SITE)}</title><body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;line-height:1.5"><h1 style="font-size:1.4rem">Your request was not sent</h1><p>${esc(message)}</p><p><a href="javascript:history.back()">Go back and try again</a></p></body>`);
 }
 
 export default async function handler(req, res) {
@@ -35,7 +35,7 @@ export default async function handler(req, res) {
   const name = oneLine(data.name);
   const phone = oneLine(data.phone, 40);
   const email = oneLine(data.email, 254);
-  if (!name || (!phone && !email)) return back(req, res, false, 'Please enter your name and a phone number or email so we can reach you.');
+  if (!name || (!phone && !email)) return back(req, res, false, 'Please enter your name and a phone number or email so we can reach you.', 400);
 
   const spam = String(data['bot-field'] || '').trim() !== '';
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS } = process.env;
