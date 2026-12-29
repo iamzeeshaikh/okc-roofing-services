@@ -16,7 +16,7 @@ import { ROOFING_TYPES } from "../data/roofing-types";
 import { LOCATIONS } from "../data/locations";
 
 const title = "Oklahoma City Roofing Contractor | Roof Repair & Replacement";
-const description = "OKC Roofing Services is Oklahoma City's trusted local roofer for hail damage, storm repair, roof replacement & insurance claims. Free inspections. Call today!";
+const description = "Need a roofer in Oklahoma City? Compare roof repair, storm damage repair and replacement for OKC homes, then request a free inspection online.";
 
 const stats = [
   { value: `${SITE.yearsInBusiness}+`, label: "Years Experience" }, // TODO: verify
@@ -122,6 +122,30 @@ const schema = [
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {SERVICES.map((s) => <ServiceCard service={s} />)}
       </div>
+    </div>
+  </section>
+
+  <!-- Where to start -->
+  <section class="bg-surface-alt">
+    <div class="mx-auto max-w-3xl px-4 py-16">
+      <h2 class="font-jakarta text-3xl font-bold text-primary">Which Roofing Job Do You Need?</h2>
+      <p class="mt-4 leading-relaxed text-charcoal/80">Most people looking for a roofer in Oklahoma City start with something they can see: a stain, a shingle on the lawn, a dented gutter. Match it to the row below before you ask for a quote.</p>
+      <div class="mt-6 overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm text-charcoal/80">
+          <thead><tr class="bg-primary text-white"><th class="px-4 py-3">What you notice</th><th class="px-4 py-3">Where to start</th></tr></thead>
+          <tbody>
+            {[
+              ["Water is coming in now", "Emergency repair: a temporary cover first, the permanent fix after"],
+              ["One stain, or a few shingles missing", "Roof repair or leak repair"],
+              ["Dented gutters or vents after hail", "Inspection of every slope before you decide on a claim"],
+              ["Shingles curling or bald on several slopes", "Replacement estimate"],
+              ["Ponding water on a flat roof", "Flat or commercial roofing"],
+              ["No visible problem, but the roof is over 15 years old", "Inspection"],
+            ].map(([a, b]) => (<tr class="border-b border-steel/40 bg-white"><td class="px-4 py-3 font-medium text-charcoal">{a}</td><td class="px-4 py-3">{b}</td></tr>))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-6 leading-relaxed text-charcoal/80">If you are between the two, our guide to <a href="/blog/roof-repair-vs-replacement/" class="text-accent underline hover:text-accent-hover">choosing between roof repair and replacement</a> goes through age, damage and cost in turn. It helps to have the age of the roof and a few photos from the ground ready.</p>
     </div>
   </section>
 

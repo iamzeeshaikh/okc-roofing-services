@@ -58,8 +58,30 @@ export const SERVICES: Service[] = [
 <tr><td>Cost Range</td><td>$8,000–$18,000 asphalt, $15,000–$35,000+ metal (varies by scope)</td></tr>
 <tr><td>Insurance Eligible</td><td>Often — when hail or wind caused the damage</td></tr>
 <tr><td>Free Inspection</td><td>Yes — we inspect before every job</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real warranty terms</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
+
+<h2>Tear-Off or a Second Layer of Shingles?</h2>
+<p>Some homeowners ask whether new shingles can go straight over the old ones. That is called a re-cover, or layover. It skips the demolition, but nobody gets to see the wood underneath. The <a href='https://www.asphaltroofing.org/reroofing-replacement-vs-recover/' rel='noopener' target='_blank'>Asphalt Roofing Manufacturers Association</a> notes that most building codes allow no more than two roof coverings on a building, so a house that already has two layers normally needs both removed.</p>
+<table><thead><tr><th>Question</th><th>Complete tear-off</th><th>Layover</th></tr></thead><tbody>
+<tr><td>Is the decking checked?</td><td>Yes, all of it is exposed</td><td>No, it stays covered</td></tr>
+<tr><td>Can soft or rotted boards be replaced?</td><td>Yes, before the new roof goes on</td><td>Not without opening the roof</td></tr>
+<tr><td>Weight on the framing</td><td>One layer</td><td>Two layers</td></tr>
+<tr><td>Is it an option with two layers in place?</td><td>Yes</td><td>Normally not under code</td></tr>
+</tbody></table>
+<p>The replacements described on this page are full tear-offs.</p>
+
+<h2>What Changes the Price of a New Roof</h2>
+<p>The ranges in the table above are wide because two houses on the same street can need very different jobs. These are the things that move a quote:</p>
+<ul>
+<li><strong>Roof area, not floor area.</strong> Overhangs, garages and porches all count.</li>
+<li><strong>Pitch and height.</strong> Steep or two-story roofs are slower to work on.</li>
+<li><strong>Layers to remove.</strong> A second layer means more labor and more to haul away.</li>
+<li><strong>Decking repairs.</strong> The amount is only certain once the old roof is off, so ask for the price per sheet in advance.</li>
+<li><strong>Valleys, chimneys and skylights.</strong> Each one needs its own flashing work.</li>
+<li><strong>Material.</strong> Asphalt shingles cost less up front than metal.</li>
+</ul>
+<p>When you compare quotes, check that each one covers the same list: tear-off, underlayment, flashing, vents, decking price and disposal. A low total often leaves one of those out.</p>
 
 <h2>OKC-Specific Considerations</h2>
 <p>Central Oklahoma sits in one of the hardest-hit hail corridors in the country. Many of the replacements we do trace straight back to a storm, which is why our crews also handle <a href='/services/hail-damage-roof-repair/'>hail damage roof repair and storm-related replacements</a> and meet adjusters on site to document the full scope.</p>
@@ -278,8 +300,29 @@ export const SERVICES: Service[] = [
 <tr><td>Cost Range</td><td>$400–$3,000+ for repairs; often a deductible if covered (varies by scope)</td></tr>
 <tr><td>Insurance Eligible</td><td>Yes — wind and hail are covered perils in Oklahoma</td></tr>
 <tr><td>Free Inspection</td><td>Yes — we inspect before every job</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real warranty terms</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
+
+<h2>Wind, Hail or Debris: What Each One Leaves Behind</h2>
+<p>The National Weather Service <a href='https://www.weather.gov/safety/thunderstorm' rel='noopener' target='_blank'>calls a thunderstorm severe</a> when it can produce hail an inch across or wind gusts over 58 mph. The marks they leave are different, and so is the usual repair.</p>
+<table><thead><tr><th>Cause</th><th>What to look for from the ground</th><th>Usual repair question</th></tr></thead><tbody>
+<tr><td>Wind</td><td>Missing tabs, lifted edges, creased shingles, pieces in the yard</td><td>Can the slope be patched, or have the seals failed across it?</td></tr>
+<tr><td>Hail</td><td>Dents on gutters, downspouts and vents; granules washed out at the downspout</td><td>How many slopes show bruising?</td></tr>
+<tr><td>Falling limbs and debris</td><td>A visible puncture, bent flashing, a sagging spot</td><td>Is the decking below it broken?</td></tr>
+</tbody></table>
+
+<h2>What to Record Before Anything Is Moved</h2>
+<ol>
+<li>Write down the date and rough time of the storm.</li>
+<li>Photograph each side of the house from the ground, then the close-up damage you can reach safely.</li>
+<li>Photograph dented gutters, vents, air-conditioning fins and fences. They help show the hail was on your property.</li>
+<li>Photograph any ceiling stain or wet insulation, with the date.</li>
+<li>Keep receipts for tarps or other temporary protection.</li>
+</ol>
+<p>Stay off the roof while you do this, and keep well away from any downed power line.</p>
+
+<h2>Repair or Storm Damage Roof Replacement?</h2>
+<p>Damage on one slope of an otherwise sound roof is usually a repair. Replacement comes into the conversation when several slopes are hit, when the shingles are too brittle to lift without breaking, or when the decking has been wet for a while. The <a href='/services/roof-replacement/'>steps and price factors in a full roof replacement</a> are set out on their own page.</p>
 
 <h2>OKC-Specific Considerations</h2>
 <p>Oklahoma City sits in tornado alley and one of the most active hail corridors in the country, so storm season here means real roof damage, not just rattled nerves. The insurance side trips up most homeowners more than the roofing side, which is why we offer <a href='/services/roof-insurance-claim-assistance/'>help documenting and filing a storm-damage insurance claim</a>.</p>

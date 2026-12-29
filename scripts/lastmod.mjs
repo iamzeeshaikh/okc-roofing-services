@@ -79,6 +79,10 @@ for (const file of fs.readdirSync(path.join(ROOT, BLOG_DIR)).sort()) {
 }
 dates.posts = posts;
 
+// Per-page dates are written by hand when one entry in a shared data file changes; keep them.
+const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : {};
+dates.pages = previous.pages ?? {};
+
 fs.writeFileSync(OUT, `${JSON.stringify(dates, null, 2)}\n`);
 console.log(`Wrote ${path.relative(ROOT, OUT)}`);
 for (const [key, value] of Object.entries(dates)) {

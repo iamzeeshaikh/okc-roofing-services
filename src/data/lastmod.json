@@ -1,5 +1,5 @@
 {
-  "home": "2026-08-09T18:44:07+05:00",
+  "home": "2026-12-30T00:45:00+05:00",
   "about": "2026-08-09T18:44:07+05:00",
   "contact": "2026-08-09T18:44:07+05:00",
   "quote": "2026-07-08T23:52:36+05:00",
@@ -22,5 +22,11 @@
     "roof-repair-vs-replacement": "2026-08-10T00:53:30+05:00",
     "signs-you-need-roof-replacement": "2026-08-10T11:38:21+05:00",
     "what-to-do-after-storm-hail-damages-roof": "2026-08-10T00:53:30+05:00"
+  },
+  "pages": {
+    "services/roof-replacement": "2026-12-30T00:45:00+05:00",
+    "services/storm-damage-roof-repair": "2026-12-30T00:45:00+05:00",
+    "locations/moore": "2026-12-30T00:45:00+05:00",
+    "locations/oklahoma-city": "2026-12-30T00:45:00+05:00"
   }
 }

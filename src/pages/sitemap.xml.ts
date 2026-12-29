@@ -35,6 +35,10 @@ const xmlEscape = (value: string) =>
 
 type Entry = { loc: string; lastmod: string };
 
+/** Services and locations share one data file each, so a page edited on its own is dated here. */
+const pageDate = (path: string, shared: string) =>
+  (lastmod.pages as Record<string, string | undefined>)[path] ?? shared;
+
 export const GET: APIRoute = async () => {
   const posts = await getCollection("blog");
 
@@ -44,7 +48,7 @@ export const GET: APIRoute = async () => {
     { loc: url("services"), lastmod: lastmod.servicesIndex },
     ...SERVICES.map((service) => ({
       loc: url(`services/${service.slug}`),
-      lastmod: lastmod.service,
+      lastmod: pageDate(`services/${service.slug}`, lastmod.service),
     })),
     { loc: url("roofing-types"), lastmod: lastmod.roofingTypesIndex },
     ...ROOFING_TYPES.map((type) => ({
@@ -54,7 +58,7 @@ export const GET: APIRoute = async () => {
     { loc: url("locations"), lastmod: lastmod.locationsIndex },
     ...LOCATIONS.map((location) => ({
       loc: url(`locations/${location.slug}`),
-      lastmod: lastmod.location,
+      lastmod: pageDate(`locations/${location.slug}`, lastmod.location),
     })),
     { loc: url("blog"), lastmod: lastmod.blogIndex },
     ...posts

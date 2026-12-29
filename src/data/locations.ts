@@ -40,7 +40,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert primary OKC ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Too many to list. Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingle (dominant), metal (growing), TPO flat (commercial)</td></tr>
 <tr><td>Typical Home Age</td><td>Ranges from 1920s bungalows to brand-new construction</td></tr>
 <tr><td>Storm Exposure</td><td>Very High — heart of Hail Alley and Tornado Alley</td></tr>
@@ -307,7 +307,7 @@ export const LOCATIONS: Location[] = [
     headline: "Roofing Contractor in Moore, OK",
     intro:
       "Moore homeowners trust us for storm-resilient roofing. Few communities understand severe weather like Moore, and we deliver hail-resistant roofing, storm repair, and full replacements built for it.",
-    content: `<p>Moore knows severe weather better than almost any community in America. On May 20, 2013, an EF5 tornado — one of the most powerful ever recorded — tore a 1.3-mile-wide path through the city, destroying entire neighborhoods and killing 24 people. Moore has rebuilt since then, but the experience shaped how the community thinks about construction, resilience, and roofing in a way that sets it apart from every other OKC suburb. Residents here don't take storm-resilient roofing for granted.</p>
+    content: `<p>Moore knows severe weather better than almost any community in America. On May 20, 2013, an EF5 tornado — one of the most powerful ever recorded — tore a path up to 1.1 miles wide through the area, destroying entire neighborhoods and killing 24 people, according to the <a href='https://www.weather.gov/oun/events-20130520' rel='noopener' target='_blank'>National Weather Service record of the storm</a>. Moore has rebuilt since then, but the experience shaped how the community thinks about construction, resilience, and roofing in a way that sets it apart from every other OKC suburb. Residents here don't take storm-resilient roofing for granted.</p>
 
 <p>Beyond tornadoes, Moore sits directly in the path of supercells that track across the metro along the I-35 corridor. Hail is a near-annual problem. Many Moore roofs have been replaced multiple times — storm, rebuild, storm again. Our crews know this neighborhood's rhythm, its housing stock, and its insurance claim landscape intimately.</p>
 
@@ -320,9 +320,20 @@ export const LOCATIONS: Location[] = [
 <li><strong>Emergency tarping after events</strong> — when a major storm cuts through the I-35 corridor, our emergency team is mobilized for Moore addresses within hours</li>
 </ul>
 
+<h2>Roof Repair in Moore: Patch It or Replace It?</h2>
+<p>Age is the first thing to pin down. A house rebuilt after May 2013 may have a roof little more than ten years old, while one that came through the storm could be on its second or third. If you have the permit or invoice for the last roof, have it ready.</p>
+<table><thead><tr><th>What you see</th><th>Usual starting point</th></tr></thead><tbody>
+<tr><td>A few shingles missing on one slope</td><td>Repair, if matching shingles can be found</td></tr>
+<tr><td>One stain near a vent, chimney or wall</td><td>Check the flashing and pipe boot first</td></tr>
+<tr><td>Dented gutters and vents after hail</td><td>Inspection of every slope before deciding</td></tr>
+<tr><td>Curling or bald shingles on several slopes</td><td>Replacement estimate</td></tr>
+<tr><td>Water coming in now</td><td>Temporary cover first, permanent repair after</td></tr>
+</tbody></table>
+<p>For a small problem, the <a href='/services/roof-repair/'>roof repair service page</a> explains what a repair visit covers and when a patch stops being worth the money.</p>
+
 <h2>Service Area Overview — Moore</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Moore ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Impact-resistant asphalt shingles (popular), standard architectural shingles</td></tr>
 <tr><td>Typical Home Age</td><td>Mix of pre-2013 rebuilt homes and original stock from 1970s–2000s</td></tr>
 <tr><td>Storm Exposure</td><td>Extremely High — I-35 corridor catches direct tracks regularly</td></tr>
@@ -338,9 +349,9 @@ export const LOCATIONS: Location[] = [
       "hail damage roof Moore OK",
       "tornado roof repair Moore",
     ],
-    metaTitle: "Roofing Contractor in Moore, OK | OKC Roofing Services",
+    metaTitle: "Roof Repair & Roofing in Moore, OK | OKC Roofing Services",
     metaDescription:
-      "Storm-resilient roofing in Moore, OK. Hail and tornado damage repair, replacement, impact-resistant shingles, and insurance claim help. Free inspection.",
+      "Roof repair and replacement in Moore, OK. See when a patch is enough, when hail damage means a new roof, and how to request a free inspection online.",
     faqs: [
       {
         question: "Do you offer impact-resistant roofing in Moore?",
