@@ -136,7 +136,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Edmond</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Edmond ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Architectural shingles (most common), metal, tile (upscale estates)</td></tr>
 <tr><td>Typical Home Age</td><td>Ranges from 1960s UCO-area bungalows to brand-new estates</td></tr>
 <tr><td>Storm Exposure</td><td>High — north OKC County catches storms early in their eastward track</td></tr>
@@ -229,7 +229,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Norman</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Norman ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingle (all eras), some metal on newer builds</td></tr>
 <tr><td>Typical Home Age</td><td>1950s–1970s near OU; 2000s–present on east and west sides</td></tr>
 <tr><td>Storm Exposure</td><td>Very High — Cleveland County generates severe weather independently</td></tr>
@@ -427,7 +427,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Midwest City</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Midwest City ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (near-universal across the housing stock)</td></tr>
 <tr><td>Typical Home Age</td><td>1940s–1970s (majority); some newer infill</td></tr>
 <tr><td>Storm Exposure</td><td>High — eastern Oklahoma County storm corridor</td></tr>
@@ -520,7 +520,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Yukon</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Yukon ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (dominant); some metal on newer builds</td></tr>
 <tr><td>Typical Home Age</td><td>1980s–1990s (large portion); newer construction expanding west</td></tr>
 <tr><td>Storm Exposure</td><td>Very High — western metro catches incoming storm systems first</td></tr>
@@ -613,7 +613,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Mustang</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Mustang ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (standard and impact-resistant)</td></tr>
 <tr><td>Typical Home Age</td><td>Majority 2000s–2015; some older near original town center</td></tr>
 <tr><td>Storm Exposure</td><td>High — southwest metro path for plains-originating storms</td></tr>
@@ -706,7 +706,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Bethany</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Bethany ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (almost universal on mid-century stock)</td></tr>
 <tr><td>Typical Home Age</td><td>1950s–1970s (majority of housing stock)</td></tr>
 <tr><td>Storm Exposure</td><td>Moderate-High — northwest corridor exposure</td></tr>
@@ -799,7 +799,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Del City</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Del City ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (near-universal on post-war stock)</td></tr>
 <tr><td>Typical Home Age</td><td>1950s–1970s (majority); some infill newer construction</td></tr>
 <tr><td>Storm Exposure</td><td>High — eastern OKC County hail corridor</td></tr>
@@ -892,7 +892,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Piedmont</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Piedmont ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (residential), metal (some custom homes and outbuildings)</td></tr>
 <tr><td>Typical Home Age</td><td>1990s–2010s (majority of residential stock)</td></tr>
 <tr><td>Storm Exposure</td><td>Very High — open plains position with limited windbreaks</td></tr>
@@ -985,7 +985,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Choctaw</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Choctaw ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (residential majority); metal on some rural properties</td></tr>
 <tr><td>Typical Home Age</td><td>Mixed — older historic core; newer construction on larger lots</td></tr>
 <tr><td>Storm Exposure</td><td>High — eastern Oklahoma County hail and wind corridor</td></tr>
@@ -1078,7 +1078,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Nichols Hills</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Nichols Hills ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Tile, standing-seam metal, premium architectural shingles, cedar shake</td></tr>
 <tr><td>Typical Home Age</td><td>Ranges from 1920s estates to mid-century and newer custom builds</td></tr>
 <tr><td>Storm Exposure</td><td>High — same OKC metro hail corridor, with higher repair costs per event</td></tr>
@@ -1171,7 +1171,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — The Village</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert The Village ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Permit Authority</td><td>The Village city office (NOT OKC permit office)</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (near-universal on mid-century stock)</td></tr>
 <tr><td>Typical Home Age</td><td>1950s–1970s (large majority of housing stock)</td></tr>
@@ -1264,7 +1264,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Newcastle</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Newcastle ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (residential); metal (rural properties and outbuildings)</td></tr>
 <tr><td>Typical Home Age</td><td>1990s–2010s (majority); some older near original town center</td></tr>
 <tr><td>Storm Exposure</td><td>High — South Canadian River valley + open-plains position</td></tr>
@@ -1357,7 +1357,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Warr Acres</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Warr Acres ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>Asphalt shingles (standard on all mid-century stock)</td></tr>
 <tr><td>Typical Home Age</td><td>1950s–1970s (dominant housing stock)</td></tr>
 <tr><td>Storm Exposure</td><td>Moderate-High — northwest OKC corridor</td></tr>
@@ -1450,7 +1450,7 @@ export const LOCATIONS: Location[] = [
 
 <h2>Service Area Overview — Deer Creek</h2>
 <table><thead><tr><th>Detail</th><th>Info</th></tr></thead><tbody>
-<tr><td>ZIP Codes Served</td><td>// TODO: Insert Deer Creek area ZIP codes served</td></tr>
+<tr><td>ZIP Codes Served</td><td>Put your street address in the quote form to check coverage</td></tr>
 <tr><td>Common Roof Types</td><td>High-end architectural shingles, Class 4 impact-resistant, metal (growing)</td></tr>
 <tr><td>Typical Home Age</td><td>2000s–present (majority); some older acreage properties</td></tr>
 <tr><td>Storm Exposure</td><td>High — northwest plains position with limited windbreak buffering</td></tr>

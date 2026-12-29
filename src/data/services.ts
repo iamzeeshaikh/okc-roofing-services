@@ -190,7 +190,7 @@ export const SERVICES: Service[] = [
 <tr><td>Cost Range</td><td>$300–$1,500+ depending on scope (varies by scope)</td></tr>
 <tr><td>Insurance Eligible</td><td>Depends on cause — storm damage often qualifies</td></tr>
 <tr><td>Free Inspection</td><td>Yes — we inspect before every job</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real warranty terms</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
 
 <h2>OKC-Specific Considerations</h2>
@@ -432,7 +432,7 @@ export const SERVICES: Service[] = [
 <tr><td>Insurance Eligible</td><td>Yes — hail is a covered peril under most Oklahoma policies</td></tr>
 <tr><td>Typical Outcome</td><td>Repair or full replacement (scope determined by adjuster + contractor)</td></tr>
 <tr><td>Claim Deadline</td><td>File promptly — most OK policies require filing within 1–2 years of storm</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real workmanship warranty terms before launch</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
 
 <h2>OKC-Specific: Why You Need a Hail Specialist Here</h2>
@@ -656,7 +656,7 @@ export const SERVICES: Service[] = [
 <tr><td>Common Repair Cost</td><td>A few hundred dollars for pipe boot or flashing; more if decking is involved</td></tr>
 <tr><td>Insurance Eligible</td><td>Sometimes — if storm or hail caused the damage</td></tr>
 <tr><td>Emergency Tarping</td><td>Available for active leaks</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real workmanship warranty terms before launch</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
 
 <h2>OKC-Specific Considerations</h2>
@@ -868,7 +868,7 @@ export const SERVICES: Service[] = [
 <tr><td>Lifespan</td><td>40–70 years</td></tr>
 <tr><td>Installation Time</td><td>3–7 days depending on home size and profile</td></tr>
 <tr><td>Hail Resistance</td><td>Excellent — Class 4 options available</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real workmanship warranty terms before launch</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
 
 <h2>OKC-Specific Considerations</h2>
@@ -968,7 +968,7 @@ export const SERVICES: Service[] = [
 <tr><td>Lifespan</td><td>15–30 yrs (Class 4 on the higher end in OKC's climate)</td></tr>
 <tr><td>Installation Time</td><td>1–2 days for most residential roofs</td></tr>
 <tr><td>Insurance Eligible</td><td>Yes — many OKC shingle roofs are replaced through approved storm claims</td></tr>
-<tr><td>Warranty</td><td>// TODO: Insert real workmanship warranty terms before launch</td></tr>
+<tr><td>Warranty</td><td>Ask for the written workmanship and manufacturer terms with your estimate</td></tr>
 </tbody></table>
 
 <h2>OKC-Specific: Ventilation Is Not Optional</h2>
