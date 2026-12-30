@@ -32,7 +32,7 @@ const SOURCES = {
   about: ["src/pages/about/index.astro"],
   contact: ["src/pages/contact/index.astro", "src/components/QuoteForm.astro"],
   quote: ["src/pages/get-a-quote/index.astro", "src/components/QuoteForm.astro"],
-  reviews: ["src/pages/reviews/index.astro", "src/components/TestimonialCard.astro"],
+  reviews: ["src/pages/reviews/index.astro"],
   blogIndex: ["src/pages/blog/index.astro"],
   servicesIndex: ["src/pages/services/index.astro", "src/components/ServiceCard.astro"],
   service: ["src/pages/services/[slug].astro", "src/data/services.ts"],

@@ -1,73 +1,77 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import TestimonialCard from "../../components/TestimonialCard.astro";
 import CTASection from "../../components/CTASection.astro";
 import FAQ from "../../components/FAQ.astro";
-import { SITE } from "../../data/site";
 
-const title = "Customer Reviews | OKC Roofing Services";
-const description = "Read reviews from Oklahoma City homeowners who trusted OKC Roofing Services for hail damage repair, roof replacement, and insurance claim help.";
+const title = "Roofer Reviews in Oklahoma City: How to Check a Roofer";
+const description = "How to check a roofer in Oklahoma: read reviews with care, look up the state registration, ask for proof of insurance, and know where to complain.";
 
 const faqs = [
-  { question: "How can I leave a review for OKC Roofing Services?", answer: "We'd be grateful for your feedback. You can leave a review through our Google Business Profile or Facebook page using the review buttons on this page—it only takes a minute and helps other OKC homeowners find a roofer they can trust." },
-  // TODO: Once you have genuine, verifiable reviews published, update this answer accordingly.
-  { question: "Are these reviews from real customers?", answer: "We are committed to publishing only genuine, verifiable reviews from real Oklahoma City customers. Any placeholder content shown during site setup will be replaced with authentic customer reviews sourced from Google, Facebook, and the BBB before launch." },
-  { question: "What is your average customer rating?", answer: `Our goal is to earn a top rating on every job. Once verified, our current average rating and review count are displayed at the top of this page so you can see how OKC homeowners rate our work.` },
-  { question: "How do you handle complaints or warranty claims?", answer: "We take every concern seriously. If something isn't right, we want to know so we can make it right. Our written workmanship warranty means we'll return to address any issue related to our work promptly and professionally." },
-  // TODO: Confirm BBB accreditation status and update this answer.
-  { question: "Are you accredited by the BBB?", answer: "We hold ourselves to the standards of accountability and customer service that organizations like the BBB represent. Please verify our current accreditation status on the BBB website before launch." },
-  { question: "Do you have before-and-after photos of past work?", answer: "Yes. We're happy to share before-and-after photos from completed projects so you can see the quality of our craftsmanship on roofs similar to yours." },
-  { question: "Can I speak with a past customer as a reference?", answer: "Absolutely. We can provide references from past customers on request so you can hear directly about their experience working with us." },
-  { question: "What warranty do you provide?", answer: "Every project includes a written workmanship warranty, on top of the manufacturer's material warranty on your roofing system. We'll review the specifics of both with you before work begins." },
-  { question: "How do you ensure quality on every job?", answer: "We use experienced local crews, quality materials installed to manufacturer specifications, and thorough cleanup including magnetic nail sweeps. We stand behind every roof with a written workmanship warranty." },
-  { question: "What happens if I'm not satisfied with the work?", answer: "Your satisfaction matters to us. If you have any concern about the work, contact us and we'll address it under our workmanship warranty. As a local, accountable company, our reputation depends on making every customer happy." },
+  { question: "Why are there no reviews on this page?", answer: "The site has no verified customer reviews to publish. It explains how to check a roofer instead." },
+  { question: "Do roofers need a license in Oklahoma?", answer: "They need to be registered with the Construction Industries Board. Commercial roofing also needs a commercial endorsement." },
+  { question: "How do I look up a roofer's registration?", answer: "Use the free search on the Construction Industries Board website. Search the exact company name, then compare it with the name on your contract and insurance certificate." },
+  { question: "How much insurance should an Oklahoma roofer have?", answer: "The state asks for proof of at least $500,000 in liability insurance for residential roofers and $1,000,000 for commercial roofers. Ask to see a current certificate." },
+  { question: "Does registration mean the roofer is good?", answer: "No. It shows that the roofer has met the state's registration rules. You still need references, a written estimate and a clear warranty." },
+  { question: "How can I spot a fake review?", answer: "Look for vague praise with no detail, many reviews posted close together, and reviewers with no other history. One sign alone proves nothing, so look at the pattern." },
+  { question: "What should I ask a past customer?", answer: "Ask whether the price changed, whether the crew cleaned up, whether the roof has leaked since, and how the company handled any problem." },
+  { question: "Can a roofer pay my insurance deductible?", answer: "No. Oklahoma law says a roofing contractor may not advertise or promise to pay any part of an insurance deductible (59 O.S. 1151.30)." },
+  { question: "Where do I complain about a roofer in Oklahoma?", answer: "Send registration complaints to the Construction Industries Board. For money disputes or unfinished work, contact the Attorney General's Consumer Protection Unit." },
+  { question: "Should I pay a deposit for a roof?", answer: "A deposit can be normal, but be careful with a large one. Tie each payment to a stage of the work, and keep the final payment until the job is finished and cleaned up." },
 ];
 
-// TODO: Replace all placeholder reviews below with REAL, verifiable customer reviews.
-// Do not publish fabricated reviews. Source genuine reviews from Google, Facebook, or BBB.
-const reviews = [
-  { name: "Sample Customer", location: "Oklahoma City, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Edmond, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Norman, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Moore, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Yukon, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Midwest City, OK", rating: 5, text: "Placeholder review. Replace with a real, verifiable customer review before launch.", date: "2026" },
+const checks = [
+  ["State registration", "Search the name with the Construction Industries Board", "No result, or a name that doesn't match the contract"],
+  ["Insurance", "Ask for a certificate of liability insurance and call the insurer on it", "An expired certificate, or a refusal to send one"],
+  ["Address", "Look up the street address on a map", "Only a mailbox, a hotel or no address at all"],
+  ["Past work", "Ask for two local jobs that are at least a year old", "Only photos, with no addresses or names"],
+  ["Contract", "Read the scope, price, payment dates and both warranties", "Blank spaces, or pressure to sign today"],
 ];
 ---
 <BaseLayout {title} {description}>
-  <Breadcrumbs items={[{ label: "Reviews" }]} />
+  <Breadcrumbs items={[{ label: "How to Check a Roofer" }]} />
   <section class="bg-primary text-white">
-    <div class="mx-auto max-w-content px-4 py-14 text-center">
-      <h1 class="font-jakarta text-4xl font-extrabold">Customer Reviews</h1>
-      <!-- TODO: Only display the rating/review count below once you have real, verifiable reviews. -->
-      <p class="mt-4 text-lg text-steel">Rated {SITE.rating}★ by {SITE.reviewCount}+ Oklahoma City homeowners <span class="text-sm">(placeholder — verify before launch)</span></p>
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">Roofer Reviews: How to Check a Roofer in Oklahoma City</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">This site has no verified customer reviews of its own, so it shows none. Here is how to check the reviews, registration and insurance of any roofer you are thinking of hiring.</p>
     </div>
   </section>
 
   <section class="bg-white">
-    <div class="mx-auto max-w-content px-4 py-14">
-      <p class="mx-auto mb-8 max-w-2xl rounded-lg bg-accent/10 p-3 text-center text-sm text-accent-dark">
-        The reviews below are placeholders. Replace them with genuine, verifiable customer reviews before launch.
-      </p>
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {reviews.map((r) => <TestimonialCard {...r} />)}
+    <div class="mx-auto max-w-3xl px-4 py-14 leading-relaxed text-charcoal/80">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Five Checks Before You Sign</h2>
+      <div class="mt-5 overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead><tr class="bg-primary text-white"><th class="px-4 py-3">Check</th><th class="px-4 py-3">What to do</th><th class="px-4 py-3">Warning sign</th></tr></thead>
+          <tbody>
+            {checks.map(([a, b, c]) => (<tr class="border-b border-steel/40"><td class="px-4 py-3 font-medium text-charcoal">{a}</td><td class="px-4 py-3">{b}</td><td class="px-4 py-3">{c}</td></tr>))}
+          </tbody>
+        </table>
       </div>
 
-      <div class="mt-12 rounded-xl bg-surface-alt p-8 text-center">
-        <h2 class="font-jakarta text-2xl font-bold text-primary">Worked With Us? Leave a Review!</h2>
-        <p class="mt-3 text-charcoal/70">Your feedback helps other Oklahoma City homeowners find a roofer they can trust.</p>
-        <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-          <!-- TODO: Replace href="#" with your real Google Business Profile review link. -->
-          <a href="#" class="rounded-md bg-accent px-6 py-3 font-bold text-white hover:bg-accent-hover">Review us on Google</a>
-          <!-- TODO: Replace href="#" with your real BBB / Facebook review link. -->
-          <a href="#" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">Review us on Facebook</a>
-        </div>
-      </div>
+      <h2 class="mt-12 font-jakarta text-2xl font-bold text-primary">Look Up the State Registration First</h2>
+      <p class="mt-4">Oklahoma requires roofing contractors to register with the Construction Industries Board (CIB). The board's <a href="https://oklahoma.gov/cib/consumers/are-they-licensed.html" rel="noopener" target="_blank" class="text-accent underline hover:text-accent-hover">search for registered roofing contractors</a> is free. Check that the name on the registration matches the name on your contract.</p>
+      <p class="mt-4">The CIB asks residential roofers for proof of at least $500,000 in liability insurance, and commercial roofers for at least $1,000,000, on its <a href="https://oklahoma.gov/cib/your-industry/roofing/active-roofing-contractor-requirements.html" rel="noopener" target="_blank" class="text-accent underline hover:text-accent-hover">list of roofing registration requirements</a>. Registration is renewed every year, so check that it is current. It does not prove that the work will be good.</p>
+
+      <h2 class="mt-12 font-jakarta text-2xl font-bold text-primary">How to Read Roofing Reviews</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>Read the lowest reviews first, and see how the company answered them.</li>
+        <li>Look for detail: the kind of roof, the area, how long the job took, what went wrong.</li>
+        <li>Check the dates. Many five-star reviews in the same week tell you little.</li>
+        <li>Compare more than one site, and look for the same company name on each.</li>
+        <li>Give more weight to reviews written a year or more after the job, because installation faults take time to show.</li>
+      </ul>
+
+      <h2 class="mt-12 font-jakarta text-2xl font-bold text-primary">Be Careful With Deductible Offers</h2>
+      <p class="mt-4">Under <a href="https://oklahoma.gov/content/dam/ok/en/cib/documents/your-industry/roofing-industry/title_59_roofing_contractor_registration_act.pdf" rel="noopener" target="_blank" class="text-accent underline hover:text-accent-hover">the Roofing Contractor Registration Act</a> (59 O.S. 1151.30), a roofing contractor may not advertise or promise to pay any part of your insurance deductible. If a roofer offers to, treat it as a reason to walk away.</p>
+
+      <h2 class="mt-12 font-jakarta text-2xl font-bold text-primary">If Something Goes Wrong</h2>
+      <p class="mt-4">Write to the roofer first and keep copies. The CIB handles registration problems, but not poor workmanship, money disputes or unfinished work. Its <a href="https://oklahoma.gov/cib/your-industry/roofing/roofing-information-for-consumers.html" rel="noopener" target="_blank" class="text-accent underline hover:text-accent-hover">roofing information for consumers</a> points to the Attorney General's Consumer Protection Unit for those.</p>
+      <p class="mt-4">For more questions to ask at the first meeting, read <a href="/blog/how-to-choose-roofing-contractor-okc/" class="text-accent underline hover:text-accent-hover">how to choose a roofing contractor in OKC</a>.</p>
     </div>
   </section>
 
-  <FAQ faqs={faqs} heading="Reviews & Quality FAQs" />
+  <FAQ faqs={faqs} heading="Checking a Roofer: FAQs" />
 
   <CTASection bgDark={true} />
 </BaseLayout>

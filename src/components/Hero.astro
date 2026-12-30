@@ -1,5 +1,4 @@
 ---
-import { SITE } from "../data/site";
 import QuoteForm from "./QuoteForm.astro";
 interface Props {
   title: string;
@@ -11,26 +10,18 @@ interface Props {
 const {
   title,
   subtitle,
-  ctaText = "Get Free Inspection",
+  ctaText = "Request a Quote",
   ctaHref = "/get-a-quote/",
   showForm = false,
 } = Astro.props;
 
-const badges = [
-  { icon: "🛡️", label: "Licensed & Insured" },
-  { icon: "🔍", label: "Free Inspections" },
-  { icon: "🏠", label: "Local OKC Roofers" },
-  { icon: "📋", label: "Insurance Specialists" },
-];
 ---
-<!-- TODO: Replace with a real, high-quality hero image of an OKC roofing project.
-     Place the file at public/images/hero-bg.webp (see public/images/README.txt). -->
 <section class="relative isolate overflow-hidden bg-primary text-white">
   <!-- Real <img> tag so search engines can read the hero image (CSS background-image is invisible to crawlers).
        Eager-loaded and high priority because it is above the fold (LCP element). -->
   <img
     src="/images/hero-bg.webp"
-    alt="Roofing crew installing a new roof on an Oklahoma City home"
+    alt="Roofing crew installing a new roof"
     loading="eager"
     fetchpriority="high"
     decoding="async"
@@ -45,19 +36,12 @@ const badges = [
         <p class="mt-5 text-lg text-steel sm:text-xl">{subtitle}</p>
         <div class={`mt-8 flex flex-col gap-3 sm:flex-row ${showForm ? "" : "justify-center"}`}>
           <a href={ctaHref} class="rounded-md bg-accent px-7 py-3.5 text-center font-bold text-white shadow-lg hover:bg-accent-hover">{ctaText}</a>
-          <a href={SITE.phoneHref} class="rounded-md border-2 border-white px-7 py-3.5 text-center font-bold text-white hover:bg-white hover:text-primary">📞 Call {SITE.phone}</a>
+          <a href="/reviews/" class="rounded-md border-2 border-white px-7 py-3.5 text-center font-bold text-white hover:bg-white hover:text-primary">How to Check a Roofer</a>
         </div>
-        <ul class={`mt-10 flex flex-wrap gap-x-6 gap-y-3 ${showForm ? "" : "justify-center"}`}>
-          {badges.map((b) => (
-            <li class="flex items-center gap-2 text-sm font-medium text-steel">
-              <span class="text-lg" aria-hidden="true">{b.icon}</span> {b.label}
-            </li>
-          ))}
-        </ul>
       </div>
       {showForm && (
         <div class="rounded-xl bg-white p-2 shadow-2xl">
-          <div class="rounded-lg bg-primary px-4 py-3 text-center font-jakarta font-bold text-white">Get Your Free Roof Inspection</div>
+          <div class="rounded-lg bg-primary px-4 py-3 text-center font-jakarta font-bold text-white">Request a Roofing Quote</div>
           <div class="p-2 text-charcoal">
             <QuoteForm compact={true} formId="hero-quote-form" />
           </div>

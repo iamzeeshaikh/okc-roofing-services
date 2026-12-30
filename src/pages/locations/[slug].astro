@@ -36,33 +36,12 @@ const locationImage = locationPhotos[
 const schema = [
   {
     "@context": "https://schema.org",
-    "@type": "RoofingContractor",
-    name: `${SITE.name} – ${location.name}`,
+    "@type": "WebPage",
+    name: location.metaTitle,
+    description: location.metaDescription,
     url: canonical,
-    logo: { "@type": "ImageObject", url: `${SITE.url}/apple-touch-icon.png`, width: 180, height: 180 },
-    image: `${SITE.url}/og-default.jpg`,
-    telephone: SITE.phone,
-    email: SITE.email,
-    image: `${SITE.url}/og-default.jpg`,
-    priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: SITE.address.street,
-      addressLocality: SITE.address.city,
-      addressRegion: SITE.address.state,
-      postalCode: SITE.address.zip,
-      addressCountry: "US",
-    },
-    areaServed: { "@type": "City", name: location.fullName },
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: location.faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
+    about: { "@type": "City", name: location.fullName },
+    isPartOf: { "@type": "WebSite", name: SITE.name, url: SITE.url },
   },
 ];
 ---
@@ -74,8 +53,8 @@ const schema = [
       <h1 class="font-jakarta text-4xl font-extrabold">{location.headline}</h1>
       <p class="mt-4 max-w-3xl text-lg text-steel">{location.intro}</p>
       <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-        <a href="/get-a-quote/" class="rounded-md bg-accent px-6 py-3 text-center font-bold text-white hover:bg-accent-hover">Free Inspection in {location.name}</a>
-        <a href={SITE.phoneHref} class="rounded-md border-2 border-white px-6 py-3 text-center font-bold hover:bg-white hover:text-primary">📞 {SITE.phone}</a>
+        <a href="/get-a-quote/" class="rounded-md bg-accent px-6 py-3 text-center font-bold text-white hover:bg-accent-hover">Request a Quote</a>
+        <a href="/reviews/" class="rounded-md border-2 border-white px-6 py-3 text-center font-bold hover:bg-white hover:text-primary">How to Check a Roofer</a>
       </div>
     </div>
   </section>
@@ -85,7 +64,7 @@ const schema = [
       <div class="content-body text-charcoal/80" set:html={location.content} />
       <img
         src={locationImage}
-        alt={`Roofing services in ${location.fullName} — OKC Roofing Services`}
+        alt={`Residential roofing, shown for the ${location.fullName} page`}
         class="mt-10 w-full rounded-xl shadow-sm"
         width="1080"
         height="1080"
@@ -95,7 +74,7 @@ const schema = [
       <div class="mt-6 overflow-hidden rounded-xl">
         <iframe
           src={`https://maps.google.com/maps?q=${encodeURIComponent(location.fullName)}&z=12&output=embed`}
-          title={`Map of ${location.fullName} — service area of OKC Roofing Services`}
+          title={`Map of ${location.fullName}`}
           class="block h-56 w-full border-0"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
@@ -107,7 +86,7 @@ const schema = [
   <!-- Services in this area -->
   <section class="bg-surface-alt">
     <div class="mx-auto max-w-content px-4 py-12">
-      <h2 class="font-jakarta text-2xl font-bold text-primary">Roofing Services in {location.name}</h2>
+      <h2 class="font-jakarta text-2xl font-bold text-primary">Roofing Jobs Explained for {location.name} Homes</h2>
       <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {SERVICES.map((s) => (
           <a href={`/services/${s.slug}/`} class="flex items-center gap-2 rounded-lg border border-steel/40 bg-white px-4 py-3 text-sm font-medium text-primary shadow-sm hover:border-accent hover:text-accent">
@@ -121,7 +100,7 @@ const schema = [
   {nearby.length > 0 && (
     <section class="bg-white">
       <div class="mx-auto max-w-content px-4 py-12">
-        <h2 class="font-jakarta text-2xl font-bold text-primary">Nearby Areas We Serve</h2>
+        <h2 class="font-jakarta text-2xl font-bold text-primary">Nearby Areas</h2>
         <div class="mt-5 flex flex-wrap gap-3">
           {nearby.map((n) => (
             <a href={`/locations/${n.slug}/`} class="rounded-full border border-steel bg-surface-alt px-4 py-2 text-sm font-medium text-primary hover:border-accent hover:text-accent">{n.name}</a>
@@ -133,7 +112,7 @@ const schema = [
 
   <FAQ faqs={location.faqs} heading={`Roofing in ${location.name}: FAQs`} />
 
-  <CTASection heading={`Need a Roofer in ${location.name}?`} bgDark={true} showForm={true} />
+  <CTASection heading={`Request a Roofing Quote in ${location.name}`} bgDark={true} showForm={true} />
 </BaseLayout>
 
 <style is:global>

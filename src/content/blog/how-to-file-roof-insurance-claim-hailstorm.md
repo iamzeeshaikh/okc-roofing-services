@@ -19,7 +19,7 @@ After a hailstorm tears through your Oklahoma City neighborhood, filing an insur
 
 First, prioritize safety. Don't climb onto your roof, especially if it's wet or damaged — leave that to professionals. From the ground, look for obvious signs of damage: shingles or granules in your yard, dented gutters and downspouts, dings on metal vents, damaged window screens or siding, and any leaks or water stains inside your home. Even if you don't see obvious damage, remember that hail damage is often invisible from the ground.
 
-## Step 2: Call a Trusted Local Roofer First
+## Step 2: Have a Registered Local Roofer Look First
 
 This is the step many homeowners get wrong. Before you call your insurance company, it's wise to have an experienced, local roofing contractor inspect your roof. Here's why:
 
@@ -27,7 +27,7 @@ This is the step many homeowners get wrong. Before you call your insurance compa
 - A roofer documents the full scope of damage from the start, which strengthens your position.
 - A good roofer will tell you honestly if there's no significant damage, saving you the hassle.
 
-Be wary of out-of-state "storm chasers" who go door to door after every hailstorm. Choose a [local, licensed roofer](/blog/how-to-choose-roofing-contractor-okc/) who will be here for the long haul.
+Be wary of out-of-state "storm chasers" who go door to door after every hailstorm. Choose a [registered local roofer](/blog/how-to-choose-roofing-contractor-okc/) whose address you can check.
 
 ## Step 3: Document Everything
 
@@ -48,7 +48,7 @@ Once you know you have legitimate damage, contact your insurance company to file
 
 This is one of the most valuable steps. When the insurance adjuster comes to inspect your roof, ask your roofer to be there too. The adjuster will walk the roof, look for hail bruising, granule loss, and collateral damage to soft metals, and measure the density of hits in test squares.
 
-Adjusters are often rushed and handling many claims, and they can miss damage — especially on large or complex OKC roofs. Having a knowledgeable local roofer on the roof to point out documented damage, in the adjuster's own terminology, helps ensure the full scope is recognized. This on-site advocacy frequently improves claim outcomes.
+Adjusters are often rushed and handling many claims, and they can miss damage — especially on large or complex OKC roofs. Having a knowledgeable roofer there to point out documented damage helps the adjuster see the full scope. This on-site advocacy frequently improves claim outcomes.
 
 ## Step 6: Review the Scope and File a Supplement if Needed
 
@@ -60,10 +60,10 @@ Once the claim is settled, schedule your repair or replacement with your roofer.
 
 ## A Few Important Cautions
 
-- **Never let a contractor offer to waive your deductible** — that's illegal in Oklahoma and is insurance fraud.
+- **Never let a contractor offer to waive your deductible** — Oklahoma law does not allow roofers to promise this (59 O.S. 1151.30).
 - **Don't sign over your claim** to a contractor via an "assignment of benefits" without fully understanding it.
 - **Act promptly** — most policies have deadlines for storm claims, and waiting lets damage worsen.
 
-## We Can Guide You Through It
+## Who Can Help With a Claim
 
-Navigating an insurance claim is far easier with an experienced local roofer in your corner. Our hail damage roof repair service starts with a free inspection and includes full documentation, adjuster meetings, and supplement support. Our dedicated roof insurance claim assistance service covers every step from filing to recovering depreciation. For more on how Oklahoma policies handle hail, read our companion guide on [whether homeowners insurance covers hail damage in Oklahoma](/blog/does-insurance-cover-hail-damage-oklahoma/).
+A roofer can document damage and give an estimate. A licensed public adjuster can deal with the insurer for you, for a fee. Hail damage repair usually starts with an inspection and photos. A separate page explains each claim step, from filing to recovering depreciation. For more on how Oklahoma policies handle hail, read the companion guide on [whether homeowners insurance covers hail damage in Oklahoma](/blog/does-insurance-cover-hail-damage-oklahoma/).

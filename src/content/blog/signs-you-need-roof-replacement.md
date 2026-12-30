@@ -41,10 +41,10 @@ A single leak from a cracked pipe boot or damaged flashing is usually a straight
 
 ## 7. Storm or Hail Damage
 
-This is the big one in Oklahoma City. We sit in the heart of Hail Alley, and a single severe hailstorm can damage an entire roof in minutes — bruising shingles, knocking off granules, and cracking the surface. Wind can lift and tear shingles, and debris can puncture the roof. Much of this damage is invisible from the ground, which is why a professional inspection after any significant storm is so important. The good news: storm damage is frequently covered by homeowners insurance, which may pay for repair or even a full replacement minus your deductible. (See our guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
+This is the big one in Oklahoma City. Oklahoma City sits in Hail Alley, and a single severe hailstorm can damage an entire roof in minutes — bruising shingles, knocking off granules, and cracking the surface. Wind can lift and tear shingles, and debris can puncture the roof. Much of this damage is invisible from the ground, which is why a professional inspection after any significant storm is so important. The good news: storm damage is frequently covered by homeowners insurance, which may pay for repair or even a full replacement minus your deductible. (See the guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
 
 ## When in Doubt, Get an Inspection
 
-Several of these signs can point to either a repair or a replacement, depending on the extent of the problem and the age of your roof. The only way to know for sure is a professional inspection. (Not sure whether you need a repair or a full replacement? Read our guide on [roof repair vs. replacement](/blog/roof-repair-vs-replacement/).)
+Several of these signs can point to either a repair or a replacement, depending on the extent of the problem and the age of your roof. The only way to know for sure is a professional inspection. (Not sure whether you need a repair or a full replacement? Read the guide on [roof repair vs. replacement](/blog/roof-repair-vs-replacement/).)
 
-If your OKC roof is showing any of these warning signs — or you've just weathered a storm — contact OKC Roofing Services for a free, no-obligation inspection. We'll give you an honest assessment and explain your options, whether that's a repair, a maintenance plan, or a full replacement.
+If your OKC roof is showing any of these warning signs, or you've just weathered a storm, have it inspected. Ask for the options in writing, whether that's a repair, a maintenance plan, or a full replacement.

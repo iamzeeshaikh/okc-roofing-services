@@ -2,12 +2,10 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import StormBanner from "../components/StormBanner.astro";
-import TrustBar from "../components/TrustBar.astro";
 import ServiceCard from "../components/ServiceCard.astro";
 import RoofingTypeCard from "../components/RoofingTypeCard.astro";
 import LocationCard from "../components/LocationCard.astro";
 import HowItWorks from "../components/HowItWorks.astro";
-import TestimonialCard from "../components/TestimonialCard.astro";
 import FAQ from "../components/FAQ.astro";
 import CTASection from "../components/CTASection.astro";
 import { SITE } from "../data/site";
@@ -15,66 +13,30 @@ import { SERVICES } from "../data/services";
 import { ROOFING_TYPES } from "../data/roofing-types";
 import { LOCATIONS } from "../data/locations";
 
-const title = "Oklahoma City Roofing Contractor | Roof Repair & Replacement";
-const description = "Need a roofer in Oklahoma City? Compare roof repair, storm damage repair and replacement for OKC homes, then request a free inspection online.";
+const title = "Oklahoma City Roofing | Repair, Replacement & Storm Damage";
+const description = "Roofing in Oklahoma City explained: repair, replacement, hail and storm damage, typical costs, how to check a roofer, and a form to request a quote.";
 
-const stats = [
-  { value: `${SITE.yearsInBusiness}+`, label: "Years Experience" }, // TODO: verify
-  { value: `${SITE.roofsCompleted.toLocaleString()}+`, label: "Roofs Completed" }, // TODO: verify
-  { value: `${SITE.rating}★`, label: "Avg. Rating" }, // TODO: only show if real reviews
-  { value: "20+", label: "Areas Served" },
-];
-
-const whyBullets = [
-  { icon: "🛡️", title: "Licensed & Insured", text: "Fully licensed Oklahoma roofing contractor carrying liability insurance and workers' comp." }, // TODO: add real license number
-  { icon: "📋", title: "Insurance Claim Experts", text: "We document damage thoroughly and work directly with your insurer to maximize your claim." },
-  { icon: "🏠", title: "Local OKC Roofers", text: "We live and work here. We know Oklahoma weather and we stand behind every roof we install." },
-  { icon: "⭐", title: "Quality Materials & Warranty", text: "Top manufacturer shingles and metal, installed right, backed by a workmanship warranty." },
-];
-
-// Placeholder testimonials — TODO: replace with real verified reviews before launch.
-const testimonials = [
-  { name: "Sample Customer", location: "Edmond, OK", rating: 5, text: "Placeholder review text. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Moore, OK", rating: 5, text: "Placeholder review text. Replace with a real, verifiable customer review before launch.", date: "2026" },
-  { name: "Sample Customer", location: "Norman, OK", rating: 5, text: "Placeholder review text. Replace with a real, verifiable customer review before launch.", date: "2026" },
+const checks = [
+  { icon: "🛡️", title: "State Registration", text: "Oklahoma requires roofing contractors to register with the Construction Industries Board. Look up the name yourself." },
+  { icon: "📋", title: "Proof of Insurance", text: "Ask for a current liability insurance certificate, and call the insurer on it if you have any doubt." },
+  { icon: "🏠", title: "A Real Address", text: "Look up the company's street address. After a big storm, some crews are only passing through." },
+  { icon: "✍️", title: "Everything in Writing", text: "Get the scope, materials, price, payment terms and both warranties in writing before work starts." },
 ];
 
 const faqs = [
-  { question: "How much does a new roof cost in Oklahoma City?", answer: "For a typical OKC home, asphalt shingle roofs generally run about $8,000–$18,000, while metal roofs range from roughly $15,000–$35,000. Final pricing depends on roof size, pitch, materials, and whether old roofing must be removed. If storm damage is covered by insurance, you may only pay your deductible." },
-  { question: "Do you offer free roof inspections?", answer: "Yes. We provide free, no-obligation roof inspections throughout the Oklahoma City metro, including after hail and windstorms. We document any damage with photos so you have a clear record for repairs or an insurance claim." },
-  { question: "Can you help with my hail or storm insurance claim?", answer: "Absolutely. We are experienced with Oklahoma insurance claims. We document the damage, can meet your adjuster on-site, and submit supplements when legitimate work is missed from the initial estimate." },
-  { question: "What roofing materials do you install?", answer: "We install asphalt shingles (including Class 4 impact-resistant), standing seam and stone-coated metal, tile, TPO and other flat/commercial systems, and wood shake. We'll recommend the best fit for your home and budget." },
+  { question: "How much does a new roof cost in Oklahoma City?", answer: "For a typical OKC home, asphalt shingle roofs generally run about $8,000–$18,000, while metal roofs range from roughly $15,000–$35,000. The final price depends on roof size, pitch, materials, and whether old roofing must be removed. If storm damage is covered by insurance, you may only pay your deductible." },
+  { question: "Are roof inspections free in Oklahoma City?", answer: "Some roofers inspect at no charge and others charge, especially for a certified report. Ask before the visit, and ask for dated photos and a written report either way." },
+  { question: "How does a hail or storm insurance claim work?", answer: "Take dated photos, contact your insurer and ask for an adjuster. You can ask your roofer to be there for the visit. The insurer decides what is covered, and you pay the deductible." },
+  { question: "Which roofing materials are common in Oklahoma City?", answer: "Asphalt shingles are the most common, including Class 4 impact-resistant grades. Homes here also use standing seam and stone-coated metal, tile and wood shake, and low-slope roofs often use TPO." },
   { question: "How long does a roof replacement take?", answer: "Most residential roof replacements in the OKC area are completed in one to three days, depending on the size and complexity of the roof and the weather." },
-  { question: "Are you licensed and insured?", answer: "Yes. We are a licensed Oklahoma roofing contractor carrying general liability insurance and workers' compensation. We're happy to provide proof of insurance before any work begins." },
-  { question: "Should I be worried about storm chasers after a hailstorm?", answer: "Yes—after big OKC storms, out-of-state companies flood the area with high-pressure pitches and often disappear before warranty issues arise. Choose an established local roofer with a physical OKC address you can verify." },
-  { question: "Do you handle emergency roof repairs?", answer: "Yes. We offer emergency response including roof tarping to stop active leaks and prevent further damage after storms, then follow up with permanent repairs or replacement." },
-  { question: "How do I avoid storm chasers after an OKC hailstorm?", answer: "Watch for the warning signs: door-to-door crews with out-of-state plates, high-pressure tactics, demands for large upfront deposits, or offers to waive your deductible (which is illegal in Oklahoma). Choose a local, established roofer with a verifiable OKC address, a real license, proof of insurance, and a written workmanship warranty. A reputable local company will still be here when you need warranty service years later." },
-  { question: "How do I know if my roof has hidden hail or storm damage?", answer: "Much storm damage—bruised shingles, granule loss, and dents on vents and gutters—is invisible from the ground and may not leak for months. After any significant OKC hail or windstorm, the only reliable way to know is a free professional inspection, which also protects your insurance claim window." },
+  { question: "Do roofers need a license in Oklahoma?", answer: "Oklahoma requires roofing contractors to register with the Construction Industries Board, which has a free online search. Ask for the registration number, look it up, and ask for proof of liability insurance too." },
+  { question: "Should I be worried about storm chasers after a hailstorm?", answer: "Be careful. After big storms, companies from out of state may go door to door, and some are gone by the time a warranty problem appears. Check the street address and the state registration before you sign." },
+  { question: "What should I do if my roof is leaking right now?", answer: "Move people and valuables away from the leak, catch the water, and contact a roofer who offers emergency tarping. This website takes quote requests online and is not an emergency line." },
+  { question: "What are the warning signs of a roofing scam?", answer: "Watch for pressure to sign the same day, a demand for a large deposit, no written estimate, or an offer to cover your deductible. Oklahoma law says a roofing contractor may not advertise or promise to pay any part of an insurance deductible (59 O.S. 1151.30)." },
+  { question: "How do I know if my roof has hidden hail or storm damage?", answer: "Bruised shingles, granule loss, and dents on vents and gutters are hard to see from the ground and may not leak for months. After a significant hail or wind storm, have the roof inspected and keep the dated photos." },
 ];
 
 const schema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "RoofingContractor",
-    name: SITE.name,
-    url: SITE.url,
-    // `image` alone does not satisfy the Organization logo requirement.
-    logo: { "@type": "ImageObject", url: `${SITE.url}/apple-touch-icon.png`, width: 180, height: 180 },
-    telephone: SITE.phone,
-    email: SITE.email,
-    image: `${SITE.url}/og-default.jpg`,
-    priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: SITE.address.street,
-      addressLocality: SITE.address.city,
-      addressRegion: SITE.address.state,
-      postalCode: SITE.address.zip,
-      addressCountry: "US",
-    },
-    areaServed: LOCATIONS.map((l) => l.fullName),
-    openingHours: "Mo-Fr 07:00-19:00, Sa 08:00-17:00",
-  },
   {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -87,37 +49,22 @@ const schema = [
     "@type": "WebSite",
     name: SITE.name,
     url: SITE.url,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${SITE.url}/?s={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
   },
 ];
 ---
 <BaseLayout {title} {description} {schema} preloadHero={true}>
   <Hero
-    title="Oklahoma City's Trusted Roofing Contractor"
-    subtitle="Storm damage, hail repair, full replacements & insurance claim help—done right by local OKC roofers. Free, no-obligation inspections."
+    title="Roofing in Oklahoma City: Repair, Replacement and Storm Damage"
+    subtitle="See what your roof may need, what it usually costs, and what to check before you hire a roofer. Then request a quote online."
   />
   <StormBanner />
-  <TrustBar />
 
   <!-- Services -->
   <section class="bg-white">
     <div class="mx-auto max-w-content px-4 py-16">
       <div class="mb-10 text-center">
-        <h2 class="font-jakarta text-3xl font-bold text-primary">Our Roofing Services</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">From emergency storm repair to complete roof replacement, we handle every roofing need across the Oklahoma City metro.</p>
+        <h2 class="font-jakarta text-3xl font-bold text-primary">Roofing Jobs Explained</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">What each job involves, what it usually costs in the Oklahoma City metro, and what to ask before you agree to it.</p>
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {SERVICES.map((s) => <ServiceCard service={s} />)}
@@ -145,24 +92,16 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <p class="mt-6 leading-relaxed text-charcoal/80">If you are between the two, our guide to <a href="/blog/roof-repair-vs-replacement/" class="text-accent underline hover:text-accent-hover">choosing between roof repair and replacement</a> goes through age, damage and cost in turn. It helps to have the age of the roof and a few photos from the ground ready.</p>
+      <p class="mt-6 leading-relaxed text-charcoal/80">If you are between the two, the guide to <a href="/blog/roof-repair-vs-replacement/" class="text-accent underline hover:text-accent-hover">choosing between roof repair and replacement</a> goes through age, damage and cost in turn. It helps to have the age of the roof and a few photos from the ground ready.</p>
     </div>
   </section>
 
   <!-- Why choose us -->
   <section class="bg-primary text-white">
     <div class="mx-auto max-w-content px-4 py-16">
-      <h2 class="text-center font-jakarta text-3xl font-bold">Why Choose OKC Roofing Services</h2>
-      <div class="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4">
-        {stats.map((s) => (
-          <div class="rounded-xl bg-primary-dark p-6 text-center">
-            <div class="font-jakarta text-3xl font-extrabold text-accent">{s.value}</div>
-            <div class="mt-1 text-sm text-steel">{s.label}</div>
-          </div>
-        ))}
-      </div>
+      <h2 class="text-center font-jakarta text-3xl font-bold">Check These Before You Hire a Roofer</h2>
       <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-        {whyBullets.map((b) => (
+        {checks.map((b) => (
           <div class="rounded-xl bg-primary-light/30 p-6">
             <div class="text-3xl" aria-hidden="true">{b.icon}</div>
             <h3 class="mt-3 font-jakarta font-bold">{b.title}</h3>
@@ -170,6 +109,7 @@ const schema = [
           </div>
         ))}
       </div>
+      <p class="mt-8 text-center"><a href="/reviews/" class="font-semibold text-white underline underline-offset-4 hover:text-accent">How to check a roofer's reviews and registration</a></p>
     </div>
   </section>
 
@@ -177,8 +117,8 @@ const schema = [
   <section class="bg-surface-alt">
     <div class="mx-auto max-w-content px-4 py-16">
       <div class="mb-10 text-center">
-        <h2 class="font-jakarta text-3xl font-bold text-primary">Roofing Materials We Install</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">We help you choose the right material for Oklahoma's hail, heat, and storms—and your budget.</p>
+        <h2 class="font-jakarta text-3xl font-bold text-primary">Roofing Materials Compared</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">How each material copes with Oklahoma's hail, heat and storms, and what it usually costs.</p>
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {ROOFING_TYPES.map((t) => <RoofingTypeCard type={t} />)}
@@ -186,12 +126,12 @@ const schema = [
     </div>
   </section>
 
-  <!-- Areas served -->
+  <!-- Areas -->
   <section class="bg-white">
     <div class="mx-auto max-w-content px-4 py-16">
       <div class="mb-10 text-center">
-        <h2 class="font-jakarta text-3xl font-bold text-primary">Serving the Oklahoma City Metro</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">Local roofers proudly serving Oklahoma City and surrounding communities.</p>
+        <h2 class="font-jakarta text-3xl font-bold text-primary">Roofing Across the Oklahoma City Metro</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-charcoal/70">Local housing, storm exposure and permit notes for Oklahoma City and the communities around it.</p>
       </div>
       <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {LOCATIONS.map((l) => <LocationCard location={l} />)}
@@ -201,31 +141,11 @@ const schema = [
 
   <HowItWorks />
 
-  <!-- Testimonials -->
-  <section class="bg-surface-alt">
-    <div class="mx-auto max-w-content px-4 py-16">
-      <div class="mb-4 text-center">
-        <h2 class="font-jakarta text-3xl font-bold text-primary">What Our Customers Say</h2>
-      </div>
-      <!-- TODO: These are PLACEHOLDER testimonials. Replace with real, verifiable customer
-           reviews before launch. Do not publish fabricated reviews. -->
-      <p class="mx-auto mb-8 max-w-2xl rounded-lg bg-accent/10 p-3 text-center text-sm text-accent-dark">
-        Placeholder reviews shown below — replace with genuine customer reviews before launch.
-      </p>
-      <div class="grid gap-6 md:grid-cols-3">
-        {testimonials.map((t) => <TestimonialCard {...t} />)}
-      </div>
-      <div class="mt-8 text-center">
-        <a href="/reviews/" class="font-semibold text-accent hover:underline">Read more reviews →</a>
-      </div>
-    </div>
-  </section>
-
   <FAQ faqs={faqs} heading="Oklahoma City Roofing FAQs" />
 
   <CTASection
-    heading="Get Your Free Roof Inspection Today"
-    subheading="Tell us about your roof and we'll get back to you fast. Storm damage? We'll help with your insurance claim."
+    heading="Request a Roofing Quote"
+    subheading="Describe the roof and what you have noticed. Sending the form does not commit you to anything."
     bgDark={true}
     showForm={true}
   />

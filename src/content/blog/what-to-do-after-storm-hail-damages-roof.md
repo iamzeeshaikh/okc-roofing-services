@@ -13,7 +13,7 @@ image: "/images/services/emergency-roof-repair-1.webp"
 imageAlt: "Tarp covering storm-damaged roof on an Oklahoma City home after a hailstorm"
 ---
 
-A severe storm just rolled through, and you are worried about your roof. In Oklahoma City, that worry is well-founded, we sit in one of the most active hail and wind regions in the country. What you do in the hours and days after a storm can make a real difference in protecting your home and getting a fair insurance settlement. Here is a calm, practical sequence to follow.
+A severe storm just rolled through, and you are worried about your roof. In Oklahoma City, that worry is well-founded: this is one of the most active hail and wind regions in the country. What you do in the hours and days after a storm can make a real difference in protecting your home and getting a fair insurance settlement. Here is a calm, practical sequence to follow.
 
 ## 1. Stay Safe and Assess From the Ground
 
@@ -31,7 +31,7 @@ Insurance policies expect you to take reasonable steps to prevent additional dam
 
 Here is a step many homeowners skip: have a reputable local roofer inspect the damage before you file your claim, or at least before the adjuster arrives. Hail and wind damage is often subtle, and an experienced roofer knows exactly what to look for and how to document it in a way insurers respect. Having your contractor present during the adjuster's visit helps ensure nothing is missed.
 
-A word of caution that is especially important in Oklahoma: after every major storm, out-of-state "storm chaser" companies flood the metro, going door to door with high-pressure pitches. Many do shoddy work and disappear long before any warranty issue surfaces. Stick with an established local company that has a physical OKC address, an Oklahoma contractor presence, proper insurance, and a track record you can verify.
+A word of caution that is especially important in Oklahoma: after every major storm, out-of-state "storm chaser" companies flood the metro, going door to door with high-pressure pitches. Many do shoddy work and disappear long before any warranty issue surfaces. Look for an established company with an address you can check, a current Oklahoma registration, proper insurance, and a track record you can verify.
 
 ## 5. File Your Insurance Claim
 
@@ -43,4 +43,4 @@ After the adjuster's inspection, you will receive a scope of work and estimate. 
 
 ## A Final Reminder
 
-The aftermath of an Oklahoma storm is stressful, but a steady, documented approach protects you. Stay safe, document thoroughly, prevent further damage, lean on a trusted local roofer, and be patient with the claims process. Avoid the hard-sell storm chasers, and you will come out the other side with a properly repaired or replaced roof and a fair settlement. Our emergency roof repair service handles immediate tarping and storm response, and our storm damage roof repair service takes it from there through the full repair or replacement. For a detailed walkthrough of the insurance side, read our guide on [filing an OKC roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/) — it covers every step from filing to recovering depreciation.
+The aftermath of an Oklahoma storm is stressful, but a steady, documented approach protects you. Stay safe, document thoroughly, prevent further damage, use a roofer you have checked, and be patient with the claims process. Avoid the hard-sell storm chasers, and you will come out the other side with a properly repaired or replaced roof and a fair settlement. Emergency repair means tarping first. The full repair or replacement follows. For a detailed walkthrough of the insurance side, read the guide on [filing an OKC roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/) — it covers every step from filing to recovering depreciation.

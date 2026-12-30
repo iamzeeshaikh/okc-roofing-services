@@ -7,34 +7,34 @@ import FAQ from "../../components/FAQ.astro";
 import { SERVICES } from "../../data/services";
 
 const title = "Roofing Services in Oklahoma City | Repair, Replacement & More";
-const description = "Our full range of Oklahoma City roofing services: replacement, hail and storm damage repair, leak repair, metal and shingle roofing.";
+const description = "Roofing services in Oklahoma City explained: replacement, repair, hail and storm damage, leaks, inspections, metal, shingle and flat roofs, with typical costs.";
 
 const faqs = [
-  { question: "What roofing services do you offer in Oklahoma City?", answer: "We offer the full range of roofing services across the OKC metro: roof replacement, roof repair, storm and hail damage repair, leak repair, emergency repair and tarping, free inspections, metal and shingle roofing, flat and commercial roofing, gutter installation and repair, and insurance claim assistance." },
-  { question: "What is the most common roofing service needed in OKC?", answer: "Hail and storm damage repair is by far the most common need in Oklahoma City, since the metro sits in Hail Alley. Many of these jobs are tied to insurance claims, and a single severe storm can damage roofs across entire neighborhoods." },
-  { question: "Do you handle both residential and commercial roofing?", answer: "Yes. We serve homeowners with pitched residential roofs and businesses and property managers with flat and commercial systems like TPO, EPDM, and modified bitumen—including installation, repair, and maintenance programs." },
-  { question: "Can I get multiple services done at the same time?", answer: "Absolutely. Many homeowners combine services—for example, a roof replacement with new gutters, or a repair alongside a full inspection. Bundling related work is often more efficient and cost-effective, and we'll coordinate it all on one schedule." },
-  { question: "Do you perform a roof inspection before every job?", answer: "Yes. Every project starts with a thorough, free inspection so we can accurately diagnose the problem and recommend the right service—repair when repair is appropriate, and replacement only when it's truly warranted." },
-  { question: "How do I know which service I need?", answer: "You don't have to know—that's what our free inspection is for. We assess your roof, explain what we find with photos, and recommend the most appropriate and cost-effective service for your situation." },
-  { question: "Do you offer emergency roofing services?", answer: "Yes. We provide emergency response including roof tarping to stop active leaks and prevent further damage after storms, then follow up with permanent repairs or replacement." },
-  { question: "How long does most roofing work take?", answer: "Most repairs are completed in a single visit, and most residential shingle replacements take one to two days. Metal, tile, and larger or more complex roofs take longer. We give you a clear timeline before any work begins." },
-  { question: "Do you guarantee your work?", answer: "Yes. Every service includes a written workmanship warranty, on top of the manufacturer's material warranty on your roofing system. We'll review the specifics with you before work starts." },
-  { question: "Can you help with insurance claims for any service?", answer: "Yes. Whenever damage may be storm- or hail-related, we document it thoroughly, can meet your adjuster on-site, and help ensure your claim reflects the full scope of needed work—across repairs, replacements, and more." },
+  { question: "Which roofing jobs do these pages cover?", answer: "Roof replacement, roof repair, storm and hail damage, leaks, emergency tarping, inspections, metal and shingle roofing, flat and commercial roofing, gutters, and insurance claims." },
+  { question: "What is the most common roofing job in OKC?", answer: "Hail and storm damage repair is one of the most common, because the metro sits in Hail Alley. Many of these jobs involve an insurance claim." },
+  { question: "Is commercial roofing different from residential?", answer: "Yes. Homes usually have pitched roofs with shingles, metal or tile. Many commercial buildings have low-slope roofs with a membrane such as TPO, EPDM or modified bitumen, and Oklahoma asks commercial roofers for a separate endorsement." },
+  { question: "Can several roofing jobs be done at the same time?", answer: "Often. Gutters are commonly replaced with the roof, for example. Ask for each part to be priced separately, so you can compare quotes." },
+  { question: "Do I need an inspection before a roofing job?", answer: "Yes, in almost every case. A quote given without looking at the roof is a guess. Ask for dated photos of whatever the inspector finds." },
+  { question: "How do I know which job I need?", answer: "Start with what you can see. One stain or a few missing shingles usually points to a repair. Wear on several slopes, or a roof past 20 years, points to a replacement estimate." },
+  { question: "Who handles emergency roofing?", answer: "Contact a local roofer who offers emergency tarping. This website takes quote requests online and is not an emergency line." },
+  { question: "How long does most roofing work take?", answer: "Many repairs are finished in one visit, and most shingle replacements on homes take one to two days. Metal, tile and complex roofs take longer." },
+  { question: "What warranty should roofing work have?", answer: "Look for two: the manufacturer's warranty on the materials and the roofer's own workmanship warranty. Ask for both in writing, and check how long each lasts." },
+  { question: "Does insurance cover roofing work?", answer: "It may, if a covered event such as hail or wind caused the damage. Wear and age are usually not covered. Your policy and your insurer decide." },
 ];
 ---
 <BaseLayout {title} {description}>
   <Breadcrumbs items={[{ label: "Services" }]} />
   <section class="bg-primary text-white">
     <div class="mx-auto max-w-content px-4 py-14">
-      <h1 class="font-jakarta text-4xl font-extrabold">Our Roofing Services</h1>
-      <p class="mt-4 max-w-3xl text-lg text-steel">From emergency storm response to complete roof replacement, OKC Roofing Services handles every roofing need across the Oklahoma City metro—backed by quality materials, honest advice, and insurance claim expertise.</p>
+      <h1 class="font-jakarta text-4xl font-extrabold">Roofing Services in Oklahoma City</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">What each roofing job involves, what it usually costs, and what to ask a roofer before you agree to it.</p>
     </div>
   </section>
 
   <section class="bg-white">
     <div class="mx-auto max-w-content px-4 py-14">
       <p class="mx-auto mb-10 max-w-3xl text-center text-charcoal/70">
-        Oklahoma City's weather is hard on roofs—frequent hail, high winds, intense heat, and the occasional ice storm. Whatever your roof needs, our local team is ready to help. Choose a service below to learn more.
+        Oklahoma City's weather is hard on roofs—frequent hail, high winds, intense heat, and the occasional ice storm. Choose a job below to see the usual steps, price range and questions.
       </p>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {SERVICES.map((s) => <ServiceCard service={s} />)}

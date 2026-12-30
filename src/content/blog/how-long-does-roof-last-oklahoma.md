@@ -17,13 +17,13 @@ When you invest in a new roof, you naturally want to know how long it will prote
 
 ## Roof Lifespans by Material in Oklahoma
 
-**Asphalt shingles: 15 to 25 years.** This is the most common roofing in Oklahoma City, and our hail and heat tend to push it toward the lower end. Basic three-tab shingles often last 15 to 18 years here, while higher-quality architectural and impact-resistant shingles can reach 22 to 25 years with good care.
+**Asphalt shingles: 15 to 25 years.** This is the most common roofing in Oklahoma City, and hail and heat tend to push it toward the lower end. Basic three-tab shingles often last 15 to 18 years here, while higher-quality architectural and impact-resistant shingles can reach 22 to 25 years with good care.
 
 **Metal roofing: 40 to 70 years.** Metal is the longevity leader. A well-installed standing seam or stone-coated steel roof routinely outlasts the homeowner who installed it. Hail may dent it cosmetically, but it rarely shortens the functional life.
 
 **Tile: 30 to 50 years.** The tiles themselves are extremely durable, but in Oklahoma, hail breakage and the eventual failure of the underlayment beneath the tile are the practical limiting factors.
 
-**Wood shake: 20 to 30 years.** That range assumes diligent maintenance. Without regular treatment and repairs, and given our hail and dry spells, wood shake often falls short of expectations.
+**Wood shake: 20 to 30 years.** That range assumes diligent maintenance. Without regular treatment and repairs, and given the hail and dry spells here, wood shake often falls short of expectations.
 
 ## What Cuts Roof Life Short in Oklahoma
 
@@ -51,8 +51,8 @@ One of the most misunderstood realities in Oklahoma is that a roof can be functi
 
 ## Budgeting for the Real Oklahoma Timeline
 
-Because our climate tends to push roofs toward the shorter end of their lifespan ranges, it pays to plan ahead financially. If your asphalt roof is 12 to 15 years old, it is wise to start setting aside funds or researching options so you are not caught off guard. Keep records of installation dates, any repairs, and storm events, this history is useful both for planning and for any future insurance claim. And remember that a roof nearing the end of its life is far more vulnerable to the next big storm, so staying ahead of replacement can prevent emergency leaks and interior damage.
+Because this climate tends to push roofs toward the shorter end of their lifespan ranges, it pays to plan ahead financially. If your asphalt roof is 12 to 15 years old, it is wise to start setting aside funds or researching options so you are not caught off guard. Keep records of installation dates, any repairs, and storm events, this history is useful both for planning and for any future insurance claim. And remember that a roof nearing the end of its life is far more vulnerable to the next big storm, so staying ahead of replacement can prevent emergency leaks and interior damage.
 
 ## The Bottom Line
 
-In Oklahoma, plan on the lower end of published lifespan ranges and budget accordingly. The good news is that smart material choices, quality installation, proper ventilation, and regular maintenance can help your roof reach its full potential — even in one of the toughest roofing climates in the country. Our guide on [the signs it's time for a roof replacement](/blog/signs-you-need-roof-replacement/) lists exactly what to look for as your roof ages. When the signs start adding up, our free roof inspection service will tell you honestly whether you have years left or whether it's time to plan ahead. And if you're weighing materials for the next installation, asphalt shingle lifespan in Oklahoma's climate compares differently than metal — see our full breakdown to make the right call.
+In Oklahoma, plan on the lower end of published lifespan ranges and budget accordingly. The good news is that smart material choices, quality installation, proper ventilation, and regular maintenance can help your roof reach its full potential — even in one of the toughest roofing climates in the country. The guide on [the signs it's time for a roof replacement](/blog/signs-you-need-roof-replacement/) lists exactly what to look for as your roof ages. When the signs start adding up, a roof inspection can tell you whether you have years left or whether it's time to plan ahead. And if you're weighing materials for the next installation, compare asphalt with metal on lifespan as well as price.

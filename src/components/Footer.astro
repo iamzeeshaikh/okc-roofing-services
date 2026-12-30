@@ -1,5 +1,4 @@
 ---
-import { SITE } from "../data/site";
 import { SERVICES } from "../data/services";
 import { ROOFING_TYPES } from "../data/roofing-types";
 import { LOCATIONS } from "../data/locations";
@@ -8,7 +7,7 @@ const year = new Date().getFullYear();
 <footer class="bg-primary text-steel">
   <div class="mx-auto max-w-content px-4 py-12">
     <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-      <!-- Company / NAP -->
+      <!-- About the site -->
       <div>
         <div class="mb-3 flex items-center gap-2 font-jakarta text-lg font-bold text-white">
           <svg class="h-7 w-7 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -17,14 +16,8 @@ const year = new Date().getFullYear();
           </svg>
           OKC Roofing Services
         </div>
-        <p class="mb-4 text-sm">Oklahoma City's trusted local roofing contractor for storm damage, hail repair, and full replacements.</p>
-        <address class="space-y-1 text-sm not-italic">
-          <p>{SITE.address.full}</p>
-          <p><a href={SITE.phoneHref} class="hover:text-white">{SITE.phone}</a></p>
-          <p><a href={`mailto:${SITE.email}`} class="hover:text-white">{SITE.email}</a></p>
-          <p class="pt-2">{SITE.hours}</p>
-          <p class="pt-2 text-xs text-steel/70">License: {SITE.licenseNumber} <!-- TODO: real OK contractor license --></p>
-        </address>
+        <p class="mb-4 text-sm">General roofing information for Oklahoma City homeowners, and a form to request a quote. Check any roofer's state registration before you hire.</p>
+        <p class="text-sm"><a href="/get-a-quote/" class="font-semibold text-white underline underline-offset-2 hover:text-accent">Request a roofing quote</a></p>
       </div>
 
       <!-- Services -->
@@ -39,12 +32,12 @@ const year = new Date().getFullYear();
 
       <!-- Info -->
       <div>
-        <h3 class="mb-3 font-jakarta font-semibold text-white">Company</h3>
+        <h3 class="mb-3 font-jakarta font-semibold text-white">This Website</h3>
         <ul class="space-y-2 text-sm">
-          <li><a href="/about/" class="hover:text-white">About Us</a></li>
-          <li><a href="/reviews/" class="hover:text-white">Reviews</a></li>
+          <li><a href="/about/" class="hover:text-white">About</a></li>
+          <li><a href="/reviews/" class="hover:text-white">How to Check a Roofer</a></li>
           <li><a href="/blog/" class="hover:text-white">Blog</a></li>
-          <li><a href="/get-a-quote/" class="hover:text-white">Get a Free Quote</a></li>
+          <li><a href="/get-a-quote/" class="hover:text-white">Request a Quote</a></li>
           <li><a href="/contact/" class="hover:text-white">Contact</a></li>
           <li><a href="/roofing-types/" class="hover:text-white">Roofing Types</a></li>
         </ul>
@@ -56,9 +49,9 @@ const year = new Date().getFullYear();
         </ul>
       </div>
 
-      <!-- Service Areas -->
+      <!-- Areas -->
       <div>
-        <h3 class="mb-3 font-jakarta font-semibold text-white">Service Areas</h3>
+        <h3 class="mb-3 font-jakarta font-semibold text-white">Areas</h3>
         <ul class="grid grid-cols-2 gap-x-2 gap-y-2 text-sm">
           {LOCATIONS.map((l) => (
             <li><a href={`/locations/${l.slug}/`} class="hover:text-white">{l.name}</a></li>
@@ -72,8 +65,7 @@ const year = new Date().getFullYear();
     <div class="mx-auto max-w-content px-4 py-6 text-xs text-steel/80">
       <p>&copy; {year} OKC Roofing Services. All rights reserved.</p>
       <p class="mt-2">
-        <!-- TODO: Before launch, replace all placeholder business details (phone, email, address, license number, years in business, and review data) with verified information. Do not publish ratings or reviews that are not from real, verifiable customers. -->
-        This website contains placeholder business information that must be updated before launch. Roofing material costs, lifespans, and insurance guidance are general estimates; consult a professional for advice specific to your home.
+        Roofing material costs, lifespans, and insurance guidance are general estimates; consult a professional for advice specific to your home.
       </p>
     </div>
   </div>

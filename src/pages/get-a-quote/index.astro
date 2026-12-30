@@ -3,59 +3,48 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
-import { SITE } from "../../data/site";
 
-const title = "Get a Free Roof Inspection & Quote in Oklahoma City | OKC Roofing";
-const description = "Request your free roof inspection and quote in Oklahoma City. Fast response, honest assessment, and insurance claim help. No pressure, no obligation.";
+const title = "Request a Roofing Quote in Oklahoma City | OKC Roofing";
+const description = "Request a roofing quote in Oklahoma City online. What to include in the form, what a written estimate should list, and what to check before you sign.";
 
 const steps = [
-  { title: "We Inspect", text: "We visit your home, inspect the roof, and document any damage with photos—usually within a couple of days." },
-  { title: "We Explain Your Options", text: "You get a clear, honest assessment and a written estimate. If insurance is involved, we help you understand the claim." },
-  { title: "We Get to Work", text: "Once you're ready, our local crew completes the job with quality materials and a clean job site." },
+  { title: "Send the Details", text: "Describe the roof, what you have noticed and how to reach you. A few photos from the ground are worth keeping ready." },
+  { title: "Check Who Contacts You", text: "Ask for the company name and state registration number, and look them up before anyone goes on the roof." },
+  { title: "Compare Before You Sign", text: "Ask for a written estimate and set it beside at least one other. Nothing starts until you agree." },
 ];
 
 const faqs = [
-  { question: "Is the inspection really free?", answer: "Yes. Our roof inspections are completely free and come with no obligation. We'll give you an honest assessment whether or not you decide to hire us." },
-  { question: "How quickly can you come out?", answer: "In most cases we can schedule an inspection within a few days. After major storms we prioritize emergency situations and active leaks." },
-  { question: "What happens during the inspection?", answer: "We examine your shingles or roofing material, flashing, vents, gutters, and check the attic when accessible. We document any storm, hail, or wear damage with photos and explain what we find." },
-  { question: "Will you help with my insurance claim?", answer: "Yes. We're experienced with Oklahoma hail and wind claims. We can document the damage, meet your adjuster on-site, and submit supplements for legitimate work missed in the initial estimate." },
-  { question: "Do I have to commit to anything?", answer: "Not at all. The inspection and quote are free and no-obligation. You're in control of the next step." },
-  { question: "Do you offer financing options?", answer: "We work with homeowners to make roofing affordable and can discuss financing and flexible payment options during your estimate. For storm-related claims covered by insurance, your out-of-pocket cost is often just your deductible." },
-  { question: "Is the quote really free with no obligation?", answer: "Yes. Both the inspection and the written quote are completely free, with no obligation and no pressure. You're welcome to use our estimate to compare or simply to understand your roof's condition." },
-  { question: "How quickly can you start work after the estimate?", answer: "Once you approve the estimate and any insurance and permitting steps are in place, we can usually schedule your project within days to a couple of weeks, depending on the season and our current workload. We'll give you a clear timeline upfront." },
-  { question: "What happens after I submit this form?", answer: "We'll reach out promptly—usually within one business day—to confirm your details and schedule your free inspection at a convenient time. After the inspection, you'll receive a clear, written assessment and quote." },
-  { question: "What should I have ready when I request a quote?", answer: "It helps to note any leaks or problem areas you've seen, the approximate age of your roof, and the date of any recent storm. If you're considering an insurance claim, having your policy information handy is useful, but it's not required to get started." },
+  { question: "What happens after I submit this form?", answer: "Your details are emailed so that someone can contact you about the roof. We can't promise a reply time or that a roofer will be available." },
+  { question: "Does the form cost anything?", answer: "No. Sending it is free and does not commit you to any work." },
+  { question: "Is a roof inspection free?", answer: "That depends on the roofer. Some inspect at no charge and others charge, so ask before anyone visits." },
+  { question: "What happens during a roof inspection?", answer: "The inspector should look at the shingles or other material, flashing, vents and gutters, and the attic if it can be reached. Ask for dated photos and a written report." },
+  { question: "What should I have ready when I request a quote?", answer: "Note any leaks or problem areas, the approximate age of the roof, and the date of any recent storm. Photos taken from the ground also help." },
+  { question: "How many quotes should I get?", answer: "At least two or three. Check that each one covers the same work: tear-off, underlayment, flashing, vents, decking price and disposal." },
+  { question: "What should a written estimate include?", answer: "Scope of work, materials and quantities, labor, tear-off and disposal, permits, warranty terms, payment schedule and the total price." },
+  { question: "How do I pay for a new roof?", answer: "Ask each roofer about payment terms and compare them with your own bank or credit union. If a covered storm caused the damage, you usually pay your deductible." },
+  { question: "How soon can work start?", answer: "It depends on the roofer, the season, permits and your insurer. After a big storm the wait can be long, so ask for a start date in writing." },
+  { question: "How do I check a roofer before I sign?", answer: "Oklahoma requires roofing contractors to register with the Construction Industries Board, which has a free online search. Ask for proof of insurance and a street address too." },
 ];
 
-const schema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
-  },
-];
 ---
-<BaseLayout {title} {description} {schema}>
+<BaseLayout {title} {description}>
   <Breadcrumbs items={[{ label: "Get a Quote" }]} />
   <section class="bg-primary text-white">
     <div class="mx-auto grid max-w-content items-center gap-10 px-4 py-14 lg:grid-cols-2">
       <div>
-        <h1 class="font-jakarta text-3xl font-extrabold sm:text-4xl">Get Your Free Roof Inspection &amp; Quote in Oklahoma City</h1>
-        <p class="mt-4 text-lg text-steel">Honest assessment, fast response, and insurance claim help from local OKC roofers. No pressure, no obligation.</p>
-        <ul class="mt-6 space-y-3 text-steel">
-          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Free, no-obligation inspection</li>
-          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Licensed &amp; insured local roofers</li>
-          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Insurance claim specialists</li>
-          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Quality materials &amp; workmanship warranty</li>
+        <h1 class="font-jakarta text-3xl font-extrabold sm:text-4xl">Request a Roofing Quote in Oklahoma City</h1>
+        <p class="mt-4 text-lg text-steel">Tell us about the roof and how to reach you. Sending the form is free and does not commit you to any work.</p>
+        <h2 class="mt-6 font-jakarta font-bold">Helpful to include</h2>
+        <ul class="mt-3 space-y-3 text-steel">
+          <li class="flex items-center gap-2"><span class="text-accent">✓</span> What you can see, and when it started</li>
+          <li class="flex items-center gap-2"><span class="text-accent">✓</span> The age of the roof, if you know it</li>
+          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Any recent hail or wind storm</li>
+          <li class="flex items-center gap-2"><span class="text-accent">✓</span> Your city or street address</li>
         </ul>
-        <p class="mt-6">Prefer to talk? Call us at <a href={SITE.phoneHref} class="font-bold text-accent hover:underline">{SITE.phone}</a></p>
+        <p class="mt-6 text-steel">This form is not an emergency line. If water is coming in now, contact a local roofer directly.</p>
         <img
           src="/images/services/roof-insurance-claim-assistance-2.webp"
-          alt="OKC roofing inspector arriving for a free roof inspection"
+          alt="Roof inspection at a house"
           class="mt-8 hidden w-full rounded-xl shadow-lg lg:block"
           width="1080"
           height="1080"
@@ -64,7 +53,7 @@ const schema = [
         />
       </div>
       <div class="rounded-xl bg-white p-2 shadow-2xl">
-        <div class="rounded-lg bg-accent px-4 py-3 text-center font-jakarta font-bold text-white">Request Your Free Inspection</div>
+        <div class="rounded-lg bg-accent px-4 py-3 text-center font-jakarta font-bold text-white">Your Request</div>
         <div class="p-3 text-charcoal">
           <QuoteForm compact={true} formId="quote-page-form" />
         </div>
@@ -87,5 +76,5 @@ const schema = [
     </div>
   </section>
 
-  <FAQ faqs={faqs} heading="Free Inspection FAQs" />
+  <FAQ faqs={faqs} heading="Quote Request FAQs" />
 </BaseLayout>

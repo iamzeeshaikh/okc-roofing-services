@@ -20,7 +20,7 @@ If you're an Oklahoma City homeowner staring down a worn-out or storm-battered r
 For an average-sized Oklahoma City home, here are realistic price ranges by material:
 
 - **Asphalt shingles:** roughly **$8,000 to $18,000**. This is the most common and affordable choice, and the range reflects standard architectural shingles up to premium impact-resistant Class 4 shingles.
-- **Metal roofing:** roughly **$15,000 to $35,000 or more**. Metal costs more upfront but can last 40 to 70 years, often two to three times longer than asphalt in our climate.
+- **Metal roofing:** roughly **$15,000 to $35,000 or more**. Metal costs more upfront but can last 40 to 70 years, often two to three times longer than asphalt in this climate.
 - **Tile roofing:** roughly **$20,000 to $45,000 or more**, plus the possible cost of structural reinforcement, since tile is heavy.
 - **Wood shake:** roughly **$18,000 to $35,000 or more**, with ongoing maintenance costs to consider.
 
@@ -34,7 +34,7 @@ These are general ranges for planning purposes. The only way to know your actual
 
 **Material choice.** As the ranges above show, your material is a major factor. In hail-prone OKC, many homeowners upgrade to impact-resistant Class 4 shingles, which cost more but resist hail better and may earn an insurance discount.
 
-**Tear-off and decking.** Removing the old roof adds labor and disposal costs, and if we find rotted or damaged decking underneath, replacing it adds to the total. Sometimes a roof has multiple layers that must all come off.
+**Tear-off and decking.** Removing the old roof adds labor and disposal costs, and if rotted or damaged decking is found underneath, replacing it adds to the total. Sometimes a roof has multiple layers that must all come off.
 
 **Additional components.** Underlayment, ice-and-water barrier, flashing, vents, drip edge, and ridge caps all factor in. A quality installation includes all the right components, not just shingles.
 
@@ -42,12 +42,12 @@ These are general ranges for planning purposes. The only way to know your actual
 
 Here's the most important thing for OKC homeowners to understand: a large share of roof replacements in Oklahoma City are paid for largely by insurance, not out of pocket. Oklahoma City sits in the heart of "Hail Alley," and severe hailstorms damage thousands of metro roofs every year. If your roof has sustained hail or wind damage from a qualifying storm, your homeowners insurance may cover repair or even full replacement, minus your deductible.
 
-This completely changes the cost equation. A homeowner who assumes they're facing a $14,000 out-of-pocket replacement may find that, after a covered storm, their actual cost is just their deductible. That's why we always recommend a free roof inspection after any significant hailstorm — you may have damage you can't see, and you may be entitled to a covered claim. (Learn more in our guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
+This completely changes the cost equation. A homeowner who assumes they're facing a $14,000 out-of-pocket replacement may find that, after a covered storm, their actual cost is just their deductible. That's why a roof inspection after any significant hailstorm is worthwhile — you may have damage you can't see, and it may be covered. (Learn more in the guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/).)
 
 ## Don't Choose on Price Alone
 
-It can be tempting to simply pick the lowest bid, but the cheapest roof is rarely the best value. A poorly installed roof — even with premium materials — will fail early, and out-of-state storm chasers who lowball estimates are often gone before problems surface. Look for a local, licensed, and insured contractor who provides a detailed written estimate, uses quality materials, and backs the work with a warranty. (See our guide on [how to choose a roofing contractor in OKC](/blog/how-to-choose-roofing-contractor-okc/).)
+It can be tempting to simply pick the lowest bid, but the cheapest roof is rarely the best value. A poorly installed roof — even with premium materials — will fail early, and out-of-state storm chasers who lowball estimates are often gone before problems surface. Look for a registered, insured contractor who provides a detailed written estimate, uses quality materials, and backs the work with a warranty. (See the guide on [how to choose a roofing contractor in OKC](/blog/how-to-choose-roofing-contractor-okc/).)
 
 ## Get an Accurate Estimate
 
-The ranges above will help you budget, but every roof is different. Contact OKC Roofing Services for a free inspection and a transparent, detailed written estimate for your specific home — and if storm damage is involved, we'll help you understand your insurance options.
+The ranges above will help you budget, but every roof is different. Ask for a detailed written estimate for your specific home, and compare at least two or three.

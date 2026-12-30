@@ -1,5 +1,4 @@
 ---
-import { SITE } from "../data/site";
 import { SERVICES } from "../data/services";
 import { ROOFING_TYPES } from "../data/roofing-types";
 import { LOCATIONS } from "../data/locations";
@@ -50,11 +49,7 @@ import { LOCATIONS } from "../data/locations";
 
       <!-- Right side actions -->
       <div class="hidden items-center gap-3 lg:flex">
-        <a href={SITE.phoneHref} class="flex items-center gap-1 text-sm font-semibold hover:text-accent-light">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.55.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.55 1 1 0 01-.24 1.02l-2.2 2.22z"/></svg>
-          {SITE.phone}
-        </a>
-        <a href="/get-a-quote/" class="rounded-md bg-accent px-4 py-2 text-sm font-bold text-white shadow hover:bg-accent-hover">Get Free Quote</a>
+        <a href="/get-a-quote/" class="rounded-md bg-accent px-4 py-2 text-sm font-bold text-white shadow hover:bg-accent-hover">Request a Quote</a>
       </div>
 
       <!-- Mobile menu toggle (pure CSS checkbox hack) -->
@@ -65,8 +60,7 @@ import { LOCATIONS } from "../data/locations";
 
       <!-- Mobile nav panel -->
       <nav class="absolute left-0 right-0 top-full hidden max-h-[80vh] overflow-y-auto bg-primary-dark px-4 pb-6 pt-2 peer-checked:block lg:!hidden" aria-label="Mobile navigation">
-        <a href={SITE.phoneHref} class="mb-3 mt-2 block rounded-md bg-primary-light px-4 py-3 text-center font-semibold">📞 Call {SITE.phone}</a>
-        <a href="/get-a-quote/" class="mb-4 block rounded-md bg-accent px-4 py-3 text-center font-bold">Get Free Quote</a>
+        <a href="/get-a-quote/" class="mb-4 mt-2 block rounded-md bg-accent px-4 py-3 text-center font-bold">Request a Quote</a>
         <details class="border-t border-primary-light py-2">
           <summary class="cursor-pointer py-2 font-semibold">Services</summary>
           <div class="pl-3">

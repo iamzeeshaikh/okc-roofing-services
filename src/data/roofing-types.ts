@@ -27,11 +27,11 @@ export const ROOFING_TYPES: RoofingType[] = [
     headline: "Asphalt Shingle Roofing in Oklahoma City, OK",
     description:
       "The most popular and cost-effective roofing choice for OKC homes, available in standard architectural and impact-resistant Class 4 grades.",
-    longDescription: `<p>About eight out of ten homes in the Oklahoma City metro have asphalt shingles on the roof. That's not inertia — it's a reasonable choice for a material that balances upfront cost, wide availability, easy repair, and adequate performance across a wide range of conditions. The key in OKC is knowing which grade to choose, because not all asphalt shingles perform the same in our climate.</p>
+    longDescription: `<p>About eight out of ten homes in the Oklahoma City metro have asphalt shingles on the roof. That's not inertia — it's a reasonable choice for a material that balances upfront cost, wide availability, easy repair, and adequate performance across a wide range of conditions. The key in OKC is knowing which grade to choose, because not all asphalt shingles perform the same in this climate.</p>
 
 <h2>Asphalt Shingle Grades Explained</h2>
 <ul>
-<li><strong>Three-tab shingles</strong> — flat, lightweight, lowest cost; acceptable for budget projects but the least durable option in our hail and wind environment</li>
+<li><strong>Three-tab shingles</strong> — flat, lightweight, lowest cost; acceptable for budget projects but the least durable option in local hail and wind</li>
 <li><strong>Architectural (dimensional) shingles</strong> — thicker, more attractive with a layered profile, better wind resistance (up to 130 mph properly installed); the standard choice for most OKC replacements</li>
 <li><strong>Class 4 impact-resistant shingles</strong> — engineered to survive hail strikes that would bruise or crack standard shingles; tested with a 2-inch steel ball dropped at a specific velocity; may qualify for insurance premium discounts in Oklahoma</li>
 </ul>
@@ -46,14 +46,14 @@ export const ROOFING_TYPES: RoofingType[] = [
 <tr><td>Insurance Discount Eligible</td><td>Rarely</td><td>Often — check with your carrier</td></tr>
 </tbody></table>
 
-<p>Oklahoma's summer heat accelerates shingle aging from above, while poor attic ventilation cooks them from below. Without proper intake and exhaust ventilation, shingles can fail years ahead of schedule and the manufacturer's warranty may be voided. We assess and correct ventilation as part of every shingle installation.</p>
+<p>Oklahoma's summer heat accelerates shingle aging from above, while poor attic ventilation cooks them from below. Without proper intake and exhaust ventilation, shingles can fail years ahead of schedule and the manufacturer's warranty may be voided. Ask the roofer to check attic ventilation as part of the job.</p>
 
 <h2>Is Asphalt Right for Your OKC Home?</h2>
 <p>For most homeowners, yes — especially when the choice is Class 4 impact-resistant shingles. The modest cost premium over standard architectural shingles pays back quickly in reduced storm damage and potential insurance savings. If you're replacing a hail-damaged roof through insurance, the upgrade cost to Class 4 is often small relative to the total claim.</p>
 
 <p>If budget is the top priority and you're looking at a shorter ownership horizon, standard architectural shingles are still a reasonable choice. If you plan to stay long-term and want a roof you won't have to replace again, it may be worth comparing <a href='/services/shingle-roofing/'>shingle roofing</a> against <a href='/roofing-types/metal/'>metal roofing for OKC homes</a>.</p>
 
-<p>Our guide on <a href='/blog/best-roofing-material-oklahoma-climate/'>the best roofing material for Oklahoma's climate</a> covers the full comparison, and our article on <a href='/blog/how-long-does-roof-last-oklahoma/'>how long a roof lasts in Oklahoma</a> gives realistic lifespan expectations by material.</p>`,
+<p>The guide on <a href='/blog/best-roofing-material-oklahoma-climate/'>the best roofing material for Oklahoma's climate</a> covers the full comparison, and the article on <a href='/blog/how-long-does-roof-last-oklahoma/'>how long a roof lasts in Oklahoma</a> gives realistic lifespan expectations by material.</p>`,
     costRange: "$8,000–$18,000 for an average OKC home",
     lifespan: "15–30 years (Class 4 impact-resistant on the higher end)",
     pros: [
@@ -79,7 +79,7 @@ export const ROOFING_TYPES: RoofingType[] = [
     ],
     metaTitle: "Asphalt Shingle Roofing Oklahoma City | OKC Roofing",
     metaDescription:
-      "Asphalt shingle roofing in Oklahoma City: cost, lifespan, pros and cons, and impact-resistant Class 4 options for hail. Free estimate from OKC Roofing.",
+      "Asphalt shingle roofing in Oklahoma City: cost, lifespan, pros and cons, and how impact-resistant Class 4 shingles handle Oklahoma hail.",
     faqs: [
       {
         question: "How long do asphalt shingles last in Oklahoma?",
@@ -89,7 +89,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Are impact-resistant shingles worth the extra cost in OKC?",
         answer:
-          "For most OKC homeowners, yes. Class 4 shingles resist hail far better than standard shingles and may earn an insurance premium discount, offsetting the higher upfront cost in our hail-prone region.",
+          "For most OKC homeowners, yes. Class 4 shingles resist hail better than standard shingles and may earn an insurance premium discount, which can offset part of the higher upfront cost.",
       },
       {
         question: "What's the difference between three-tab and architectural shingles?",
@@ -104,12 +104,12 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "What warranties come with asphalt shingles?",
         answer:
-          "Standard architectural shingles often carry a 30-year manufacturer warranty, while premium and impact-resistant lines can carry lifetime (limited) warranties. We add our own written workmanship warranty on the installation. We'll review both with you before the project.",
+          "Standard architectural shingles often carry a 30-year manufacturer warranty, while premium and impact-resistant lines can carry lifetime (limited) warranties. A roofer may add a separate workmanship warranty on the installation. Read both before you sign.",
       },
       {
         question: "Do asphalt shingle roofs need special ventilation in Oklahoma?",
         answer:
-          "Yes. Oklahoma's intense heat drives attic temperatures up, and without proper intake and exhaust ventilation, shingles cook from below, age prematurely, and can have their manufacturer warranty voided. We assess and correct ventilation as part of every shingle installation.",
+          "Yes. Oklahoma's intense heat drives attic temperatures up, and without proper intake and exhaust ventilation, shingles cook from below, age prematurely, and can have their manufacturer warranty voided. Ask the roofer to check attic ventilation as part of the job.",
       },
       {
         question: "Are algae-resistant shingles worth it here?",
@@ -124,7 +124,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Should I overlay new shingles or tear off the old roof?",
         answer:
-          "We generally recommend a full tear-off so we can inspect and repair the decking, install fresh underlayment, and ensure full warranty coverage. An overlay over a single existing layer is sometimes possible to save cost, but tear-off produces a better, longer-lasting result.",
+          "A full tear-off is usually the better choice, because it lets the roofer inspect and repair the decking, install fresh underlayment, and keep warranty coverage intact. An overlay over a single existing layer is sometimes possible to save cost, but tear-off produces a better, longer-lasting result.",
       },
       {
         question: "What wind rating do asphalt shingles have in Oklahoma?",
@@ -139,7 +139,7 @@ export const ROOFING_TYPES: RoofingType[] = [
     headline: "Metal Roofing in Oklahoma City, OK",
     description:
       "Long-lasting, energy-efficient, and highly resistant to hail and wind — metal roofing is an increasingly popular premium choice for Oklahoma homes.",
-    longDescription: `<p>A standing-seam metal roof installed on an OKC home today will likely still be there when that home sells, maybe twice. That lifespan — 40 to 70 years versus 15 to 25 for asphalt in our climate — is the core reason metal roofing has become increasingly popular among Oklahoma City homeowners who've replaced an asphalt roof once already and don't want to do it again.</p>
+    longDescription: `<p>A standing-seam metal roof installed on an OKC home today will likely still be there when that home sells, maybe twice. That lifespan — 40 to 70 years versus 15 to 25 for asphalt in this climate — is the main reason some Oklahoma City homeowners switch to metal after replacing an asphalt roof once.</p>
 
 <h2>Metal Roofing Options for OKC Homes</h2>
 <ul>
@@ -165,7 +165,7 @@ export const ROOFING_TYPES: RoofingType[] = [
 
 <p>One thing to be honest about: metal requires a skilled installer. A poorly installed metal roof — wrong flashing, incorrect fastener torque, wrong clips for thermal expansion — can leak and fail early. The material is excellent; the installation has to match it.</p>
 
-<p>Our <a href='/services/metal-roofing/'>metal roofing installation service in Oklahoma City</a> covers both standing-seam and panel systems. For a side-by-side breakdown of costs and real-world performance, read our <a href='/blog/metal-roof-vs-asphalt-shingles-cost-durability/'>metal roof vs. asphalt shingles comparison</a>.</p>`,
+<p>The <a href='/services/metal-roofing/'>metal roofing installation service in Oklahoma City</a> covers both standing-seam and panel systems. For a side-by-side breakdown of costs and performance, read the <a href='/blog/metal-roof-vs-asphalt-shingles-cost-durability/'>metal roof vs. asphalt shingles comparison</a>.</p>`,
     costRange: "$15,000–$35,000+ for an average OKC home",
     lifespan: "40–70 years",
     pros: [
@@ -188,9 +188,9 @@ export const ROOFING_TYPES: RoofingType[] = [
       "metal roof cost Oklahoma City",
       "metal roofing hail resistant OKC",
     ],
-    metaTitle: "Metal Roofing in Oklahoma City, OK | OKC Roofing Services",
+    metaTitle: "Metal Roofing in Oklahoma City, OK | Cost and Lifespan",
     metaDescription:
-      "Metal roofing in Oklahoma City: cost, lifespan, pros, cons, and hail/wind resistance. Standing-seam and panel options. Free consultation.",
+      "Metal roofing in Oklahoma City: cost, lifespan, pros, cons, and hail/wind resistance. Standing-seam and panel options.",
     faqs: [
       {
         question: "Is metal roofing worth the higher cost in Oklahoma?",
@@ -210,7 +210,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "What's the difference between standing seam and exposed-fastener metal?",
         answer:
-          "Standing seam systems hide the fasteners beneath interlocking raised seams for a clean, leak-resistant, premium look. Exposed-fastener panels screw directly through the metal and are more economical but require periodic fastener maintenance. We install both and help you weigh cost against longevity.",
+          "Standing seam systems hide the fasteners beneath interlocking raised seams for a clean, leak-resistant, premium look. Exposed-fastener panels screw directly through the metal and are more economical but require periodic fastener maintenance. Compare both on cost and longevity before you decide.",
       },
       {
         question: "Will a metal roof rust over time?",
@@ -225,12 +225,12 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "What metal options are available — steel, aluminum, or others?",
         answer:
-          "Common choices are galvanized steel, Galvalume-coated steel, aluminum, and occasionally copper or zinc. Galvalume offers excellent corrosion resistance and value; aluminum is lightweight and rust-proof, ideal near corrosive conditions. We'll recommend the best metal for your home and budget.",
+          "Common choices are galvanized steel, Galvalume-coated steel, aluminum, and occasionally copper or zinc. Galvalume offers excellent corrosion resistance and value; aluminum is lightweight and rust-proof, ideal near corrosive conditions. Ask for quotes on more than one type so you can compare.",
       },
       {
         question: "Can metal roofing be installed over my existing shingles?",
         answer:
-          "Sometimes a single layer of shingles can stay beneath a new metal roof, saving tear-off costs. However, we usually recommend a full tear-off so we can inspect the decking and install proper underlayment for the best, longest-lasting result.",
+          "Sometimes a single layer of shingles can stay beneath a new metal roof, saving tear-off costs. A full tear-off is usually the better choice, because it exposes the decking for inspection and allows proper underlayment.",
       },
       {
         question: "What's the resale ROI of a metal roof?",
@@ -252,7 +252,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       "Distinctive, extremely long-lasting clay or concrete tile roofing for OKC homes with the right architecture and structural support.",
     longDescription: `<p>Tile roofing turns heads. On the right home — Mediterranean, Spanish Colonial, Southwestern — it's unmistakably beautiful, and it can last 50 years or more with proper maintenance. In Oklahoma City, tile is uncommon outside of certain upscale neighborhoods, but for the homes it suits, it delivers a longevity and character that no other material matches.</p>
 
-<p>That said, tile requires careful evaluation before you commit. It's heavy, it has specific vulnerabilities in our climate, and it demands an experienced installation crew. Here's an honest look at the trade-offs.</p>
+<p>That said, tile requires careful evaluation before you commit. It's heavy, it has specific vulnerabilities in this climate, and it demands an experienced installation crew. Here's an honest look at the trade-offs.</p>
 
 <h2>Tile Roofing in Oklahoma: Pros and Cons</h2>
 
@@ -276,7 +276,7 @@ export const ROOFING_TYPES: RoofingType[] = [
 <h2>Where Tile Makes Sense in OKC</h2>
 <p>Tile is most at home in upscale OKC neighborhoods like <a href='/locations/nichols-hills/'>Nichols Hills</a>, on Mediterranean or Spanish-style homes where the aesthetic justifies the premium, and for homeowners who want a roof that genuinely will not need replacing during their ownership. For everyone else in Oklahoma's hail-heavy climate, the weight, cost, and hail vulnerability usually tip the scales toward other options.</p>
 
-<p>If you're seriously considering tile for your home, contact us for an honest consultation — including a structural assessment — before making a decision. We'll tell you whether tile works for your specific home, or whether a similar aesthetic is achievable with a different material.</p>`,
+<p>If you're seriously considering tile for your home, get a structural assessment before making a decision. Ask whether tile works for your specific home, or whether a similar look is achievable with a different material.</p>`,
     costRange: "$20,000–$45,000+ for an average OKC home",
     lifespan: "50+ years",
     pros: [
@@ -299,14 +299,14 @@ export const ROOFING_TYPES: RoofingType[] = [
       "concrete tile roofing Oklahoma City",
       "tile roof cost OKC",
     ],
-    metaTitle: "Tile Roofing in Oklahoma City, OK | OKC Roofing Services",
+    metaTitle: "Tile Roofing in Oklahoma City, OK | Cost, Weight and Hail",
     metaDescription:
-      "Tile roofing in Oklahoma City: clay and concrete options, cost, lifespan, pros and cons, and climate considerations. Free consultation from OKC Roofing.",
+      "Tile roofing in Oklahoma City: clay and concrete options, cost, lifespan, pros and cons, and climate considerations.",
     faqs: [
       {
         question: "Can my OKC home support a tile roof?",
         answer:
-          "Tile is heavy, so not all homes can support it without structural reinforcement. We perform a structural evaluation before recommending tile to ensure your home can safely carry the load.",
+          "Tile is heavy, so not all homes can support it without structural reinforcement. Ask for a structural evaluation first, to confirm that the home can safely carry the load.",
       },
       {
         question: "How does tile hold up to Oklahoma hail?",
@@ -331,7 +331,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Does tile grow moss or algae in Oklahoma's humidity?",
         answer:
-          "Tile can develop moss or algae in shaded, damp areas, especially given Oklahoma's summer humidity. It's largely cosmetic and manageable with periodic gentle cleaning. We can advise on safe cleaning that won't damage the tiles or underlayment.",
+          "Tile can develop moss or algae in shaded, damp areas, especially given Oklahoma's summer humidity. It's largely cosmetic and manageable with periodic gentle cleaning. Ask a tile roofer about safe cleaning that won't damage the tiles or underlayment.",
       },
       {
         question: "Why is the underlayment under tile so important?",
@@ -346,7 +346,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Does a tile roof affect my insurance premium?",
         answer:
-          "Tile's fire resistance and durability can be viewed favorably by insurers, though its higher replacement cost may factor in as well. Effects vary by carrier, so check with your insurer. We're happy to provide documentation about your roof system if needed.",
+          "Tile's fire resistance and durability can be viewed favorably by insurers, though its higher replacement cost may factor in as well. Effects vary by carrier, so check with your insurer. Your insurer may ask for documentation about the roof system.",
       },
       {
         question: "How long does it take to install a tile roof versus asphalt?",
@@ -361,9 +361,9 @@ export const ROOFING_TYPES: RoofingType[] = [
     headline: "TPO & Flat Roofing in Oklahoma City, OK",
     description:
       "Energy-efficient TPO and other flat roofing membranes for OKC commercial buildings, low-slope roofs, and modern homes.",
-    longDescription: `<p>Flat roofs don't shed water — they hold it. That single fact changes everything about how they're designed, installed, and maintained. A membrane system that's even slightly compromised lets water pool and penetrate without obvious warning signs until you're dealing with interior damage. In Oklahoma City, flat and low-slope roofing is common on commercial properties, warehouses, apartments, and modern homes — and our climate adds specific demands that generic installation just doesn't account for.</p>
+    longDescription: `<p>Flat roofs don't shed water — they hold it. That single fact changes everything about how they're designed, installed, and maintained. A membrane system that's even slightly compromised lets water pool and penetrate without obvious warning signs until you're dealing with interior damage. In Oklahoma City, flat and low-slope roofing is common on commercial properties, warehouses, apartments, and modern homes, and the climate adds demands that a generic installation doesn't account for.</p>
 
-<h2>Flat Roofing Systems We Install</h2>
+<h2>Common Flat Roofing Systems</h2>
 <ul>
 <li><strong>TPO (thermoplastic polyolefin)</strong> — white, reflective membrane with heat-welded seams; excellent energy efficiency and leak resistance; the most popular commercial re-roofing choice in OKC today</li>
 <li><strong>EPDM (rubber)</strong> — black membrane with outstanding flexibility and durability; handles Oklahoma's wide temperature swings well; typically glued or mechanically fastened</li>
@@ -386,7 +386,7 @@ export const ROOFING_TYPES: RoofingType[] = [
 
 <p>TPO's white reflective surface also makes a real difference on Oklahoma commercial buildings. Cooling costs for a large flat-roofed building in OKC can be significant — a reflective membrane that bounces summer solar radiation away is one of the more cost-effective energy upgrades available.</p>
 
-<p>For full-service flat roofing installation, repair, and maintenance, our <a href='/services/flat-commercial-roofing/'>flat and commercial roofing service</a> covers everything from new installs to leak detection. A <a href='/services/roof-inspection/'>free flat roof inspection</a> is the right starting point if you're not sure what condition your system is in.</p>`,
+<p>For flat roofing installation, repair, and maintenance, the <a href='/services/flat-commercial-roofing/'>flat and commercial roofing guide</a> covers everything from new installs to leak detection. A <a href='/services/roof-inspection/'>free flat roof inspection</a> is the right starting point if you're not sure what condition your system is in.</p>`,
     costRange: "Varies widely by building size; typically quoted per square foot",
     lifespan: "20–30 years (TPO); EPDM and others vary",
     pros: [
@@ -411,7 +411,7 @@ export const ROOFING_TYPES: RoofingType[] = [
     ],
     metaTitle: "TPO & Flat Roofing in Oklahoma City, OK | OKC Roofing",
     metaDescription:
-      "TPO and flat roofing in Oklahoma City for commercial and low-slope buildings. Energy-efficient, watertight membranes. Free assessment from OKC Roofing.",
+      "TPO and flat roofing in Oklahoma City for commercial and low-slope buildings. Energy-efficient, watertight membranes.",
     faqs: [
       {
         question: "What is TPO roofing?",
@@ -436,27 +436,27 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Does white TPO really help with Oklahoma's summer heat?",
         answer:
-          "Yes. TPO's reflective white surface bounces solar radiation away instead of absorbing it, which can noticeably lower cooling costs on large OKC buildings during our scorching summers. It's one of the main reasons commercial owners choose TPO.",
+          "Yes. TPO's reflective white surface bounces solar radiation away instead of absorbing it, which can lower cooling costs on large buildings in summer. It's one of the main reasons commercial owners choose TPO.",
       },
       {
         question: "How does TPO compare to EPDM and modified bitumen?",
         answer:
-          "TPO offers reflective energy savings and welded seams; EPDM (black rubber) is highly durable and flexible but absorbs heat; modified bitumen is a tough multi-layer asphalt-based system. The best choice depends on your building, budget, and energy goals, which we'll discuss during a free assessment.",
+          "TPO offers reflective energy savings and welded seams; EPDM (black rubber) is highly durable and flexible but absorbs heat; modified bitumen is a tough multi-layer asphalt-based system. The best choice depends on your building, budget, and energy goals.",
       },
       {
-        question: "How do you find a leak on a flat roof?",
+        question: "How is a leak found on a flat roof?",
         answer:
-          "Flat-roof leaks can travel far from their entry point, so we inspect seams, penetrations, flashing, and drains, and may use moisture detection methods to locate trapped water. Pinpointing the true source — rather than patching the interior symptom — is essential for a lasting repair.",
+          "Flat-roof leaks can travel far from their entry point, so a roofer will inspect seams, penetrations, flashing, and drains, and may use moisture detection to locate trapped water. Pinpointing the true source — rather than patching the interior symptom — is essential for a lasting repair.",
       },
       {
         question: "How often should a flat roof be inspected?",
         answer:
-          "We recommend at least twice a year plus after major storms, since ponding, debris, and seam issues develop gradually. Regular inspections and a maintenance plan catch small problems before they become costly leaks, especially important given Oklahoma's hail and wind.",
+          "At least twice a year plus after major storms is a common recommendation, since ponding, debris, and seam issues develop gradually. Regular inspections and a maintenance plan catch small problems before they become costly leaks, especially important given Oklahoma's hail and wind.",
       },
       {
         question: "Should I re-coat my flat roof or fully replace it?",
         answer:
-          "If the membrane is generally sound with localized wear, a roof coating can extend its life cost-effectively and add reflectivity. If the membrane is failing, saturated, or near end-of-life, full replacement is the better investment. We'll give you an honest assessment of which makes sense.",
+          "If the membrane is generally sound with localized wear, a roof coating can extend its life cost-effectively and add reflectivity. If the membrane is failing, saturated, or near end-of-life, full replacement is the better investment. Get an opinion on both before you decide.",
       },
       {
         question: "What's the difference between a commercial and residential flat roof?",
@@ -498,7 +498,7 @@ export const ROOFING_TYPES: RoofingType[] = [
 <h2>Is There a Better Way to Get the Look?</h2>
 <p>Synthetic shake products have improved substantially. High-quality polymer or fiber-cement shakes replicate cedar's texture and silvery aging while offering Class A fire resistance, far better hail performance, and minimal maintenance. For most OKC homeowners who love the aesthetic, synthetic shake gets the look without the climate liability.</p>
 
-<p>If you want an honest consultation about natural cedar shake versus synthetic alternatives, contact us. We'll walk you through both options with real cost and maintenance numbers — no pressure either way. Our <a href='/services/roof-replacement/'>roof replacement service</a> covers both natural and synthetic shake options, and our article on <a href='/blog/how-long-does-roof-last-oklahoma/'>roof lifespans in Oklahoma by material</a> puts wood shake in context alongside other choices.</p>`,
+<p>Compare quotes for natural cedar shake and synthetic alternatives before you choose. Ask for cost and maintenance figures for both. The <a href='/services/roof-replacement/'>roof replacement guide</a> covers both natural and synthetic shake options, and the article on <a href='/blog/how-long-does-roof-last-oklahoma/'>roof lifespans in Oklahoma by material</a> puts wood shake in context alongside other choices.</p>`,
     costRange: "$18,000–$35,000+ for an average OKC home",
     lifespan: "20–30 years with diligent maintenance",
     pros: [
@@ -523,7 +523,7 @@ export const ROOFING_TYPES: RoofingType[] = [
     ],
     metaTitle: "Wood Shake Roofing in Oklahoma City, OK | OKC Roofing",
     metaDescription:
-      "Wood shake (cedar) roofing in Oklahoma City: pros, cons, cost, lifespan, fire and maintenance factors, plus synthetic options. Free consultation.",
+      "Wood shake (cedar) roofing in Oklahoma City: pros, cons, cost, lifespan, fire and maintenance factors, plus synthetic options.",
     faqs: [
       {
         question: "Is wood shake roofing a good idea in Oklahoma?",
@@ -543,7 +543,7 @@ export const ROOFING_TYPES: RoofingType[] = [
       {
         question: "Can wood shake get a Class A fire rating?",
         answer:
-          "Natural cedar is combustible, but shakes treated with fire retardant — or installed over a fire-resistant underlayment assembly — can achieve a Class A fire rating. Given Oklahoma's dry spells and grass-fire risk, we strongly recommend fire-treated shakes if you choose this material.",
+          "Natural cedar is combustible, but shakes treated with fire retardant — or installed over a fire-resistant underlayment assembly — can achieve a Class A fire rating. Given Oklahoma's dry spells and grass-fire risk, choose fire-treated shakes if you go with this material.",
       },
       {
         question: "Why is wood shake hard to insure in Oklahoma?",
@@ -551,9 +551,9 @@ export const ROOFING_TYPES: RoofingType[] = [
           "Because of the fire risk, some Oklahoma insurers charge higher premiums for wood shake or decline to cover it, particularly untreated shakes. Check with your carrier before committing. Fire-retardant-treated shakes or synthetic alternatives are usually easier and cheaper to insure.",
       },
       {
-        question: "How do you clean a wood shake roof — pressure wash or chemical?",
+        question: "How is a wood shake roof cleaned — pressure wash or chemical?",
         answer:
-          "Pressure washing can damage cedar by gouging the wood and driving in moisture, so gentle chemical cleaning followed by a low-pressure rinse is generally safer. Proper cleaning removes moss and debris without shortening the shakes' life. We can advise on safe maintenance for your roof.",
+          "Pressure washing can damage cedar by gouging the wood and driving in moisture, so gentle chemical cleaning followed by a low-pressure rinse is generally safer. Proper cleaning removes moss and debris without shortening the shakes' life. Ask a roofer who works with wood shake about safe maintenance.",
       },
       {
         question: "What's the difference between cedar and pine shake?",

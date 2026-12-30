@@ -5,41 +5,29 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import { SITE } from "../../data/site";
 
-const title = "Contact OKC Roofing Services | Free Roof Inspection in OKC";
-const description = "Contact OKC Roofing Services for a free roof inspection or quote in Oklahoma City. Call, email, or send us a message—storm damage and insurance claim help available.";
+const title = "Contact OKC Roofing Services | Request a Roofing Quote";
+const description = "Contact OKC Roofing Services through the online form to request a roofing quote in the Oklahoma City metro. What to include and what to check first.";
 
 const faqs = [
-  { question: "How quickly will you respond to my inquiry?", answer: "We respond promptly—usually within one business day—to confirm your details and schedule your inspection. After major storms we prioritize emergencies and active leaks for the fastest possible response." },
-  { question: "Do you offer free roof inspections?", answer: "Yes. Our roof inspections are completely free and no-obligation throughout the OKC metro. We document any damage with photos so you have a clear record for repairs or an insurance claim." },
-  { question: "Are you available for emergency roof repairs?", answer: "Yes. We provide emergency response including roof tarping to stop active leaks and prevent further damage after storms, then follow up with permanent repairs or replacement." },
-  { question: "What should I have ready when I call?", answer: "It helps to note any leaks or problem areas, the approximate age of your roof, and the date of any recent storm. If you're considering an insurance claim, having your policy information handy is useful but not required to get started." },
-  { question: "What is your service area?", answer: "We serve Oklahoma City and the surrounding metro, including Edmond, Norman, Moore, Midwest City, Yukon, Mustang, Bethany, Del City, Piedmont, Choctaw, Nichols Hills, The Village, Newcastle, Warr Acres, and the Deer Creek area." },
-  { question: "How does a roofing estimate work?", answer: "We schedule a free inspection at a convenient time, assess your roof's condition, and provide a clear, written estimate explaining the recommended work and pricing—with no obligation or pressure." },
-  { question: "Can you help me file an insurance claim?", answer: "Yes. We're experienced with Oklahoma hail and wind claims. We document the damage, can meet your adjuster on-site, and submit supplements when legitimate work is missed from the initial estimate." },
-  { question: "What payment methods do you accept?", answer: "We accept common payment methods and can discuss financing and flexible payment options during your estimate. For covered storm claims, your out-of-pocket cost is often just your deductible." },
-  { question: "How do I schedule a roof inspection?", answer: "Just call us or fill out our online form. We'll confirm your information and set up a convenient time for your free, no-obligation inspection." },
-  { question: "Can I get referrals from past customers?", answer: "Yes. We're happy to provide references from past customers on request so you can feel confident in choosing us before any work begins." },
+  { question: "How do I contact OKC Roofing Services?", answer: "Use the form on this page. The site does not publish a phone number, email address or street address." },
+  { question: "How soon will I get a reply?", answer: "We can't promise a time. If the roof can't wait, contact local roofers directly as well." },
+  { question: "Is this an emergency service?", answer: "No. For water coming in now, contact a roofer who offers emergency tarping. For danger to life, call 911." },
+  { question: "What should I write in the message?", answer: "Say what you have noticed, when it started, how old the roof is if you know, and whether there was a recent storm. Mention a flat roof or a second story, because both change the job." },
+  { question: "Do I have to give my full address?", answer: "No. A city or area is enough to start. A roofer will need the address to look at the roof." },
+  { question: "Does sending the form commit me to anything?", answer: "No. It is a request for contact, not a contract. Do not sign anything until you have checked the roofer." },
+  { question: "Will the inspection be free?", answer: "That depends on the roofer. Some inspect at no charge and others charge a fee, so ask before anyone visits." },
+  { question: "Can you file my insurance claim for me?", answer: "No. You file the claim with your insurer. A roofer can document the damage, and a licensed public adjuster can deal with the insurer for a fee." },
+  { question: "Should I send my insurance policy number?", answer: "No. It is not needed for a quote request. Keep it for your insurer and for paperwork you have checked." },
+  { question: "How do I check the person who contacts me?", answer: "Ask for the company name and its Oklahoma roofing registration number, then look it up with the Construction Industries Board. Ask for proof of insurance as well." },
 ];
 
 const schema = [
   {
     "@context": "https://schema.org",
-    "@type": "RoofingContractor",
-    name: SITE.name,
+    "@type": "ContactPage",
+    name: title,
     url: `${SITE.url}/contact/`,
-    logo: { "@type": "ImageObject", url: `${SITE.url}/apple-touch-icon.png`, width: 180, height: 180 },
-    image: `${SITE.url}/og-default.jpg`,
-    telephone: SITE.phone,
-    email: SITE.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: SITE.address.street,
-      addressLocality: SITE.address.city,
-      addressRegion: SITE.address.state,
-      postalCode: SITE.address.zip,
-      addressCountry: "US",
-    },
-    openingHours: "Mo-Fr 07:00-19:00, Sa 08:00-17:00",
+    isPartOf: { "@type": "WebSite", name: SITE.name, url: SITE.url },
   },
 ];
 ---
@@ -48,7 +36,7 @@ const schema = [
   <section class="bg-primary text-white">
     <div class="mx-auto max-w-content px-4 py-14">
       <h1 class="font-jakarta text-4xl font-extrabold">Contact Us</h1>
-      <p class="mt-4 max-w-2xl text-lg text-steel">Ready for a free inspection or have a question? We'd love to hear from you.</p>
+      <p class="mt-4 max-w-2xl text-lg text-steel">Use the form to request a roofing quote or ask a question.</p>
     </div>
   </section>
 
@@ -58,32 +46,23 @@ const schema = [
         <h2 class="font-jakarta text-2xl font-bold text-primary">Get in Touch</h2>
         <div class="mt-6 space-y-5 text-charcoal/80">
           <div>
-            <h3 class="font-semibold text-charcoal">Phone</h3>
-            <a href={SITE.phoneHref} class="text-lg font-bold text-accent hover:underline">{SITE.phone}</a>
+            <h3 class="font-semibold text-charcoal">Online form only</h3>
+            <p>This site has no public phone line or office. Send the form and include the best way to reach you.</p>
           </div>
           <div>
-            <h3 class="font-semibold text-charcoal">Email</h3>
-            <a href={`mailto:${SITE.email}`} class="text-accent hover:underline">{SITE.email}</a>
+            <h3 class="font-semibold text-charcoal">Water coming in now?</h3>
+            <p>Don't wait for a reply. Contact a local roofer who offers emergency tarping, and read <a href="/services/emergency-roof-repair/" class="text-accent hover:underline">what to do first when a roof is open</a>.</p>
           </div>
           <div>
-            <h3 class="font-semibold text-charcoal">Address</h3>
-            <address class="not-italic">{SITE.address.full}</address>
-          </div>
-          <div>
-            <h3 class="font-semibold text-charcoal">Hours</h3>
-            <p>{SITE.hours}</p>
-          </div>
-          <div>
-            <h3 class="font-semibold text-charcoal">Service Area</h3>
-            <p>Oklahoma City and the surrounding metro. <a href="/locations/" class="text-accent hover:underline">See all areas →</a></p>
+            <h3 class="font-semibold text-charcoal">Areas</h3>
+            <p>Oklahoma City and the surrounding metro. <a href="/locations/" class="text-accent hover:underline">See the local roofing pages →</a></p>
           </div>
         </div>
 
-        <!-- TODO: Update map query to the real business address before launch -->
         <div class="mt-8 overflow-hidden rounded-xl">
           <iframe
             src="https://maps.google.com/maps?q=Oklahoma+City,+OK&z=10&output=embed"
-            title="Map of the OKC Roofing Services service area — Oklahoma City metro"
+            title="Map of the Oklahoma City metro"
             class="block h-56 w-full border-0"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
@@ -92,11 +71,11 @@ const schema = [
       </div>
 
       <div>
-        <h2 class="mb-4 font-jakarta text-2xl font-bold text-primary">Request a Free Inspection</h2>
+        <h2 class="mb-4 font-jakarta text-2xl font-bold text-primary">Request a Quote</h2>
         <QuoteForm formId="contact-quote-form" />
       </div>
     </div>
   </section>
 
-  <FAQ faqs={faqs} heading="Contact & Inspection FAQs" />
+  <FAQ faqs={faqs} heading="Contact FAQs" />
 </BaseLayout>

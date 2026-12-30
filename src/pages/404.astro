@@ -1,9 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../data/site";
 
 const title = "Page Not Found | OKC Roofing Services";
-const description = "Sorry, we couldn't find that page. Explore OKC Roofing Services' roofing services, service areas, and contact options.";
+const description = "Sorry, we couldn't find that page. Try the roofing guides, the local pages for the Oklahoma City metro, or the quote request form.";
 ---
 <BaseLayout {title} {description}>
   <section class="bg-white">
@@ -16,7 +15,7 @@ const description = "Sorry, we couldn't find that page. Explore OKC Roofing Serv
         <a href="/services/" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">View Services</a>
         <a href="/contact/" class="rounded-md border-2 border-primary px-6 py-3 font-bold text-primary hover:bg-primary hover:text-white">Contact Us</a>
       </div>
-      <p class="mt-8 text-sm text-charcoal/60">Need a roofer now? Call <a href={SITE.phoneHref} class="font-bold text-accent hover:underline">{SITE.phone}</a></p>
+      <p class="mt-8 text-sm text-charcoal/60">Looking for a roofer? <a href="/get-a-quote/" class="font-bold text-accent hover:underline">Request a roofing quote</a></p>
     </div>
   </section>
 </BaseLayout>

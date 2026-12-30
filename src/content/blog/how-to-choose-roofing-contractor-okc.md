@@ -10,7 +10,7 @@ keywords:
   - "avoid roofing scams Oklahoma City"
 featured: false
 image: "/images/services/roof-insurance-claim-assistance-2.webp"
-imageAlt: "Homeowner reviewing a written roofing estimate with a licensed OKC contractor"
+imageAlt: "Homeowner reviewing a written roofing estimate"
 ---
 
 Your roof is one of the most important and expensive systems in your home, and choosing the right contractor to repair or replace it is a high-stakes decision. In Oklahoma City, the challenge is compounded by the wave of out-of-town storm chasers that descend after every major hailstorm. This guide will help you separate trustworthy professionals from operators who will take your money and disappear.
@@ -39,7 +39,7 @@ Walk away if you encounter any of these warning signs:
 
 **Requests for full payment upfront.** A reasonable deposit is normal; demanding the entire amount before work begins is a major red flag.
 
-**Offers to waive or "eat" your insurance deductible.** This is illegal insurance fraud in Oklahoma, and a contractor willing to commit fraud is not one you can trust with your home.
+**Offers to waive or "eat" your insurance deductible.** Oklahoma law does not allow roofers to promise this (59 O.S. 1151.30), and a contractor who ignores that rule is not one you can trust with your home.
 
 **No local address or vague company information.** If you cannot find a verifiable physical presence and history, be very cautious.
 
@@ -49,7 +49,7 @@ Put every candidate through a short interview. Ask: Are you registered with the 
 
 ## Verify the License
 
-Do not just take a contractor's word for it. You can check a roofing contractor's registration status through the Oklahoma Construction Industries Board, which oversees the trade in our state. Confirming registration takes only a few minutes and protects you from unlicensed operators. Combine that with reviews from genuine, verifiable sources and references from real local customers.
+Do not just take a contractor's word for it. Oklahoma law requires roofing contractors to be registered with the Construction Industries Board, and you can check a contractor's status with the Board. Confirming registration takes only a few minutes and protects you from unregistered operators. Combine that with reviews from genuine, verifiable sources and references from real local customers.
 
 ## Why Local Matters in OKC
 
@@ -57,4 +57,4 @@ After a big Oklahoma City hail event, the metro fills with companies that have n
 
 ## The Bottom Line
 
-Take your time, verify credentials, get everything in writing, and trust your instincts. The right contractor will welcome your questions and earn your confidence. The wrong one will rush you, pressure you, and cut corners. In a storm-prone market like Oklahoma City, that diligence is the best insurance policy you can buy. If your situation involves hail or storm damage, read our guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/) before calling anyone. Our free roof inspection service is always a no-pressure starting point — we'll tell you what's up there and what it needs, with no commitment required. You can also learn more about us to see what we stand for before you pick up the phone.
+Take your time, verify credentials, get everything in writing, and trust your instincts. The right contractor will welcome your questions and earn your confidence. The wrong one will rush you, pressure you, and cut corners. In a storm-prone market like Oklahoma City, that diligence is the best insurance policy you can buy. If your situation involves hail or storm damage, read the guide on [filing a roof insurance claim](/blog/how-to-file-roof-insurance-claim-hailstorm/) before calling anyone. Start with an inspection, and do not commit to anything on the day. 

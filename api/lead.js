@@ -42,7 +42,7 @@ export default async function handler(req, res) {
   const to = (process.env.SMTP_TO || SMTP_USER || '').split(',').map((s) => s.trim()).filter(Boolean);
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !to.length) {
     console.error('[lead] SMTP is not configured');
-    return back(req, res, false, 'Our form is temporarily unavailable. Please call us instead.');
+    return back(req, res, false, 'Our form is temporarily unavailable. Please try again later.');
   }
 
   const rows = FIELDS.map(([key, label]) => {
@@ -73,6 +73,6 @@ export default async function handler(req, res) {
     return back(req, res, true);
   } catch (err) {
     console.error('[lead] send failed:', err && err.message);
-    return back(req, res, false, 'We could not send your request just now. Please call us or try again in a few minutes.');
+    return back(req, res, false, 'We could not send your request just now. Please try again in a few minutes.');
   }
 }
