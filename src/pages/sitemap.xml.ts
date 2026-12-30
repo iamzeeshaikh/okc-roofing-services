@@ -74,6 +74,7 @@ export const GET: APIRoute = async () => {
     { loc: url("reviews"), lastmod: lastmod.reviews },
     { loc: url("contact"), lastmod: lastmod.contact },
     { loc: url("get-a-quote"), lastmod: lastmod.quote },
+    { loc: url("privacy"), lastmod: lastmod.privacy },
   ];
 
   // A duplicate <loc> is a GSC warning; a missing one is a missing page.

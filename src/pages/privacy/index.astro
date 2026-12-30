@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+
+const title = "Privacy: How OKC Roofing Services Shares Your Details";
+const description = "What OKC Roofing Services collects on its quote form, who may receive it, how the website is measured, and how to ask for your details to be deleted.";
+---
+<BaseLayout {title} {description}>
+  <Breadcrumbs items={[{ label: "Privacy" }]} />
+  <section class="bg-primary text-white">
+    <div class="mx-auto max-w-content px-4 py-14">
+      <h1 class="font-jakarta text-4xl font-extrabold">How We Use and Share Your Details</h1>
+      <p class="mt-4 max-w-3xl text-lg text-steel">OKC Roofing Services is an information website, not a roofing company. This page says what happens to the details you send us.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-3xl px-4 py-14 leading-relaxed text-charcoal/80">
+      <h2 class="font-jakarta text-2xl font-bold text-primary">What You Send Us</h2>
+      <p class="mt-4">The quote form collects your name, phone number, email address, address or area, the service you need, and anything you type in the message. It is sent to us by email.</p>
+
+      <h2 class="mt-10 font-jakarta text-2xl font-bold text-primary">Who May Receive It</h2>
+      <p class="mt-4">We may share those details with an independent local roofing company so that it can contact you. That company may pay us for this. Once a company has your details, its own privacy practices apply.</p>
+
+      <h2 class="mt-10 font-jakarta text-2xl font-bold text-primary">What Not to Send</h2>
+      <p class="mt-4">Please do not send insurance policy numbers, Social Security numbers or payment details. None of them is needed for a quote request.</p>
+
+      <h2 class="mt-10 font-jakarta text-2xl font-bold text-primary">How the Website Is Measured</h2>
+      <p class="mt-4">The site uses Google Analytics and Microsoft Clarity. They use cookies and record how pages are used, such as which pages are opened, clicks and scrolling. You can block cookies in your browser settings.</p>
+
+      <h2 class="mt-10 font-jakarta text-2xl font-bold text-primary">Asking Us to Delete Your Details</h2>
+      <p class="mt-4">Use <a href="/contact/" class="text-accent underline hover:text-accent-hover">the form on our contact page</a>, choose Other / Not sure, and say in the message that you want your details deleted. If a roofing company already has them, you will need to ask that company as well.</p>
+    </div>
+  </section>
+</BaseLayout>
